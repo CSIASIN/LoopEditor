@@ -1,0 +1,647 @@
+x y chart with negative and positive values for user to understand how changing a value will look on x y chart for in and out
+the animation must play on a background where overflow area is marked clearly so we know this is total are where the animation will play
+probably a x y grid with minor lines like a graph paper..
+backface visibility is not off for 3d
+audio concatenation and overlapping
+font color, if background color is their then fint color must be sufficiently contrasted
+multiple text layers can be there with all text changeable attributes...
+font selection for text...
+watermark options at video level ,, text svg, image ions...
+
+for text layer we need attributes like alignment, uppercase owercase initcap, text shadow, line height, and every other possible attributes which can help us design it better and animate it if the need be...
+
+for text wouldnt it better to convert the text internally and make it svg and then we can animated its paths or its outline in certain direction and in certain fashion like sketching alphabet fro bottom top..
+
+transition json provide documentation for each json and all its attributes and its possible values
+like position can have top-right top-left but it cannot be top bottom because it can be at top and bottom at the same time.
+so we need to know all possible logical values which it can have plus where or in which function they are interpreted.
+
+all code should be human readable
+
+1. Dont use obfuscation
+2. Dont use optimization. for example a ternary operator can be written as simple if eelse as well so use that. If for example there is long list of if else if else you would opimize it will array and the number of lines will be reduced from 1000 to few lines... i would prefer if else and 100 lines of code instead of array search option... practically they both use same memory and perfomance wise neither have over other
+3. function name and file name should follow simple convertion like init should be init1() so we know this gets executed first.. and now for example we have multiple folders and function and files for modular code them our code and filenameing system should be linear... first function must have 1 init_1 or init_a as its name first file to be called should composition_1 or composition_a and then there will be few functions and file will be called only from specific set of files and funtion should they should be child of them in naming like composition_a is calling scene so scene should be names scene_a.1 or scene_1.a this will ease use in navigating the came.
+4. All function and code should have default debug true so that log is generated and its visible where what happed and where the issue is occuring
+5. now if we are using any inbuilt function in php or js or in any language then we must write a comment there it self in short and number 1. its filtering array 2. then it is getting sorted in asending order. and so on so forth simple and clear documentation easy english.
+
+http access of it
+adapters
+connections
+
+OBS studio
+VLC media player
+
+0
+
+"opacity": [
+0.0, start
+1.0 end
+],
+
+"opacity": [0.0, 1.0] ka matlab hai Fade-In effect — yaani text pehle bilkul gayab hoga aur dheere-dheere poora dikhne lagega.
+
+0.0 (Start): 0% visible (bilkul invisible / gayab).
+
+1.0 (End): 100% visible (poora saaf dikhega).
+
+(Isi ka ulta [1.0, 0.0] Fade-Out hota hai — text poora dikhte hue dheere-dheere gayab ho jata hai. Aur beech ki value jaise 0.5 ka matlab 50% transparent hota hai.)
+
+1
+
+"translate_x_px": [
+100,
+0
+],
+
+right se center me
+
+2
+
+    "translate_x_px": [
+                0,
+                100
+            ],
+
+left se center me
+
+3
+
+"translate_y_px": [
+100,
+0
+],
+
+bootm se top
+
+4
+"translate_y_px": [
+0,
+100
+],
+
+top se bootm
+
+5
+"translate_z_px": [
+1000,
+0
+],
+
+word upar se niche
+
+6
+"translate_z_px": [
+0,
+100
+],
+word niche se upar
+
+7
+
+"rotate_x_deg": [
+360,
+0
+],
+
+rotate niche se upar
+
+8
+
+"rotate_x_deg": [
+0,
+360
+],
+
+rotate upar se upar niche
+
+9
+"rotate_z_deg": [
+360,
+0
+],
+
+left se right rotate
+
+10
+
+"rotate_z_deg": [
+0,
+360
+],
+
+right se left rotate
+
+11
+
+"scale": [
+5.0,
+1.0
+],
+
+upar se niche
+
+12
+
+"scale": [
+1.0,
+3.0
+],
+
+niche se upar
+
+13
+
+"letter_spacing_em": [
+1.0,
+0.0
+],
+
+letter fail ke chipkna
+
+13
+
+"letter_spacing_em": [
+0.0,
+1.0
+],
+
+letter chipkna ke failna
+
+14
+
+"clip_path": [
+"inset(0% 0% 0% 0%)", start
+"inset(0% 0% 0% 0%)" end
+],
+
+1st (0%): Upar (Top) se kitna cut karna hai
+
+2nd (0%): Right se kitna cut karna hai
+
+3rd (0%): Neeche (Bottom) se kitna cut karna hai
+
+4th (0%): Left se kitna cut karna hai
+
+Left se Right reveal (Wipe):
+"clip_path": ["inset(0% 100% 0% 0%)", "inset(0% 0% 0% 0%)"]
+(Shuru mein right se 100% chhupa hoga, phir khul kar poora dikhega)
+
+15
+"char_code_offset": [
+1,
+0
+],
+
+decode ke tarah hoga
+
+16
+
+     "hue_rotate_deg": [
+                0,
+                180
+            ]
+
+Text ka color animation ke dauran opposite color mein badal jayega (jaise red se cyan).
+
+17
+"hue_rotate_deg": [
+180,
+0
+]
+
+"hue_rotate_deg": [180, 0] ka matlab hai ki text opposite color se start hokar apne asli (original) color par aa jayega.
+
+2
+
+-      new line  ke liye
+
+Arial
+Bebas Neue
+Oswald
+Montserrat
+Poppins
+Inter
+Roboto
+Open Sans
+Playfair Display
+Lora
+Merriweather
+Clash Display
+
+Diagonal & Green Side.     rotation          x          y          Shift Pattern (960, 540 se)
+/ Bottom-Right Green	    -29.36	        1205	    976	        +245, +436
+/ Top-Left Green	        -29.36	        715	        104	        -245, -436
+\ Top-Right Green	         29.36	        1205	    104	        +245, -436
+\ Bottom-Left Green	         29.36	        715	        976	        -245, +436
+
+
+
+
+
+ 
+const fs = require("fs");
+
+function getTextColor(bg) {
+  const c = bg.trim().toLowerCase();
+  if (c === "#000000") return "#ffffff";
+  if (c === "#ffffff") return "#000000";
+
+  const hex = c.replace("#", "");
+  const r = parseInt(hex.slice(0, 2), 16);
+  const g = parseInt(hex.slice(2, 4), 16);
+  const b = parseInt(hex.slice(4, 6), 16);
+  return (r * 299 + g * 587 + b * 114) / 1000 > 128 ? "#000000" : "#ffffff";
+}
+
+function getShadowColor(bg) {
+  const c = bg.trim().toLowerCase();
+  if (c === "#000000") return "#ffffff";
+  if (c === "#ffffff") return "#000000";
+  return getTextColor(bg) === "#ffffff" ? "#000000" : "#ffffff";
+}
+
+// Sirf name (title) ka font size set karta hai
+function getTitleSize(text) {
+  const len = text.trim().length; // spaces ke saath ginta hai
+  // Agar spaces chhodkar sirf letters ginne hon to upar wali line hata kar yeh use karein:
+  // const len = text.replace(/\s+/g, "").length;
+
+  if (len <= 5) return 150;
+  if (len <= 10) return 140;
+  if (len <= 15) return 130;
+  if (len <= 20) return 120;
+  if (len <= 25) return 105;
+  if (len <= 30) return 95;
+  if (len <= 35) return 90;
+  return 70;
+}
+
+// Safe open-source Google Fonts list (channel/commercial video ke liye)
+const fontFamilies = [
+  "Montserrat",
+  "Poppins",
+  "Playfair Display",
+  "Oswald",
+  "Raleway",
+  "Lato",
+  "Roboto",
+  "Open Sans",
+  "Merriweather",
+  "Nunito",
+];
+
+// item.font kuchh bhi rahe, use ignore karke list se serial-wise font lagata hai
+function getFontFamily(index) {
+  return fontFamilies[index % fontFamilies.length];
+}
+
+// // Name aur hex dono par same effect lagega (same index ka inEffects[i] aur outEffects[i])
+// const inEffects = [
+//   "slide-left",     // 1
+//   "slide-down",     // 2
+//   "slide-right",    // 3
+//   "slide-up",       // 4
+//   "zoom-in",        // 5
+//   "bounce-in",      // 6
+//   "pop",            // 7
+//   "light-speed-in", // 8
+//   "rotate-in",      // 9
+//   "fade-in",        // 10
+// ];
+
+// const outEffects = [
+//   "slide-right",     // 1 (ulta)
+//   "slide-up",        // 2 (ulta)
+//   "slide-left",      // 3 (ulta)
+//   "slide-down",      // 4 (ulta)
+//   "zoom-out",        // 5
+//   "bounce-out",      // 6
+//   "zoom-out",        // 7
+//   "light-speed-out", // 8
+//   "rotate-out",      // 9
+//   "fade-out",        // 10
+// ];
+
+// Har index par same number ka inEffects[i] aur outEffects[i] ek saath lagta hai
+const inEffects = [
+  { name: "slide-left",     hex: "slide-right" },    // 1
+  { name: "slide-down",     hex: "slide-up" },       // 2
+  { name: "slide-right",    hex: "slide-left" },     // 3
+  { name: "slide-up",       hex: "slide-down" },     // 4
+  { name: "zoom-in",        hex: "zoom-in" },        // 5
+  { name: "bounce-in",      hex: "bounce-in" },      // 6
+  { name: "pop",            hex: "pop" },            // 7
+  { name: "light-speed-in", hex: "light-speed-in" }, // 8
+  { name: "rotate-in",      hex: "rotate-in" },      // 9
+  { name: "fade-in",        hex: "fade-in" },        // 10
+];
+
+const outEffects = [
+  { name: "slide-right",     hex: "slide-left" },      // 1 (ulta)
+  { name: "slide-up",        hex: "slide-down" },      // 2 (ulta)
+  { name: "slide-left",      hex: "slide-right" },     // 3 (ulta)
+  { name: "slide-down",      hex: "slide-up" },        // 4 (ulta)
+  { name: "zoom-out",        hex: "zoom-out" },        // 5
+  { name: "bounce-out",      hex: "bounce-out" },      // 6
+  { name: "zoom-out",        hex: "zoom-out" },        // 7
+  { name: "light-speed-out", hex: "light-speed-out" }, // 8
+  { name: "rotate-out",      hex: "rotate-out" },      // 9
+  { name: "fade-out",        hex: "fade-out" },        // 10
+];
+
+// Duplicate "fade-in" / "fade-out" se bachne ke liye helper
+const makeInAnim = (effect) =>
+  effect === "fade-in" ? ["fade-in"] : ["fade-in", effect];
+
+const makeOutAnim = (effect) =>
+  effect === "fade-out" ? ["fade-out"] : [effect, "fade-out"];
+
+// Yahan apne saare 36 colors aur names likhein
+// ("font" kuchh bhi likha ho ya hata dein, getFontFamily serial-wise hi lagayega)
+const items = [
+  { title: "Hello Ya", color: "#c93f38", font: "Arial" },
+  { title: "100 Mph Color", color: "#c93f38", font: "Arial" },
+  { title: "100 Mph Color World abc", color: "#c93f38", font: "Arial" },
+  { title: "AHAMAD SUHEL AKHTAR LOVE", color: "#c93f38", font: "Arial" },
+  { title: "Hello", color: "#c93f38", font: "Arial" },
+  { title: "Hello Ya", color: "#c93f38", font: "Arial" },
+  { title: "100 Mph Color", color: "#c93f38", font: "Arial" },
+  { title: "100 Mph Color World", color: "#c93f38", font: "Arial" },
+  { title: "AHAMAD SUHEL AKHTAR LOVE lov", color: "#c93f38", font: "Arial" },
+  { title: "Hello", color: "#c93f38", font: "Arial" },
+  { title: "Hello Ya", color: "#c93f38", font: "Arial" },
+  { title: "100 Mph Color", color: "#c93f38", font: "Arial" },
+  { title: "100 Mph Color World", color: "#c93f38", font: "Arial" },
+  { title: "AHAMAD SUHEL AKHTAR LOVE LOVE LOVe als fsjal", color: "#c93f38", font: "Arial" },
+];
+
+const scenes = items.map((item, index) => {
+  const font = getFontFamily(index);
+  const textColor = getTextColor(item.color);
+  const shadowColor = getShadowColor(item.color);
+
+  const effectIndex = index % inEffects.length;
+  const inAnim = makeInAnim(inEffects[effectIndex]);
+  const outAnim = makeOutAnim(outEffects[effectIndex]);
+
+  return {
+    id: String(index + 1),
+    duration: 5,
+    layers: [
+      { type: "bg", color: item.color },
+      {
+        type: "text",
+        text: item.title,
+        x: "50%",
+        y: "45%",
+        font,
+        color: textColor,
+        size: getTitleSize(item.title), // sirf name layer par apply
+        weight: "bold",
+        animation: {
+          in: inAnim,
+          out: outAnim,
+        },
+        shadow: {
+          x: 5,
+          y: 2,
+          color: shadowColor,
+          opacity: 1.0,
+        },
+      },
+      {
+        type: "text",
+        text: item.color,
+        x: "50%",
+        y: "55%",
+        font,
+        color: textColor,
+        size: 80, // hex layer fixed 80
+        weight: "bold",
+        animation: {
+          in: inAnim,
+          out: outAnim,
+        },
+        shadow: {
+          x: 5,
+          y: 2,
+          color: shadowColor,
+          opacity: 1.0,
+        },
+      },
+    ],
+  };
+});
+
+// Har scene ko single line mein aur complete hone par new line par format karein
+const formattedScenes = scenes
+  .map((scene) => "        " + JSON.stringify(scene))
+  .join(",\n");
+
+const finalJson = `{
+    "schemaVersion": "1.0",
+    "meta": {
+        "name": "text-bg-image"
+    },
+    "composition": {
+        "width": 1920,
+        "height": 1080,
+        "fps": 30,
+        "background": "#101820"
+    },
+    "scenes": [
+${formattedScenes}
+    ]
+}`;
+
+fs.writeFileSync("auto-project.json", finalJson);
+console.log(`${scenes.length} scenes ke saath single-line JSON ban gaya!`);
+
+
+
+
+
+
+
+
+
+
+{
+    "schemaVersion": "1.0",
+    "meta": {
+        "name": "text-bg-image"
+    },
+    "composition": {
+        "width": 1920,
+        "height": 1080,
+        "fps": 30,
+        "background": "#101820"
+    },
+    "scenes": [
+        {
+            "id": "2-color-angle",
+            "duration": 6,
+            "layers": [
+                {
+                    "type": "bg",
+                    "color": "#828249"
+                },
+                {
+                    "duration": 2,
+                    "type": "bg",
+                    "color": "#000000",
+                    "x": 0,
+                    "y": 0,
+                    "width": 3000,
+                    "height": 800,
+                    "rotation": -29.36
+                },
+                {
+                    "duration": 2,
+                    "type": "text",
+                    "text": "Basil Chiffonade Color",
+                    "x": "15%",
+                    "y": "15%",
+                    "font": "Playfair Display",
+                    "color": "#ffffff",
+                    "size": 40,
+                    "weight": "bold",
+                    "rotation": -29.36,
+                    
+                    "shadow": {
+                        "x": 5,
+                        "y": 2,
+                        "color": "#000000",
+                        "opacity": 1
+                    }
+                },
+                {
+                    "duration": 3,
+                    "type": "bg",
+                    "color": "#ffffff",
+                    "x": 425,
+                    "y": 425,
+                    "width": 3000,
+                    "height": 350,
+                    "rotation": -29.36
+                },
+                {
+                    "duration": 3,
+                    "type": "text",
+                    "text": "Basil Chiffonade Color",
+                    "x": "30%",
+                    "y": "30%",
+                    "font": "Playfair Display",
+                    "color": "#010101",
+                    "size": 40,
+                    "weight": "bold",
+                    "rotation": -29.36,
+                    
+                    "shadow": {
+                        "x": 5,
+                        "y": 2,
+                        "color": "#000000",
+                        "opacity": 1
+                    }
+                },
+                {
+                    "duration": 4,
+                    "type": "bg",
+                    "color": "#010101",
+                    "x": 680,
+                    "y": 680,
+                    "width": 4000,
+                    "height": 350,
+                    "rotation": -29.36
+                },
+                {
+                    "duration": 5,
+                    "type": "bg",
+                    "color": "#f1f1f1",
+                    "x": 930,
+                    "y": 930,
+                    "width": 4000,
+                    "height": 350,
+                    "rotation": -29.36
+                },
+                
+                {
+                    "type": "text",
+                    "text": "Basil Chiffonade Color",
+                    "x": "50%",
+                    "y": "45%",
+                    "font": "Playfair Display",
+                    "color": "#ffffff",
+                    "size": 90,
+                    "weight": "bold",
+                    "animation": {
+                        "in": [
+                            "fade-in",
+                            "slide-left"
+                        ],
+                        "out": [
+                            "zoom-out",
+                            "fade-out"
+                        ]
+                    },
+                    "shadow": {
+                        "x": 5,
+                        "y": 2,
+                        "color": "#000000",
+                        "opacity": 1
+                    }
+                },
+                {
+                    "type": "text",
+                    "text": "#828249",
+                    "x": "50%",
+                    "y": "55%",
+                    "font": "Playfair Display",
+                    "color": "#ffffff",
+                    "size": 80,
+                    "weight": "bold",
+                    "animation": {
+                        "in": [
+                            "fade-in",
+                            "slide-right"
+                        ],
+                        "during": [
+                            "swing"
+                        ],
+                        "out": [
+                            "bounce-out",
+                            "fade-out"
+                        ]
+                    },
+                    "shadow": {
+                        "x": 5,
+                        "y": 2,
+                        "color": "#000000",
+                        "opacity": 1
+                    }
+                }
+            ]
+        }
+    ],
+    "global": [
+        {
+            "type": "image",
+            "src": "../assets/crispedge.png",
+            "width": 50,
+            "x": "95%",
+            "y": "5%",
+            "margin": 28,
+            "opacity": 0.75,
+            "duration": "end",
+            "fit": "contain"
+        },
+        {
+            "type": "audio",
+            "src": "../assets/audio.mp3",
+            "role": "music",
+            "volume": 0.35,
+            "fadeIn": 1,
+            "fadeOut": 1.5
+        }
+    ]
+}

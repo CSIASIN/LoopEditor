@@ -1,0 +1,94 @@
+{
+  "schemaVersion": "1.0",
+  "meta": {
+    "name": "slideshow-kenburns"
+  },
+  "composition": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "background": "#000000",
+    "audio": {
+      "loudnorm": -14
+    }
+  },
+  "scenes": [
+    {
+      "id": "p1",
+      "duration": 3,
+      "layers": [
+        {
+          "type": "image",
+          "src": "../assets/photo1.jpg",
+          "motion": {
+            "type": "ken-burns",
+            "zoom": 1.25,
+            "pan": "left"
+          }
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "duration": 3,
+      "transition": {
+        "type": "fade",
+        "duration": 0.6
+      },
+      "layers": [
+        {
+          "type": "image",
+          "src": "../assets/photo2.jpg",
+          "fit": "blur-fill"
+        },
+        {
+          "type": "text",
+          "text": "Portrait photo, blur-fill",
+          "position": "bottom-center",
+          "margin": "8%",
+          "size": 54,
+          "animation": {
+            "in": [
+              "fade-in",
+              "slide-up"
+            ],
+            "out": "fade-out"
+          },
+          "stroke": {
+            "color": "#000000",
+            "width": 3
+          }
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "duration": 3,
+      "transition": {
+        "type": "slideleft",
+        "duration": 0.6
+      },
+      "layers": [
+        {
+          "type": "image",
+          "src": "../assets/photo3.jpg",
+          "motion": {
+            "type": "ken-burns",
+            "direction": "out",
+            "pan": "right"
+          }
+        }
+      ]
+    }
+  ],
+  "global": [
+    {
+      "type": "audio",
+      "src": "../assets/music.mp3",
+      "role": "music",
+      "volume": 0.6,
+      "fadeIn": 1,
+      "fadeOut": 1.5
+    }
+  ]
+}

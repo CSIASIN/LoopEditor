@@ -1,0 +1,11 @@
+{
+  "schemaVersion": "1.0",
+  "meta": { "name": "concat-videos" },
+  "composition": { "width": 1920, "height": 1080, "fps": 30 },
+  "scenes": [
+    { "id": "landscape-with-audio", "layers": [ { "type": "video", "src": "../assets/clip_landscape.mp4", "fit": "cover" } ] },
+    { "id": "portrait-silent", "layers": [ { "type": "video", "src": "../assets/clip_portrait_silent.mp4", "fit": "blur-fill" } ] },
+    { "id": "short-clip-extended", "duration": 5, "layers": [ { "type": "video", "src": "../assets/clip_portrait_silent.mp4", "fit": "contain", "fitColor": "#222222", "overflow": "freeze", "duration": 5 },
+        { "type": "text", "text": "overflow: freeze (last frame held)", "position": "top-center", "margin": "5%", "size": 48 } ] }
+  ]
+}

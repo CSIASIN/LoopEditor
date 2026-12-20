@@ -1,0 +1,15 @@
+{
+  "schemaVersion": "1.0",
+  "meta": { "name": "product-promo" },
+  "variables": { "title": "Nova Headphones", "price": "$129", "productImage": "../assets/photo3.jpg", "brand": "#e63946" },
+  "composition": { "width": 1920, "height": 1080, "fps": 30, "background": "#f1faee" },
+  "scenes": [
+    { "id": "hero", "duration": 4, "layers": [
+        { "type": "bg", "color": "{{brand}}" },
+        { "type": "image", "src": "{{productImage}}", "width": 560, "height": 560, "x": "50%", "y": "42%", "fit": "cover", "mask": { "shape": "circle" },
+          "animation": { "in": ["fade-in"], "during": "zoom-in" } },
+        { "type": "text", "text": "{{title}}", "position": "bottom-center", "margin": "14%", "size": 88, "weight": "bold", "color": "#ffffff", "animation": { "in": "slide-up" } },
+        { "type": "text", "text": "{{price}}", "position": "bottom-center", "margin": "6%", "size": 64, "color": "#ffffff", "start": 0.6, "animation": { "in": "fade-in" } },
+        { "type": "image", "src": "../assets/photo1.jpg", "blend": "screen", "opacity": 0.12, "id": "light-leak" } ] }
+  ]
+}

@@ -1,0 +1,31 @@
+# LoopEditor
+
+> LoopEditor is an early-stage, MIT-licensed Node.js project that builds videos from a JSON description (layers on a timeline) by planning and running FFmpeg. It supports scenes, text, images, video, audio, transitions and cached rendering. Planned: debug mode, rich text layers, fonts, watermarks, landscape and portrait export, an effects plugin library, and an HTTP/REST API.
+
+Repository: https://github.com/CSIASIN/LoopEditor . Old name: videoforge (the CLI is still `vforge`). Requires Node.js 18.3+ and FFmpeg 4.4+. Code style is deliberately plain: no ternaries, no clever one-liners, linear file names, debug logging on by default.
+
+## Start here
+
+- [README](README.md): overview, quick start, documentation map
+- [Coding standards](CODING_STANDARDS.md): the five rules, linear naming, comment style
+- [Architecture](docs/ARCHITECTURE.md): pipeline and modules
+- [Roadmap](docs/ROADMAP.md): all requested features, status, build order
+
+## Reference
+
+- [Effects JSON reference](docs/EFFECTS_JSON.md): every field and valid value of the transition, text effect, typography and motion preset catalogs
+- [Effects as plugins](docs/EFFECTS_PLUGINS.md): packs (done and future) and the plugin contract
+- [Text and fonts](docs/TEXT_AND_FONTS.md): text layer attributes, contrast check, Google and user fonts, SVG text animation
+- [Audio](docs/AUDIO.md): concatenation and overlap
+- [Export and watermark](docs/EXPORT_AND_WATERMARK.md): landscape/portrait export, fit modes, watermark
+- [Debugging](docs/DEBUGGING.md): debug mode and log format
+- [Network and API](docs/NETWORK_AND_API.md): HTTP render (desktop only), REST API, adapters, shared library
+- [Legacy reference](docs/legacy/videoforge-project-reference.md): detailed internals and JSON options of the current engine
+
+## Optional
+
+- [Contributing](CONTRIBUTING.md)
+- [Changelog](CHANGELOG.md)
+- [Agent instructions](AGENTS.md)
+- [License (MIT)](LICENSE)
+- [Legacy README with option tables](docs/legacy/README-videoforge.md)

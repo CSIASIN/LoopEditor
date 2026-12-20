@@ -1,0 +1,109 @@
+{
+    "schemaVersion": "1.0",
+    "meta": {
+        "name": "text-bg-image"
+    },
+    "composition": {
+        "width": 1920,
+        "height": 1080,
+        "fps": 30,
+        "background": "#101820"
+    },
+    "scenes": [
+        {
+            "id": "title",
+            "duration": 2.5,
+            "layers": [
+                {
+                    "type": "bg",
+                    "gradient": {
+                        "colors": [
+                            "#0f2027",
+                            "#2c5364"
+                        ],
+                        "angle": 160
+                    }
+                },
+                {
+                    "type": "text",
+                    "text": "Step by step\nvideo generator",
+                    "size": 110,
+                    "weight": "bold",
+                    "animation": {
+                        "in": [
+                            "fade-in",
+                            "slide-up"
+                        ],
+                        "out": "fade-out"
+                    },
+                    "shadow": {
+                        "x": 4,
+                        "y": 4
+                    }
+                }
+            ]
+        },
+        {
+            "id": "bg-red",
+            "duration": 2,
+            "layers": [
+                {
+                    "type": "bg",
+                    "color": "#7b2cbf"
+                },
+                {
+                    "type": "text",
+                    "text": "A solid background scene",
+                    "size": 72,
+                    "animation": "pop"
+                }
+            ]
+        },
+        {
+            "id": "photo",
+            "duration": 3,
+            "layers": [
+                {
+                    "type": "image",
+                    "src": "../assets/photo1.jpg"
+                },
+                {
+                    "type": "shape",
+                    "shape": "rounded-rect",
+                    "width": 900,
+                    "height": 120,
+                    "radius": 28,
+                    "fill": "#000000aa",
+                    "position": "bottom-center",
+                    "margin": "6%"
+                },
+                {
+                    "type": "text",
+                    "text": "Image layer + shape + text layer",
+                    "size": 56,
+                    "position": "bottom-center",
+                    "margin": "8.2%",
+                    "start": 0.4,
+                    "animation": {
+                        "in": "fade-in"
+                    }
+                }
+            ]
+        },
+        {
+            "id": "outro",
+            "duration": 2,
+            "layers": [
+                {
+                    "type": "text",
+                    "text": "Thanks for watching",
+                    "size": 90,
+                    "animation": {
+                        "in": "fade-in",
+                        "out": "fade-out"
+                    }
+                }
+            ]
+        }
+    ]
+}

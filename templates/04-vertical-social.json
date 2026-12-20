@@ -1,0 +1,21 @@
+{
+  "schemaVersion": "1.0",
+  "meta": { "name": "vertical-social" },
+  "composition": { "width": 1080, "height": 1920, "fps": 30, "background": "#000000", "safeZone": "tiktok", "debugSafeZone": false, "audio": { "loudnorm": -14 } },
+  "scenes": [
+    { "id": "hook", "duration": 4, "layers": [
+        { "type": "video", "src": "../assets/clip_landscape.mp4", "fit": "blur-fill", "audio": { "enabled": false } },
+        { "type": "text", "text": "{{headline}}", "position": "bottom-center", "margin": "4%", "safe": true, "size": 72, "weight": "bold",
+          "background": { "color": "#000000b0", "padding": 22, "radius": 24 }, "renderer": "svg",
+          "animation": { "in": ["fade-in", "slide-up"] } },
+        { "type": "audio", "src": "../assets/voice.mp3", "role": "voice", "start": 0.3, "volume": 1.0 } ] },
+    { "id": "cta", "duration": 3, "transition": { "type": "fadeblack", "duration": 0.5 }, "layers": [
+        { "type": "bg", "gradient": { "colors": ["#ff0080", "#7928ca"], "angle": 135 } },
+        { "type": "text", "text": "{{cta}}", "size": 96, "weight": "bold", "animation": "pop" } ] }
+  ],
+  "global": [
+    { "type": "image", "src": "../assets/logo.png", "width": 220, "position": "top-right", "margin": 48, "opacity": 0.85, "duration": "end", "fit": "contain" },
+    { "type": "audio", "src": "../assets/music.mp3", "role": "music", "volume": 0.5, "fadeIn": 0.8, "fadeOut": 1.2, "duck": { "ratio": 12 } }
+  ],
+  "variables": { "headline": "9:16 with blur-fill", "cta": "Follow for more" }
+}

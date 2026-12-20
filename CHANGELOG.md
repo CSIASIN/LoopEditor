@@ -1,0 +1,27 @@
+# Changelog
+
+Format: [Keep a Changelog](https://keepachangelog.com/). Versioning: [SemVer](https://semver.org/).
+
+## Unreleased
+
+### Notes
+- `misterhorse/` is read-only source data. Never edit it (including `motion_presets_previewer.html`).
+- The 3D backface issue is a known issue of that previewer. It will be handled in our own new previewer and renderer
+  (`backface-visibility: hidden` unless `has_backside_color` is true), not in the source folder.
+
+### Changed
+- Project renamed from *videoforge* to **LoopEditor**; MIT license added; `package.json` points to https://github.com/CSIASIN/LoopEditor.
+- The old hand-off document moved to `docs/legacy/videoforge-project-reference.md`.
+
+### Added
+- `src/planner_2.js` replaces `planner.js` (same output, linear names `planner_2_a` to `planner_2_j`, debug logging, numbered comments). `createPlan()` and `serializePlan()` names still work.
+- `scripts/verify_1.js` / `npm run verify`: renders templates to versioned MP4s in `test-output/` with an `INDEX.md`.
+- Planner uses `-/filter_complex` on FFmpeg 8+ (old `-filter_complex_script` kept for 4.4 to 7.x).
+- `src/shared_debug.js`: debug logger (on by default), masks secrets, text + JSON-lines files, run summary. CLI flags `--no-debug`, `--debug-level`, `--debug-only`, `--debug-dir`.
+- `src/cli_1.js` and `src/runner_4.js`: first modules rewritten to the coding standards (old `execute()` name still exported). `src/runner.js` was renamed to `runner_4.js`.
+- `test/debug.test.js`.
+- Documentation set: README, CODING_STANDARDS, CONTRIBUTING, ARCHITECTURE, ROADMAP, DEBUGGING, AUDIO,
+  TEXT_AND_FONTS, EXPORT_AND_WATERMARK, EFFECTS_JSON, EFFECTS_PLUGINS, NETWORK_AND_API, `llms.txt`, `AGENTS.md`.
+
+## 0.1.0 (as videoforge)
+- First working core and CLI. See the legacy reference for details.

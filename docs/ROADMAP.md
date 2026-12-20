@@ -1,0 +1,56 @@
+# Roadmap
+
+Status: `done` · `partial` · `planned` · `later`
+
+## Request list and status
+
+| # | Item | Status | Doc |
+|---|---|---|---|
+| 1 | Fix: `backface-visibility` for 3D previews | planned, in our own previewer/renderer (`misterhorse/` is read-only) | [CHANGELOG](../CHANGELOG.md) |
+| 2 | Debug mode for the whole project, easy logs | **partial**: logger + CLI done; modules adopt it as they are rewritten | [DEBUGGING.md](DEBUGGING.md) |
+| 3 | Audio concatenation and overlapping (templates, `example.js` CLI option) | planned (core audio exists) | [AUDIO.md](AUDIO.md) |
+| 4 | Text/background contrast check and suggested colour | planned | [TEXT_AND_FONTS.md](TEXT_AND_FONTS.md) |
+| 5 | Multiple text layers with full attributes | partial (one text type exists) | [TEXT_AND_FONTS.md](TEXT_AND_FONTS.md) |
+| 6 | Google Fonts | planned | [TEXT_AND_FONTS.md](TEXT_AND_FONTS.md) |
+| 7 | User-installed fonts (personal use) | planned | [TEXT_AND_FONTS.md](TEXT_AND_FONTS.md) |
+| 8 | Watermark (text, SVG, image, icon) | planned (image layer works as a manual watermark) | [EXPORT_AND_WATERMARK.md](EXPORT_AND_WATERMARK.md) |
+| 9 | Landscape and portrait export from one project, fit and scroll position | partial (`--ratio`, fit modes exist) | [EXPORT_AND_WATERMARK.md](EXPORT_AND_WATERMARK.md) |
+| 10 | Text to SVG paths, animated draw/sketch | planned | [TEXT_AND_FONTS.md](TEXT_AND_FONTS.md) |
+| 11 | HTTP access for network rendering (desktop only) | planned | [NETWORK_AND_API.md](NETWORK_AND_API.md) |
+| 12 | Adapters, connections, REST API | planned | [NETWORK_AND_API.md](NETWORK_AND_API.md) |
+| 13 | Shared library: icons, graphics | planned | [NETWORK_AND_API.md](NETWORK_AND_API.md) |
+| 14 | Effects as plugins (4 packs done as JSON) | partial (data exists, no interpreter) | [EFFECTS_PLUGINS.md](EFFECTS_PLUGINS.md) |
+| 15 | Transition JSON documentation (all fields, all valid values) | **done (first version)** | [EFFECTS_JSON.md](EFFECTS_JSON.md) |
+| 16 | `llms.txt` and agent files | **done** | [llms.txt](../llms.txt) |
+| 17 | Coding standards, rewrite | standards **done**, rewrite planned | [CODING_STANDARDS.md](../CODING_STANDARDS.md) |
+| 18 | X/Y chart for in/out values, overflow-marked stage, graph-paper grid | **ignored for now** (as requested) | - |
+
+## Known engine issues
+
+Development and testing machines are Windows and Linux (macOS FFmpeg builds may lack `drawtext`). The engine targets FFmpeg 4.4 to 9.x.
+
+## Rewrite progress (linear naming + debug + comments)
+
+| Module | State |
+|---|---|
+| `shared_debug.js` | done |
+| `cli_1.js` (+ thin `bin/vforge.js`) | done |
+| `runner_4.js` | done |
+| `planner_2.js` | done (dry-run output proven identical to the old planner for all templates) |
+| `composition`, `compiler` (3), `schema`, `timeline`, plugins | to do, one at a time |
+
+## Build order
+
+1. **Milestone 1: Foundation.** Debug logger, linear-naming rewrite of the core (module by module), tests stay green.
+2. **Milestone 2: Text.** Text layer attributes, multiple text layers, contrast check, fonts (Google + user), text to SVG.
+3. **Milestone 3: Output.** Watermark, landscape/portrait export, audio concatenation/overlap template and `example.js` option.
+4. **Milestone 4: Effects.** Effect plugin loader, interpret the four JSON packs, decide the frame-render path for 3D/blur/clip effects.
+5. **Milestone 5: Network.** REST API, HTTP rendering, adapters/connections, shared library service.
+6. **Milestone 6: Web UI** (the old Phase 2), then desktop and mobile apps (the old Phase 3).
+
+## Open questions (decide before Milestone 2 and 4)
+
+- Text to SVG: use `opentype.js` / `fontkit` (pure JS, no native build) for glyph outlines? Recommended.
+- Frame rendering for 3D effects: headless Chromium (accurate, heavy) vs `@napi-rs/canvas` (light, no CSS 3D). Recommended: Chromium, optional install.
+- Google Fonts: download on demand and cache locally (needs internet once per font). Recommended.
+- Zod for validation (the old plan had a hand-written mini validator).
