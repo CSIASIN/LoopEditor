@@ -37,7 +37,8 @@ Development and testing machines are Windows and Linux (macOS FFmpeg builds may 
 | `cli_1.js` (+ thin `bin/vforge.js`) | done |
 | `runner_4.js` | done |
 | `planner_2.js` | done (dry-run output proven identical to the old planner for all templates) |
-| `composition`, `compiler` (3), `schema`, `timeline`, plugins | to do, one at a time |
+| `compiler_3.js` | done (filter graphs proven identical for all templates) |
+| `composition`, `schema`, `timeline`, plugins | to do, one at a time |
 
 ## Build order
 

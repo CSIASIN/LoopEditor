@@ -26,3 +26,21 @@
 | 04-vertical-social/04v4.mp4 | 2026-12-20 04:57 |  | ok |
 | 05-product-promo/05v4.mp4 | 2026-12-20 04:57 |  | ok |
 | 08-effects-lab/08v3.mp4 | 2026-12-20 04:57 |  | ok |
+| 01-slideshow-kenburns/01v5.mp4 | 2026-12-20 08:18 | compiler_3 rewrite (filter graphs identical) | ok |
+| 02-text-bg-image/02v4.mp4 | 2026-12-20 08:19 | compiler_3 rewrite (filter graphs identical) | ok |
+| 03-concat-videos/03v5.mp4 | 2026-12-20 08:19 | compiler_3 rewrite (filter graphs identical) | ok |
+| 04-vertical-social/04v5.mp4 | 2026-12-20 08:19 | compiler_3 rewrite (filter graphs identical) | ok |
+| 05-product-promo/05v5.mp4 | 2026-12-20 08:19 | compiler_3 rewrite (filter graphs identical) | ok |
+| 08-effects-lab/08v4.mp4 | 2026-12-20 08:19 | compiler_3 rewrite (filter graphs identical) | ok |
+| 01-slideshow-kenburns/01v6.mp4 | 2026-12-21 07:40 |  | ok |
+| 02-text-bg-image/02v5.mp4 | 2026-12-21 07:40 |  | ok |
+| 03-concat-videos/03v6.mp4 | 2026-12-21 07:40 |  | ok |
+| 04-vertical-social/04v6.mp4 | 2026-12-21 07:40 |  | ok |
+| 05-product-promo/05v6.mp4 | 2026-12-21 07:40 |  | ok |
+| 08-effects-lab/08v5.mp4 | 2026-12-21 07:40 |  | ok |
+| 01-slideshow-kenburns/01v7.mp4 | 2026-12-21 07:41 |  | ok |
+| 02-text-bg-image/02v6.mp4 | 2026-12-21 07:41 |  | ok |
+| 03-concat-videos/03v7.mp4 | 2026-12-21 07:41 |  | ok |
+| 04-vertical-social/04v7.mp4 | 2026-12-21 07:41 |  | ok |
+| 05-product-promo/05v7.mp4 | 2026-12-21 07:41 |  | ok |
+| 08-effects-lab/08v6.mp4 | 2026-12-21 07:41 |  | ok |

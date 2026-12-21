@@ -14,6 +14,7 @@ Format: [Keep a Changelog](https://keepachangelog.com/). Versioning: [SemVer](ht
 - The old hand-off document moved to `docs/legacy/videoforge-project-reference.md`.
 
 ### Added
+- `src/compiler_3.js` replaces `compiler.js` (filter graphs identical for all templates; children `compiler_3_a` ... `compiler_3_d`). Old export names still work. `test/compiler.test.js`.
 - `src/planner_2.js` replaces `planner.js` (same output, linear names `planner_2_a` to `planner_2_j`, debug logging, numbered comments). `createPlan()` and `serializePlan()` names still work.
 - `scripts/verify_1.js` / `npm run verify`: renders templates to versioned MP4s in `test-output/` with an `INDEX.md`.
 - Planner uses `-/filter_complex` on FFmpeg 8+ (old `-filter_complex_script` kept for 4.4 to 7.x).

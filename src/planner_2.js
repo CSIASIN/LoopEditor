@@ -3,7 +3,7 @@
 // Nothing is encoded here. The plan can be printed with --dry-run.
 //
 // Called by: composition.js, cli_1.js
-// Calls: timeline.js, compiler.js, probe.js, profiles.js, ffcaps.js, rasterize.js, plugins/index.js
+// Calls: timeline.js, compiler_3.js, probe.js, profiles.js, ffcaps.js, rasterize.js, plugins/index.js
 // Children (all in this file):
 //   planner_2_a  find and probe all media files
 //   planner_2_b  build the shared context object
@@ -21,7 +21,7 @@ import path from 'node:path';
 import { ENGINE_VERSION, sha1, even, n, fmtCmd, ffColor } from './util.js';
 import { getLayer } from './plugins/index.js';
 import { resolveTimeline } from './timeline.js';
-import { compileScene, compileFinal, safeFor } from './compiler.js';
+import { compileScene, compileFinal, safeFor } from './compiler_3.js';
 import { probeAll, ffprobe } from './probe.js';
 import { getProfile, encodeArgs } from './profiles.js';
 import { detectCaps, assumedCaps } from './ffcaps.js';
