@@ -1,0 +1,56 @@
+{
+  "schemaVersion": "1.0",
+  "meta": { "name": "text-layers" },
+  "composition": { "width": 1920, "height": 1080, "fps": 30, "background": "#101820" },
+  "scenes": [
+    {
+      "id": "styles",
+      "duration": 4,
+      "layers": [
+        { "type": "bg", "gradient": { "colors": ["#0f2027", "#2c5364"], "angle": 160 } },
+        {
+          "type": "text", "id": "title", "text": "loop editor text styles", "case": "title",
+          "size": 120, "weight": 800, "letterSpacing": 4, "y": "30%",
+          "gradient": { "colors": ["#ffd200", "#ff5f6d"], "angle": 90 },
+          "glow": { "color": "#ffd200", "radius": 14, "strength": 2 },
+          "animation": { "in": ["fade-in", "slide-up"] }
+        },
+        {
+          "type": "text", "id": "subtitle", "text": "italic, two shadows, word spacing", "case": "upper",
+          "size": 56, "fontStyle": "italic", "wordSpacing": 18, "y": "52%",
+          "shadow": [ { "x": 4, "y": 4, "blur": 2, "color": "#000000cc" }, { "x": -3, "y": -3, "color": "#00e5ff88" } ],
+          "animation": { "in": "fade-in" }
+        },
+        {
+          "type": "text", "id": "underlined", "text": "underline and strikethrough work too", "case": "lower",
+          "size": 44, "underline": true, "y": "68%"
+        },
+        {
+          "type": "text", "id": "lowcontrast", "text": "dark text on a dark scene: auto-fixed", "size": 40,
+          "color": "#223344", "contrast": "auto-fix", "y": "82%"
+        }
+      ]
+    },
+    {
+      "id": "box",
+      "duration": 4,
+      "background": "#16202a",
+      "layers": [
+        {
+          "type": "text", "id": "boxed", "text": "A rounded box with padding, left aligned text and a first line indent. This long sentence is cut to two lines with an ellipsis at the end because it is too long to fit.",
+          "size": 52, "align": "left", "maxWidth": "60%", "maxLines": 2, "overflowText": "ellipsis", "indent": 60,
+          "background": { "color": "#3b82f6", "radius": 28, "padding": 36 }, "x": "35%", "y": "35%",
+          "animation": { "in": ["fade-in", "slide-left"] }
+        },
+        {
+          "type": "text", "id": "warn-only", "text": "this one only warns (low contrast, default mode)", "size": 36,
+          "color": "#1e2a36", "y": "70%"
+        },
+        {
+          "type": "text", "id": "fixed-height", "text": "vertical align bottom", "size": 40, "height": 160, "verticalAlign": "bottom",
+          "width": "40%", "x": "75%", "y": "78%", "background": { "color": "#00000066", "radius": 12 }
+        }
+      ]
+    }
+  ]
+}

@@ -67,6 +67,10 @@ export function compiler_3(scene, ctx) {
     backgroundColor = scene.background;
   }
 
+  // Step 1: tell the layer plugins which scene they are in (the text plugin needs this for the contrast check).
+  ctx.currentLayers = scene.layers;
+  ctx.sceneBackground = scene.background;
+
   const layerSet = compiler_3_b({
     layers: scene.layers, ctx: ctx, inputBase: 0, baseLabel: 'base', prefix: 'l', overlayFormat: 'yuv444', canvasDuration: duration,
   });
@@ -558,6 +562,8 @@ export function compiler_3_d(timeline, chunkPaths, ctx, mode) {
     }
   }
 
+  ctx.currentLayers = timeline.globals;
+  ctx.sceneBackground = undefined;
   const globalSet = compiler_3_b({
     layers: timeline.globals, ctx: ctx, inputBase: inputs.length, baseLabel: videoLabel, prefix: 'g', overlayFormat: 'auto', canvasDuration: timeline.total,
   });

@@ -9,8 +9,8 @@ Status: `done` · `partial` · `planned` · `later`
 | 1 | Fix: `backface-visibility` for 3D previews | planned, in our own previewer/renderer (`misterhorse/` is read-only) | [CHANGELOG](../CHANGELOG.md) |
 | 2 | Debug mode for the whole project, easy logs | **partial**: logger + CLI done; modules adopt it as they are rewritten | [DEBUGGING.md](DEBUGGING.md) |
 | 3 | Audio concatenation and overlapping (templates, `example.js` CLI option) | planned (core audio exists) | [AUDIO.md](AUDIO.md) |
-| 4 | Text/background contrast check and suggested colour | planned | [TEXT_AND_FONTS.md](TEXT_AND_FONTS.md) |
-| 5 | Multiple text layers with full attributes | partial (one text type exists) | [TEXT_AND_FONTS.md](TEXT_AND_FONTS.md) |
+| 4 | Text/background contrast check and suggested colour | **done** (`src/shared_color.js`, `src/plugins/text.js`, `test/text.test.js`) | [TEXT_AND_FONTS.md](TEXT_AND_FONTS.md) |
+| 5 | Multiple text layers with full attributes | **done** (rich SVG attributes + `templates/09-text-layers.json`; fonts and SVG path animation are in rows 6, 7, 10) | [TEXT_AND_FONTS.md](TEXT_AND_FONTS.md) |
 | 6 | Google Fonts | planned | [TEXT_AND_FONTS.md](TEXT_AND_FONTS.md) |
 | 7 | User-installed fonts (personal use) | planned | [TEXT_AND_FONTS.md](TEXT_AND_FONTS.md) |
 | 8 | Watermark (text, SVG, image, icon) | planned (image layer works as a manual watermark) | [EXPORT_AND_WATERMARK.md](EXPORT_AND_WATERMARK.md) |
@@ -38,7 +38,9 @@ Development and testing machines are Windows and Linux (macOS FFmpeg builds may 
 | `runner_4.js` | done |
 | `planner_2.js` | done (dry-run output proven identical to the old planner for all templates) |
 | `compiler_3.js` | done (filter graphs proven identical for all templates) |
-| `composition`, `schema`, `timeline`, plugins | to do, one at a time |
+| `shared_color.js` | done (WCAG 2.1 contrast check) |
+| `plugins/text.js` | done (rich attributes, contrast check, linear naming `text_a` ... `text_f`) |
+| `composition`, `schema`, `timeline`, remaining plugins | to do, one at a time |
 
 ## Build order
 

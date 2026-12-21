@@ -44,3 +44,11 @@
 | 04-vertical-social/04v7.mp4 | 2026-12-21 07:41 |  | ok |
 | 05-product-promo/05v7.mp4 | 2026-12-21 07:41 |  | ok |
 | 08-effects-lab/08v6.mp4 | 2026-12-21 07:41 |  | ok |
+| 09-text-layers/09v1.mp4 | 2026-12-21 07:52 | text plugin: new attributes, contrast check | ok |
+| 01-slideshow-kenburns/01v7.mp4 | 2026-12-21 07:57 | text plugin: rich attributes and contrast check | ok |
+| 02-text-bg-image/02v7.mp4 | 2026-12-21 07:57 | text plugin: rich attributes and contrast check | ok |
+| 03-concat-videos/03v7.mp4 | 2026-12-21 07:57 | text plugin: rich attributes and contrast check | ok |
+| 04-vertical-social/04v7.mp4 | 2026-12-21 07:57 | text plugin: rich attributes and contrast check | ok |
+| 05-product-promo/05v7.mp4 | 2026-12-21 07:57 | text plugin: rich attributes and contrast check | ok |
+| 08-effects-lab/08v7.mp4 | 2026-12-21 07:57 | text plugin: rich attributes and contrast check | ok |
+| 09-text-layers/09v2.mp4 | 2026-12-21 07:57 | text plugin: rich attributes and contrast check | ok |

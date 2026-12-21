@@ -14,6 +14,10 @@ Format: [Keep a Changelog](https://keepachangelog.com/). Versioning: [SemVer](ht
 - The old hand-off document moved to `docs/legacy/videoforge-project-reference.md`.
 
 ### Added
+- `src/shared_color.js`: WCAG 2.1 contrast check helper (`parseColor`, `toHex`, `flatten`, `relativeLuminance`, `contrastRatio`, `minimumRatioFor`, `checkContrast`).
+- `src/plugins/text.js` rewritten with linear naming (`text_a` ... `text_f`), rich text attributes (`case`, `maxLines`, `overflowText`, `fontStyle`/`italic`, `wordSpacing`, `indent`, `direction`, `padding`, `verticalAlign`, `gradient`, multiple `shadow`s, `glow`, `underline`/`strikethrough`/`overline`, `contrast`/`contrastMin`), and contrast checking against the scene/layer backdrop.
+- `templates/09-text-layers.json`: example showcasing multiple rich text layers and contrast modes (`warn`, `auto-fix`).
+- `test/text.test.js`: unit tests for colour/contrast and the text layer plugin.
 - `src/compiler_3.js` replaces `compiler.js` (filter graphs identical for all templates; children `compiler_3_a` ... `compiler_3_d`). Old export names still work. `test/compiler.test.js`.
 - `src/planner_2.js` replaces `planner.js` (same output, linear names `planner_2_a` to `planner_2_j`, debug logging, numbered comments). `createPlan()` and `serializePlan()` names still work.
 - `scripts/verify_1.js` / `npm run verify`: renders templates to versioned MP4s in `test-output/` with an `INDEX.md`.

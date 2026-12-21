@@ -1,6 +1,6 @@
 # Text, Fonts and Colour Contrast
 
-Status: planned (the current `text` layer has the basics, see the legacy reference).
+Status: **partial** — text layer attributes and the WCAG 2.1 contrast check are implemented (`src/shared_color.js`, `src/plugins/text.js`, `templates/09-text-layers.json`). Google Fonts, user-installed fonts, and text-to-SVG path animation remain planned.
 
 ## Many text layers
 
@@ -30,7 +30,7 @@ Existing means it works now. All others are planned.
 | `fontFile` | path to a font file, existing |
 | `size` | px, existing |
 | `weight` | `100` to `900` in steps of 100, or `normal`, `bold` |
-| `style` | `normal`, `italic`, `oblique` |
+| `fontStyle` (or `italic: true`) / `style` | `normal`, `italic`, `oblique` (`fontStyle` and `italic: true` are implemented) |
 | `variation` | object like `{ "wdth": 110 }` for variable fonts |
 | `fallback` | list of family names |
 
