@@ -41,11 +41,11 @@
       <a href="docs/examples/example-video-4.mp4">example-video-4.mp4</a><br/>
       <sub>Product Promo — <a href="templates/05-product-promo.json">05-product-promo.json</a></sub>
     </td>
-    <td align="center" valign="top" width="33%">
-      <strong>example-video-5</strong><br/>
-      <a href="docs/examples/example-video-5.mp4"><img src="docs/examples/example-video-5.png" alt="example-video-5" width="260"/></a><br/>
-      <a href="docs/examples/example-video-5.mp4">example-video-5.mp4</a><br/>
-      <sub>Vertical Social 9:16 — <a href="templates/04-vertical-social.json">04-vertical-social.json</a></sub>
+   <td align="center" valign="top" width="33%">
+      <strong>example-video-1</strong><br/>
+      <a href="docs/examples/example-video-1.mp4"><img src="docs/examples/example-video-1.png" alt="example-video-1" width="260"/></a><br/>
+      <a href="docs/examples/example-video-1.mp4">example-video-1.mp4</a><br/>
+      <sub>Text-to-SVG Path Draw &amp; Sketch — <a href="templates/10-text-svg-draw.json">10-text-svg-draw.json</a></sub>
     </td>
     <td align="center" valign="top" width="33%">
       <strong>example-video-6</strong><br/>
