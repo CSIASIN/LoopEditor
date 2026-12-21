@@ -3,18 +3,32 @@
   "version": "0.1.0",
   "description": "Schema-first, layer/timeline video generator on top of FFmpeg (LoopEditor)",
   "license": "MIT",
-  "repository": { "type": "git", "url": "git+https://github.com/CSIASIN/LoopEditor.git" },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/CSIASIN/LoopEditor.git"
+  },
   "homepage": "https://github.com/CSIASIN/LoopEditor",
-  "bugs": { "url": "https://github.com/CSIASIN/LoopEditor/issues" },
+  "bugs": {
+    "url": "https://github.com/CSIASIN/LoopEditor/issues"
+  },
   "type": "module",
-  "bin": { "vforge": "bin/vforge.js" },
+  "bin": {
+    "vforge": "bin/vforge.js"
+  },
   "main": "src/index.js",
-  "engines": { "node": ">=18.3" },
+  "engines": {
+    "node": ">=18.3"
+  },
   "scripts": {
     "test": "node --test test/*.test.js",
     "assets": "node scripts/make-assets.js",
     "verify": "node scripts/verify_1.js",
     "demo": "node bin/vforge.js render templates/02-text-bg-image.json --profile draft-480p-fast --out out/demo.mp4"
   },
-  "optionalDependencies": { "@resvg/resvg-js": "^2.6.0" }
+  "optionalDependencies": {
+    "@resvg/resvg-js": "^2.6.0"
+  },
+  "dependencies": {
+    "opentype.js": "^2.0.2"
+  }
 }

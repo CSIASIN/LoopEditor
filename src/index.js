@@ -14,6 +14,13 @@ export {
   resolveFont,
   checkFontSharingWarnings,
 } from './shared_fonts.js';
+export {
+  extractTextPaths,
+  renderDrawFrameSvg,
+  estimatePathLength,
+  normalizeDrawOptions,
+  computeDrawTotalDuration,
+} from './shared_text_svg.js';
 export { registerLayer, getLayer, layerTypes } from './plugins/index.js';
 export { PROFILES } from './profiles.js';
 export { migrate, normalize, interpolate, MIGRATIONS } from './schema.js';

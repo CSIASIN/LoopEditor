@@ -15,7 +15,7 @@ Status: `done` · `partial` · `planned` · `later`
 | 7 | User-installed fonts (personal use) | **done** (`src/shared_fonts.js`, `vforge fonts install`, `personalOnly` tracking; `.ttf`/`.otf` supported) | [TEXT_AND_FONTS.md](TEXT_AND_FONTS.md) |
 | 8 | Watermark (text, SVG, image, icon) | planned (image layer works as a manual watermark) | [EXPORT_AND_WATERMARK.md](EXPORT_AND_WATERMARK.md) |
 | 9 | Landscape and portrait export from one project, fit and scroll position | partial (`--ratio`, fit modes exist) | [EXPORT_AND_WATERMARK.md](EXPORT_AND_WATERMARK.md) |
-| 10 | Text to SVG paths, animated draw/sketch | planned | [TEXT_AND_FONTS.md](TEXT_AND_FONTS.md) |
+| 10 | Text to SVG paths, animated draw/sketch | **done** (`src/shared_text_svg.js`, `opentype.js`, `templates/10-text-svg-draw.json`) | [TEXT_AND_FONTS.md](TEXT_AND_FONTS.md) |
 | 11 | HTTP access for network rendering (desktop only) | planned | [NETWORK_AND_API.md](NETWORK_AND_API.md) |
 | 12 | Adapters, connections, REST API | planned | [NETWORK_AND_API.md](NETWORK_AND_API.md) |
 | 13 | Shared library: icons, graphics | planned | [NETWORK_AND_API.md](NETWORK_AND_API.md) |
@@ -40,6 +40,7 @@ Development and testing machines are Windows and Linux (macOS FFmpeg builds may 
 | `compiler_3.js` | done (filter graphs proven identical for all templates) |
 | `shared_color.js` | done (WCAG 2.1 contrast check) |
 | `shared_fonts.js` | done (Google Fonts + user fonts library, `personalOnly` warnings) |
+| `shared_text_svg.js` | done (text-to-SVG glyph outlines + draw/sketch frame generator) |
 | `plugins/text.js` | done (rich attributes, contrast check, font library resolution, linear naming `text_a` ... `text_f`) |
 | `composition`, `schema`, `timeline`, remaining plugins | to do, one at a time |
 

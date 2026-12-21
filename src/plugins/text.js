@@ -10,12 +10,25 @@
 //   svg       rich styling: weight, italic, spacing, shadows, glow, gradient, underline, rounded box, rotation
 // Full list of attributes and allowed values: docs/TEXT_AND_FONTS.md
 
+import fs from 'node:fs';
+import path from 'node:path';
 import { registerLayer } from './registry.js';
 import { len, anchorOf } from '../units.js';
 import { ffColor, cssColor, fpath, q, sha1, n, xmlEscape } from '../util.js';
 import { audioSrcDuration } from './common.js';
 import { checkContrast, minimumRatioFor } from '../shared_color.js';
 import { resolveFont } from '../shared_fonts.js';
+import { parseEase } from '../easing.js';
+import {
+  DRAW_MODES,
+  DRAW_DIRECTIONS,
+  DRAW_SCOPES,
+  findSystemFallbackFont,
+  extractTextPaths,
+  normalizeDrawOptions,
+  computeDrawTotalDuration,
+  renderDrawFrameSvg,
+} from '../shared_text_svg.js';
 import { getDebugger } from '../shared_debug.js';
 
 const CASE_VALUES = ['none', 'upper', 'lower', 'title'];
@@ -519,6 +532,38 @@ registerLayer({
         err(decorationNames[i], 'true | false');
       }
     }
+    if (layer.draw !== undefined && layer.draw !== false && layer.draw !== true) {
+      if (layer.draw === null || typeof layer.draw !== 'object') {
+        err('draw', 'true | false | { mode, direction, scope, duration, stagger, easing, strokeColor, strokeWidth }');
+      } else {
+        const draw = layer.draw;
+        if (draw.mode !== undefined && DRAW_MODES.includes(draw.mode) === false) {
+          err('draw.mode', DRAW_MODES.join(' | '));
+        }
+        if (draw.direction !== undefined && DRAW_DIRECTIONS.includes(draw.direction) === false) {
+          err('draw.direction', DRAW_DIRECTIONS.join(' | '));
+        }
+        if (draw.scope !== undefined && DRAW_SCOPES.includes(draw.scope) === false) {
+          err('draw.scope', DRAW_SCOPES.join(' | '));
+        }
+        if (draw.duration !== undefined && !(draw.duration > 0)) {
+          err('draw.duration', 'number greater than 0 (seconds)');
+        }
+        if (draw.stagger !== undefined && !(draw.stagger >= 0)) {
+          err('draw.stagger', 'number 0 or more (seconds)');
+        }
+        if (draw.strokeWidth !== undefined && !(draw.strokeWidth > 0)) {
+          err('draw.strokeWidth', 'number greater than 0 (px)');
+        }
+        if (draw.easing !== undefined) {
+          try {
+            parseEase(draw.easing);
+          } catch (error) {
+            err('draw.easing', error.message);
+          }
+        }
+      }
+    }
   },
 
   naturalDuration: audioSrcDuration,
@@ -569,6 +614,111 @@ registerLayer({
         if (resolvedFont.personalOnly === true) {
           log.info('personal-only font used (do not bundle for sharing)', { layer: layer.id, font: layer.font });
         }
+      }
+    }
+
+    // Text-to-SVG path draw/sketch animation path (uses opentype.js glyph outlines + frame sequence).
+    if (layer.draw) {
+      if (!ctx.rasterizer) {
+        ctx.warn('text layer "' + layer.id + '": draw animation requires an SVG rasterizer, falling back to drawtext');
+        renderer = 'drawtext';
+      } else {
+        let drawFontPath = effectiveFontFile;
+        if (!drawFontPath) {
+          drawFontPath = findSystemFallbackFont();
+        }
+        if (!drawFontPath) {
+          throw new Error('text layer "' + layer.id + '": draw animation needs a .ttf or .otf font file (none found on system).');
+        }
+        let paddingValue = 0;
+        if (layer.background && layer.background.padding !== undefined) {
+          paddingValue = layer.background.padding;
+        }
+        if (layer.padding !== undefined) {
+          paddingValue = layer.padding;
+        }
+        let fixedHeight = undefined;
+        if (layer.height !== undefined && layer.height !== 'auto') {
+          fixedHeight = len(layer.height, ctx.H, ctx.S);
+        }
+        let letterSpacingPx = 0;
+        if (layer.letterSpacing !== undefined) {
+          letterSpacingPx = layer.letterSpacing * ctx.S;
+        }
+        let wordSpacingPx = 0;
+        if (layer.wordSpacing !== undefined) {
+          wordSpacingPx = layer.wordSpacing * ctx.S;
+        }
+        let indentPx = 0;
+        if (layer.indent !== undefined) {
+          indentPx = layer.indent * ctx.S;
+        }
+        const layout = extractTextPaths(drawFontPath, text, {
+          size: size,
+          maxWidth: maxWidth,
+          align: layer.align,
+          lineHeight: layer.lineHeight,
+          letterSpacing: letterSpacingPx,
+          wordSpacing: wordSpacingPx,
+          indent: indentPx,
+          padding: paddingValue * ctx.S,
+          maxLines: layer.maxLines,
+          overflowText: layer.overflowText,
+          height: fixedHeight,
+          verticalAlign: layer.verticalAlign,
+        });
+        const drawOpts = normalizeDrawOptions(layer.draw, size);
+        // Scale stroke width with the render profile scale.
+        if (typeof layer.draw === 'object' && layer.draw.strokeWidth !== undefined) {
+          drawOpts.strokeWidth = layer.draw.strokeWidth * ctx.S;
+        }
+        const animDuration = Math.min(duration, computeDrawTotalDuration(layout, drawOpts));
+        const animFrames = Math.max(2, Math.ceil(animDuration * ctx.fps) + 1);
+        const seqKey = sha1([drawFontPath, text, size, maxWidth, layer.align, fillColor, layer.background, drawOpts, ctx.fps, duration]);
+        const assetsFolder = path.dirname(ctx.assetPath('placeholder', 'png'));
+        const seqDir = path.join(assetsFolder, 'draw-' + seqKey);
+        // Step 1: pad the final frame number to 5 digits (for example 00042).
+        const lastFrameName = 'frame_' + String(animFrames).padStart(5, '0') + '.png';
+        const lastFramePath = path.join(seqDir, lastFrameName);
+        const patternPath = path.join(seqDir, 'frame_%05d.png');
+
+        const styleOptions = {
+          fillColor: fillColor,
+          background: layer.background,
+          scale: ctx.S,
+        };
+
+        async function produceDrawFrames() {
+          // Step 2: create the frame sequence folder if missing.
+          fs.mkdirSync(seqDir, { recursive: true });
+          const batchSize = 4;
+          for (let startIdx = 1; startIdx <= animFrames; startIdx = startIdx + batchSize) {
+            const batch = [];
+            for (let f = startIdx; f < startIdx + batchSize && f <= animFrames; f = f + 1) {
+              const timeSec = (f - 1) / ctx.fps;
+              const frameName = 'frame_' + String(f).padStart(5, '0') + '.png';
+              const framePath = path.join(seqDir, frameName);
+              const svg = renderDrawFrameSvg(layout, drawOpts, timeSec, styleOptions);
+              batch.push(ctx.rasterize(svg, framePath));
+            }
+            // Step 3: rasterize up to 4 frames in parallel.
+            await Promise.all(batch);
+          }
+        }
+
+        const seqDuration = animFrames / ctx.fps;
+        let filterText = '[' + inputIndex + ':v]format=rgba[' + out + ']';
+        if (duration > seqDuration + 0.01) {
+          const holdSeconds = duration - seqDuration;
+          filterText = '[' + inputIndex + ':v]tpad=stop_mode=clone:stop_duration=' + n(holdSeconds) + ',format=rgba[' + out + ']';
+        }
+        log.exit({ renderer: 'svg-draw', frames: animFrames, w: layout.width, h: layout.height });
+        return {
+          inputs: [{ args: ['-framerate', String(ctx.fps), '-i', patternPath], path: lastFramePath }],
+          size: { w: layout.width, h: layout.height },
+          filters: [filterText],
+          jobs: [{ path: lastFramePath, produce: produceDrawFrames }],
+        };
       }
     }
 

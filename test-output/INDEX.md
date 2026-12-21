@@ -59,3 +59,11 @@
 | 05-product-promo/05v8.mp4 | 2026-12-21 08:27 | font library: Google Fonts, user fonts, CLI | ok |
 | 08-effects-lab/08v8.mp4 | 2026-12-21 08:27 | font library: Google Fonts, user fonts, CLI | ok |
 | 09-text-layers/09v3.mp4 | 2026-12-21 08:27 | font library: Google Fonts, user fonts, CLI | ok |
+| 01-slideshow-kenburns/01v9.mp4 | 2026-12-21 09:51 | text to SVG paths: sketch and draw animation | ok |
+| 02-text-bg-image/02v9.mp4 | 2026-12-21 09:51 | text to SVG paths: sketch and draw animation | ok |
+| 03-concat-videos/03v9.mp4 | 2026-12-21 09:51 | text to SVG paths: sketch and draw animation | ok |
+| 04-vertical-social/04v9.mp4 | 2026-12-21 09:51 | text to SVG paths: sketch and draw animation | ok |
+| 05-product-promo/05v9.mp4 | 2026-12-21 09:51 | text to SVG paths: sketch and draw animation | ok |
+| 08-effects-lab/08v9.mp4 | 2026-12-21 09:51 | text to SVG paths: sketch and draw animation | ok |
+| 09-text-layers/09v4.mp4 | 2026-12-21 09:51 | text to SVG paths: sketch and draw animation | ok |
+| 10-text-svg-draw/10v1.mp4 | 2026-12-21 09:52 | text to SVG paths: sketch and draw animation | ok |

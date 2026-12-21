@@ -14,6 +14,10 @@ Format: [Keep a Changelog](https://keepachangelog.com/). Versioning: [SemVer](ht
 - The old hand-off document moved to `docs/legacy/videoforge-project-reference.md`.
 
 ### Added
+- `src/shared_text_svg.js`: text-to-SVG path extraction and draw/sketch animation powered by `opentype.js` (`outline`, `fill-after`, `sketch`; `left-to-right`, `right-to-left`, `bottom-to-top`, `top-to-bottom`, `path-order`; `all`, `lines`, `words`, `characters`).
+- `src/plugins/text.js`: added `draw` validation and PNG sequence rendering (`frame_%05d.png` with `tpad` hold) for animated SVG text outlines.
+- `templates/10-text-svg-draw.json`: example showcasing `path-order` draw, `bottom-to-top` reveal, and `sketch` word animation.
+- `test/text-svg.test.js`: unit tests for path length estimation, glyph extraction, SVG frame generation, validation, and planning.
 - `src/shared_fonts.js`: font library supporting an offline Google Fonts catalog (`searchGoogleFonts`), Google Fonts CSS2 download and caching (`addGoogleFont`, `parseGoogleFontsCss`), user-installed `.ttf`/`.otf` fonts with license & `personalOnly` tracking (`installUserFont`), `listFonts`, `removeFont`, `resolveFont`, and `checkFontSharingWarnings`.
 - `src/cli_1.js`: added `vforge fonts` subcommands (`list`, `search`, `add-google`, `install`, `remove`) and `--fonts-dir`, `--weights`, `--italic`, `--family`, `--weight`, `--style`, `--license` flags.
 - `src/plugins/text.js`, `src/planner_2.js`, `src/rasterize.js`: integrated font library lookup for `drawtext` (`fontfile=...`) and SVG rendering (`@font-face` + `resvg` `fontDirs` / temporary `FONTCONFIG_FILE` only when library fonts exist).

@@ -1,0 +1,72 @@
+{
+  "schemaVersion": "1.0",
+  "meta": { "name": "text-svg-draw" },
+  "composition": { "width": 1920, "height": 1080, "fps": 30, "background": "#0f172a" },
+  "scenes": [
+    {
+      "id": "path-order-draw",
+      "duration": 3.5,
+      "layers": [
+        { "type": "bg", "gradient": { "colors": ["#0f172a", "#1e293b"], "angle": 145 } },
+        {
+          "type": "text",
+          "id": "outline-title",
+          "text": "LoopEditor",
+          "size": 180,
+          "color": "#38bdf8",
+          "y": "50%",
+          "draw": {
+            "mode": "fill-after",
+            "direction": "path-order",
+            "scope": "characters",
+            "duration": 0.65,
+            "stagger": 0.09,
+            "easing": "ease-out",
+            "strokeColor": "#f8fafc",
+            "strokeWidth": 4
+          }
+        }
+      ]
+    },
+    {
+      "id": "bottom-to-top-sketch",
+      "duration": 3.5,
+      "background": "#111827",
+      "layers": [
+        {
+          "type": "text",
+          "id": "rise-title",
+          "text": "SKETCH MODE",
+          "size": 150,
+          "color": "#fbbf24",
+          "y": "38%",
+          "draw": {
+            "mode": "fill-after",
+            "direction": "bottom-to-top",
+            "scope": "characters",
+            "duration": 0.7,
+            "stagger": 0.08,
+            "easing": "ease-out"
+          }
+        },
+        {
+          "type": "text",
+          "id": "sketch-sub",
+          "text": "Drawn from SVG outlines",
+          "size": 76,
+          "color": "#e2e8f0",
+          "y": "64%",
+          "draw": {
+            "mode": "sketch",
+            "direction": "left-to-right",
+            "scope": "words",
+            "duration": 0.55,
+            "stagger": 0.22,
+            "strokeColor": "#38bdf8",
+            "strokeWidth": 3
+          }
+        }
+      ]
+    }
+  ]
+}

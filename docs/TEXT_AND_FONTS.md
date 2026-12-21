@@ -1,6 +1,6 @@
 # Text, Fonts and Colour Contrast
 
-Status: **partial** — text layer attributes and the WCAG 2.1 contrast check are implemented (`src/shared_color.js`, `src/plugins/text.js`, `templates/09-text-layers.json`). Google Fonts, user-installed fonts, and text-to-SVG path animation remain planned.
+Status: **done** for Milestone 2 core — text layer attributes, WCAG 2.1 contrast check (`src/shared_color.js`), font library (`src/shared_fonts.js`), and text-to-SVG path draw/sketch animation (`src/shared_text_svg.js`, `templates/10-text-svg-draw.json`) are implemented.
 
 ## Many text layers
 
@@ -121,28 +121,26 @@ A font library lives in `library/fonts/` (per user, ignored by git; override wit
 - Personal-use fonts are marked `personalOnly: true`. `checkFontSharingWarnings(ir)` warns when a personal-only font is used in a project being shared or published through the network API, and it never copies the font file into shared or exported project bundles.
 - Fonts are never uploaded anywhere by LoopEditor.
 
-## Text to SVG paths (sketch animation)
+## Text to SVG paths (sketch animation) (**implemented**: `src/shared_text_svg.js`, `templates/10-text-svg-draw.json`)
 
 Idea: convert text into SVG outlines, then animate the path.
 
-1. Load the font file with a pure JS font library (planned: `opentype.js`).
-2. Convert each glyph to an SVG `<path>` (this also gives exact measuring, so wrapping becomes correct).
+1. Load the font file with `opentype.js` (uses `fontFile`, the font library, or a system TTF/OTF fallback).
+2. Convert each glyph to an SVG `<path>` (exact measuring and wrapping via `font.getAdvanceWidth`).
 3. Place glyphs using the spacing attributes above.
-4. Animate with the path draw technique: `stroke-dasharray` and `stroke-dashoffset`.
+4. Animate with `stroke-dasharray` / `stroke-dashoffset` (`path-order`) or a per-glyph `<clipPath>` reveal (`left-to-right`, `right-to-left`, `bottom-to-top`, `top-to-bottom`).
 
-Planned animation options:
+Animation options on a `text` layer (`draw: true` or object):
 
 | Field | Values | Meaning |
 |---|---|---|
-| `draw.mode` | `outline`, `fill-after`, `sketch` | outline only, outline then fill, or hand-drawn style strokes |
+| `draw.mode` | `outline`, `fill-after`, `sketch` | outline only, outline then fill, or double-stroke sketch style |
 | `draw.direction` | `left-to-right`, `right-to-left`, `bottom-to-top`, `top-to-bottom`, `path-order` | order of reveal |
 | `draw.scope` | `all`, `lines`, `words`, `characters` | what is staggered |
-| `draw.duration` | seconds | per scope item |
+| `draw.duration` | seconds (default `0.6`) | per scope item |
 | `draw.stagger` | seconds | delay between items |
-| `draw.easing` | named easing or cubic-bezier | |
+| `draw.easing` | named easing or cubic-bezier (default `ease-out`) | easing curve |
+| `draw.strokeColor` | colour (defaults to text colour) | outline stroke colour |
+| `draw.strokeWidth` | px | outline stroke width |
 
-`bottom-to-top` for letters means each letter fills from its lowest point up (done with a moving clip mask),
-`path-order` follows the stroke order of the outline.
-
-Frames are rendered through the SVG rasterizer path already in the engine, then composited by FFmpeg.
-Plain (non-animated) text keeps the fast `drawtext` path.
+`bottom-to-top` for letters reveals each letter from its lowest point up using a moving clip mask; `path-order` follows the stroke order of the outline. Frames are rasterized into a cached PNG sequence (`frame_%05d.png`), composited by FFmpeg, and held on the final frame with `tpad` for the rest of the layer duration. Plain (non-animated) text keeps the fast `drawtext` path.
