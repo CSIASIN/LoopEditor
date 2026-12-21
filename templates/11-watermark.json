@@ -1,0 +1,59 @@
+{
+  "schemaVersion": "1.0",
+  "meta": { "name": "watermark-demo" },
+  "composition": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "background": "#0f172a",
+    "safeZone": "title-safe",
+    "watermark": {
+      "type": "image",
+      "src": "../assets/logo.png",
+      "position": "bottom-right",
+      "margin": 24,
+      "width": "12%",
+      "opacity": 0.75,
+      "safe": true,
+      "animation": "fade",
+      "perExport": {
+        "9:16": {
+          "position": "top-right",
+          "width": "18%"
+        }
+      }
+    }
+  },
+  "scenes": [
+    {
+      "id": "photo-scene",
+      "duration": 3,
+      "layers": [
+        { "type": "image", "src": "../assets/photo1.jpg", "fit": "cover", "motion": "ken-burns" },
+        {
+          "type": "text",
+          "text": "Composition Watermark",
+          "size": 96,
+          "weight": "bold",
+          "y": "45%",
+          "shadow": { "x": 3, "y": 3, "blur": 6, "color": "#000000aa" }
+        }
+      ]
+    },
+    {
+      "id": "gradient-scene",
+      "duration": 3,
+      "transition": { "type": "fade", "duration": 0.5 },
+      "layers": [
+        { "type": "bg", "gradient": { "colors": ["#0f2027", "#2c5364"], "angle": 135 } },
+        {
+          "type": "text",
+          "text": "Image, SVG, Text & Icon\nwith perExport placement",
+          "size": 72,
+          "color": "#f8fafc",
+          "y": "50%"
+        }
+      ]
+    }
+  ]
+}

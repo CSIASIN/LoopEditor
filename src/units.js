@@ -1,6 +1,6 @@
 export const ANCHORS = {
   'top-left': [0, 0], 'top-center': [0.5, 0], 'top-right': [1, 0],
-  'center-left': [0, 0.5], center: [0.5, 0.5], 'center-right': [1, 0.5],
+  'center-left': [0, 0.5], 'middle-left': [0, 0.5], center: [0.5, 0.5], 'center-right': [1, 0.5], 'middle-right': [1, 0.5],
   'bottom-left': [0, 1], 'bottom-center': [0.5, 1], 'bottom-right': [1, 1],
 };
 export function anchorOf(a = 'center') {

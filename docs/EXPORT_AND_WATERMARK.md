@@ -32,8 +32,7 @@ For a picture larger than the frame, `focal` can be animated with `keyframes` (`
 
 ## Watermark
 
-Status: planned. A watermark is a global layer that is shown for the whole video. Today you can already use a global
-`image` layer. The dedicated `watermark` option on the composition makes it one setting.
+Status: **implemented** (`src/shared_watermark.js`, `templates/11-watermark.json`). A watermark is expanded automatically into a top-most global layer (`id: "__watermark__"`, `zIndex: 9999`). Built-in icons: `play`, `star`, `heart`, `check`, `sparkles`, `camera`, `music`, `film`, `badge`, `copyright` (custom icons in `library/icons/<id>.svg` take precedence).
 
 ```json
 "watermark": {
@@ -50,14 +49,15 @@ Status: planned. A watermark is a global layer that is shown for the whole video
 | Field | Values | Meaning |
 |---|---|---|
 | `type` | `text`, `svg`, `image`, `icon` | kind of watermark |
-| `src` | file path | for `image` and `svg` |
+| `src` | file path | for `image` and `svg` (or inline `svg` markup for `svg`) |
 | `text` | string | for `text`. Also accepts the text layer style fields |
-| `icon` | id from the shared library | for `icon` (see [NETWORK_AND_API.md](NETWORK_AND_API.md)) |
+| `icon` | id from `library/icons/` or built-in list | for `icon` (optional `color` tints `currentColor`) |
 | `position` | `top-left`, `top-center`, `top-right`, `middle-left`, `center`, `middle-right`, `bottom-left`, `bottom-center`, `bottom-right` | one fixed spot. A value such as `top-bottom` is not valid |
-| `margin` | px | distance from the edges |
-| `width` | px or `%` | height follows the aspect ratio |
-| `opacity` | 0 to 1 | |
-| `safe` | `true/false` | keep inside the platform safe zone |
+| `margin` | px (default `24`) | distance from the edges |
+| `width` | px or `%` | height follows the aspect ratio (image/svg) or stays square (icon) |
+| `height` | px, `%`, or `"auto"` | optional explicit height |
+| `opacity` | 0 to 1 (default `0.7`) | |
+| `safe` | `true/false` (default `true`) | keep inside the platform safe zone |
 | `from`, `to` | seconds | optional time range (default whole video) |
-| `animation` | `none`, `fade`, or an effect id | optional |
-| `perExport` | `{ "9:16": { "position": "bottom-center" } }` | different spot per output shape |
+| `animation` | `"none"`, `"fade"`, or animation object | optional |
+| `perExport` | `{ "9:16": { "position": "bottom-center" } }` | overrides matched by explicit ratio, reduced `W:H`, or `portrait`/`landscape`/`square` |

@@ -5,6 +5,7 @@ import { ANCHORS, SAFE_ZONES } from './units.js';
 import { FIT_MODES } from './fit.js';
 import { parseEase } from './easing.js';
 import { PRESETS_IN, PRESETS_OUT, CONTINUOUS } from './animation.js';
+import { expandWatermarkToGlobalLayer } from './shared_watermark.js';
 
 export const XFADE = new Set(['fade', 'fadeblack', 'fadewhite', 'fadegrays', 'dissolve', 'wipeleft', 'wiperight', 'wipeup', 'wipedown',
   'slideleft', 'slideright', 'slideup', 'slidedown', 'smoothleft', 'smoothright', 'smoothup', 'smoothdown', 'circlecrop', 'rectcrop',
@@ -43,7 +44,7 @@ export function interpolate(doc, vars = {}) {
 const COMMON_PATH_KEYS = ['src', 'fontFile'];
 const resolveP = (p, dir) => (typeof p !== 'string' || /^(https?:)?\/\//.test(p) || path.isAbsolute(p) ? p : path.resolve(dir, p));
 
-export function normalize(input, { baseDir = process.cwd() } = {}) {
+export function normalize(input, { baseDir = process.cwd(), ratio } = {}) {
   const errors = [];
   const err = (p, m) => errors.push({ path: p, message: m });
   const doc = migrate(structuredClone(input));
@@ -122,6 +123,16 @@ export function normalize(input, { baseDir = process.cwd() } = {}) {
     return sc;
   });
   const globalLayers = (doc.global ?? []).map((l, j) => layer(l, `global[${j}]`, 'g')).filter(Boolean);
+
+  if (c.watermark !== undefined && c.watermark !== null && c.watermark !== false) {
+    const wmRaw = expandWatermarkToGlobalLayer(c.watermark, { width: c.width, height: c.height, ratio: ratio, baseDir: baseDir, err: err });
+    if (wmRaw !== null) {
+      const wmLayer = layer(wmRaw, 'composition.watermark', 'g');
+      if (wmLayer) {
+        globalLayers.push(wmLayer);
+      }
+    }
+  }
 
   if (errors.length) throw new ValidationError(errors);
   return { schemaVersion: SCHEMA_VERSION, meta: doc.meta ?? {}, composition: c, scenes, global: globalLayers };

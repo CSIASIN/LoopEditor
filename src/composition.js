@@ -39,6 +39,8 @@ export class Composition {
   scene(opts = {}, layers = []) { const s = { ...opts, layers }; if (s.id === undefined) delete s.id; if (!s.transition) delete s.transition; this.scenes.push(s); return this; }
   /** Persistent layer over the whole timeline (watermark, background music, captions). duration defaults to "end". */
   global(layer) { this.globalLayers.push(layer); return this; }
+  /** Set a composition-level watermark (text, svg, image, or icon). */
+  watermark(options) { this.composition.watermark = options; return this; }
   toJSON() { return { schemaVersion: SCHEMA_VERSION, meta: this.meta, variables: this.variables, composition: this.composition, scenes: this.scenes, global: this.globalLayers }; }
   ir(opts = {}) { return prepare(this.toJSON(), { baseDir: this.baseDir, ...opts }); }
   async plan(opts = {}) { return createPlan(this.ir({ vars: opts.vars, ratio: opts.ratio, size: opts.size }), opts); }

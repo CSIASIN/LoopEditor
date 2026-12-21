@@ -15,6 +15,9 @@ Format: [Keep a Changelog](https://keepachangelog.com/). Versioning: [SemVer](ht
 - The old hand-off document moved to `docs/legacy/videoforge-project-reference.md`.
 
 ### Added
+- `src/shared_watermark.js`: composition-level `watermark` option supporting `image`, `svg` (file or inline), `text` (forwards all text style fields), and `icon` (10 built-in icons + `library/icons/` lookup), plus `position` (all 9 spots including `middle-left`/`middle-right`), `margin`, `width`/`height`, `opacity`, `safe`, `from`/`to`, `animation` (`none`/`fade`/object), and `perExport` overrides.
+- `src/schema.js`, `src/project.js`, `src/composition.js`, `src/units.js`: integrated watermark expansion into IR normalization, added `Composition.watermark()`, and added `middle-left`/`middle-right` anchor aliases.
+- `templates/11-watermark.json` and `test/watermark.test.js`.
 - `src/shared_text_svg.js`: text-to-SVG path extraction and draw/sketch animation powered by `opentype.js` (`outline`, `fill-after`, `sketch`; `left-to-right`, `right-to-left`, `bottom-to-top`, `top-to-bottom`, `path-order`; `all`, `lines`, `words`, `characters`).
 - `src/plugins/text.js`: added `draw` validation and PNG sequence rendering (`frame_%05d.png` with `tpad` hold) for animated SVG text outlines.
 - `templates/10-text-svg-draw.json`: example showcasing `path-order` draw, `bottom-to-top` reveal, and `sketch` word animation.

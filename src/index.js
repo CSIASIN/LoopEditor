@@ -21,6 +21,15 @@ export {
   normalizeDrawOptions,
   computeDrawTotalDuration,
 } from './shared_text_svg.js';
+export {
+  WATERMARK_TYPES,
+  WATERMARK_POSITIONS,
+  BUILTIN_ICONS,
+  computeAspectRatioLabel,
+  resolveWatermarkIcon,
+  resolveWatermarkForExport,
+  expandWatermarkToGlobalLayer,
+} from './shared_watermark.js';
 export { registerLayer, getLayer, layerTypes } from './plugins/index.js';
 export { PROFILES } from './profiles.js';
 export { migrate, normalize, interpolate, MIGRATIONS } from './schema.js';

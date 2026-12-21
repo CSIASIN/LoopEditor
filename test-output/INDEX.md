@@ -68,3 +68,12 @@
 | 09-text-layers/09v4.mp4 | 2026-12-21 09:51 | text to SVG paths: sketch and draw animation | ok |
 | 10-text-svg-draw/10v1.mp4 | 2026-12-21 09:52 | text to SVG paths: sketch and draw animation | ok |
 | 10-text-svg-draw/10v2.mp4 | 2026-12-21 11:19 | README test videos grid check | ok |
+| 01-slideshow-kenburns/01v10.mp4 | 2026-12-21 12:29 | watermark option: image, text, svg, icon, perExport | ok |
+| 02-text-bg-image/02v10.mp4 | 2026-12-21 12:29 | watermark option: image, text, svg, icon, perExport | ok |
+| 03-concat-videos/03v10.mp4 | 2026-12-21 12:29 | watermark option: image, text, svg, icon, perExport | ok |
+| 04-vertical-social/04v10.mp4 | 2026-12-21 12:29 | watermark option: image, text, svg, icon, perExport | ok |
+| 05-product-promo/05v10.mp4 | 2026-12-21 12:29 | watermark option: image, text, svg, icon, perExport | ok |
+| 08-effects-lab/08v10.mp4 | 2026-12-21 12:29 | watermark option: image, text, svg, icon, perExport | ok |
+| 09-text-layers/09v5.mp4 | 2026-12-21 12:29 | watermark option: image, text, svg, icon, perExport | ok |
+| 10-text-svg-draw/10v3.mp4 | 2026-12-21 12:29 | watermark option: image, text, svg, icon, perExport | ok |
+| 11-watermark/11v1.mp4 | 2026-12-21 12:29 | watermark option: image, text, svg, icon, perExport | ok |
