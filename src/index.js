@@ -3,6 +3,17 @@ export { prepare, loadProject } from './project.js';
 export { createPlan, serializePlan } from './planner_2.js';
 export { execute, runner_4 } from './runner_4.js';
 export { configureDebug, getDebugger, getDebugSettings, getRecentDebugLines, writeRunSummary } from './shared_debug.js';
+export {
+  getFontsDir,
+  readFontIndex,
+  listFonts,
+  searchGoogleFonts,
+  addGoogleFont,
+  installUserFont,
+  removeFont,
+  resolveFont,
+  checkFontSharingWarnings,
+} from './shared_fonts.js';
 export { registerLayer, getLayer, layerTypes } from './plugins/index.js';
 export { PROFILES } from './profiles.js';
 export { migrate, normalize, interpolate, MIGRATIONS } from './schema.js';

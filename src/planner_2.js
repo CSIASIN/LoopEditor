@@ -26,6 +26,7 @@ import { probeAll, ffprobe } from './probe.js';
 import { getProfile, encodeArgs } from './profiles.js';
 import { detectCaps, assumedCaps } from './ffcaps.js';
 import { pickRasterizer, svgToPng } from './rasterize.js';
+import { getFontsDir } from './shared_fonts.js';
 import { getDebugger } from './shared_debug.js';
 
 const FFMPEG_BASE_ARGUMENTS = ['-y', '-hide_banner', '-loglevel', 'error', '-progress', 'pipe:1', '-nostats'];
@@ -106,9 +107,14 @@ export async function planner_2(ir, options) {
   }
   fs.mkdirSync(path.join(cacheDir, 'assets'), { recursive: true });
 
+  let fontsDir = getFontsDir();
+  if (settings.fontsDir !== undefined) {
+    fontsDir = path.resolve(settings.fontsDir);
+  }
+
   const context = planner_2_b({
     scale: scale, width: width, height: height, composition: composition, caps: caps, rasterizer: rasterizer,
-    metas: metas, cacheDir: cacheDir, ffmpeg: ffmpeg, warnings: warnings, profile: profile,
+    metas: metas, cacheDir: cacheDir, ffmpeg: ffmpeg, warnings: warnings, profile: profile, fontsDir: fontsDir,
   });
 
   // Step 3: work out start time and length of every scene and layer.
@@ -232,6 +238,7 @@ function planner_2_b(input) {
     comp: composition,
     caps: input.caps,
     rasterizer: input.rasterizer,
+    fontsDir: input.fontsDir,
     probe: function (filePath) {
       const meta = metas.get(filePath);
       if (!meta) {
@@ -243,7 +250,7 @@ function planner_2_b(input) {
       return path.join(cacheDir, 'assets', key + '.' + extension);
     },
     rasterize: function (svg, pngPath) {
-      return svgToPng(svg, pngPath, { kind: input.rasterizer, ffmpeg: input.ffmpeg });
+      return svgToPng(svg, pngPath, { kind: input.rasterizer, ffmpeg: input.ffmpeg, fontsDir: input.fontsDir });
     },
     warn: function (message) {
       input.warnings.push(message);

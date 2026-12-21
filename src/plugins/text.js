@@ -3,7 +3,7 @@
 // so the functions here are named text_a, text_b, ... in the order they are used.
 //
 // Called by: compiler_3.js (through registry.getLayer('text').build)  and schema.js (validate, defaults)
-// Calls: shared_color.js (contrast check), units.js, util.js
+// Calls: shared_color.js (contrast check), shared_fonts.js (font library), units.js, util.js
 //
 // Two ways to draw text:
 //   drawtext  fast, simple labels (FFmpeg draws it directly)
@@ -15,6 +15,7 @@ import { len, anchorOf } from '../units.js';
 import { ffColor, cssColor, fpath, q, sha1, n, xmlEscape } from '../util.js';
 import { audioSrcDuration } from './common.js';
 import { checkContrast, minimumRatioFor } from '../shared_color.js';
+import { resolveFont } from '../shared_fonts.js';
 import { getDebugger } from '../shared_debug.js';
 
 const CASE_VALUES = ['none', 'upper', 'lower', 'title'];
@@ -236,7 +237,7 @@ export function text_e(lines, layer) {
 }
 
 // text_f: build the SVG picture of the text. Returns { svg, w, h }.
-export function text_f(layer, ctx, lines, size, maxWidth, fillColor) {
+export function text_f(layer, ctx, lines, size, maxWidth, fillColor, resolvedFontFile) {
   let backgroundPadding = 0;
   if (layer.background && layer.background.padding !== undefined) {
     backgroundPadding = layer.background.padding;
@@ -334,6 +335,13 @@ export function text_f(layer, ctx, lines, size, maxWidth, fillColor) {
   }
 
   let body = '';
+  if (resolvedFontFile) {
+    // Declare the local font file so SVG-aware renderers can locate it directly.
+    const fontFamilyName = xmlEscape(layer.font || 'sans-serif');
+    const fileUrl = 'file://' + resolvedFontFile.replace(/\\/g, '/');
+    body =
+      body + '<defs><style>@font-face { font-family: "' + fontFamilyName + '"; src: url("' + xmlEscape(fileUrl) + '"); }</style></defs>';
+  }
   if (layer.background) {
     let backgroundColor = '#00000099';
     if (layer.background.color !== undefined) {
@@ -547,8 +555,29 @@ registerLayer({
     }
     log.decide('renderer chosen', { renderer: renderer });
 
+    // Look up the font in the local library when fontFile was not explicitly set.
+    let resolvedFont = null;
+    let effectiveFontFile = layer.fontFile;
+    if (!effectiveFontFile && layer.font) {
+      resolvedFont = resolveFont(layer.font, {
+        weight: layer.weight,
+        style: layer.fontStyle,
+        fontsDir: ctx.fontsDir,
+      });
+      if (resolvedFont !== null) {
+        effectiveFontFile = resolvedFont.filePath;
+        if (resolvedFont.personalOnly === true) {
+          log.info('personal-only font used (do not bundle for sharing)', { layer: layer.id, font: layer.font });
+        }
+      }
+    }
+
     if (renderer === 'svg') {
-      const picture = text_f(layer, ctx, lines, size, maxWidth, fillColor);
+      let resolvedFile = '';
+      if (resolvedFont !== null) {
+        resolvedFile = resolvedFont.filePath;
+      }
+      const picture = text_f(layer, ctx, lines, size, maxWidth, fillColor, resolvedFile);
       const png = ctx.assetPath(sha1(picture.svg), 'png');
       log.exit({ w: picture.w, h: picture.h });
       return {
@@ -570,8 +599,8 @@ registerLayer({
       "x='" + pos.x + '-text_w*' + n(anchor[0]) + "'", "y='" + pos.y + '-text_h*' + n(anchor[1]) + "'",
       'line_spacing=' + n(size * (layer.lineHeight - 1)),
     ];
-    if (layer.fontFile) {
-      options.unshift('fontfile=' + q(fpath(layer.fontFile)));
+    if (effectiveFontFile) {
+      options.unshift('fontfile=' + q(fpath(effectiveFontFile)));
     } else if (layer.font) {
       options.unshift('font=' + q(layer.font));
     }

@@ -93,28 +93,32 @@ Example message:
 
 ## Fonts
 
-### Library
-A font library lives in `library/fonts/` (per user) plus an index `fonts.json`:
+### Library (**implemented**: `src/shared_fonts.js`)
+A font library lives in `library/fonts/` (per user, ignored by git; override with `--fonts-dir` or `LOOPEDITOR_FONTS_DIR`) plus an index `fonts.json`:
 
 ```json
-{ "family": "Poppins", "source": "google", "weights": [400, 700], "files": ["Poppins-Regular.ttf"],
-  "license": "OFL-1.1", "addedAt": "2026-12-19" }
+{
+  "schemaVersion": "1.0",
+  "fonts": [
+    { "family": "Poppins", "source": "google", "weights": [400, 700], "files": ["Poppins-400-normal.ttf", "Poppins-700-normal.ttf"],
+      "variants": [{ "weight": 400, "style": "normal", "file": "Poppins-400-normal.ttf" }],
+      "license": "OFL-1.1", "personalOnly": false, "addedAt": "2026-12-21" }
+  ]
+}
 ```
 
 `source` is one of `google`, `user`, `system`, `project`.
 
-### Google Fonts
-- Search and pick by family name. LoopEditor downloads the font files once and caches them in the library.
+### Google Fonts (**implemented**)
+- Search the curated offline catalog and download/cache font files on demand via the Google Fonts CSS2 API.
 - Needs internet only for the first download.
-- Planned commands: `vforge fonts search <text>`, `vforge fonts add-google "Poppins" --weights 400,700`.
+- Commands: `vforge fonts list`, `vforge fonts search <text>`, `vforge fonts add-google "Poppins" --weights 400,700 [--italic]`, `vforge fonts remove <family>`.
 
-### User fonts (for example from dafont.com)
-- `vforge fonts install ./MyFont.ttf` copies the file into the library and records it with `source: user`.
-- Accepted formats: `.ttf`, `.otf`, `.woff`, `.woff2` (woff is converted).
-- Ask the user for the license on install: `personal`, `commercial`, `unknown`. Store it in the index.
-- Personal-use fonts are marked **personal only**. The export step warns if a personal-only font is used in a
-  project that is being shared or published through the network API, and it never copies the font file into
-  shared or exported project bundles.
+### User fonts (for example from dafont.com) (**implemented** for `.ttf` and `.otf`)
+- `vforge fonts install ./MyFont.ttf --family "MyFont" --weight 400 --style normal --license personal` copies the file into the library and records it with `source: user`.
+- Accepted formats: `.ttf`, `.otf`. `.woff` and `.woff2` conversion is not yet bundled; convert them to `.ttf` or `.otf` first.
+- License values: `personal`, `commercial`, `unknown` (default `unknown`). Stored in the index.
+- Personal-use fonts are marked `personalOnly: true`. `checkFontSharingWarnings(ir)` warns when a personal-only font is used in a project being shared or published through the network API, and it never copies the font file into shared or exported project bundles.
 - Fonts are never uploaded anywhere by LoopEditor.
 
 ## Text to SVG paths (sketch animation)

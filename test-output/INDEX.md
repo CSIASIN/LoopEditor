@@ -52,3 +52,10 @@
 | 05-product-promo/05v7.mp4 | 2026-12-21 07:57 | text plugin: rich attributes and contrast check | ok |
 | 08-effects-lab/08v7.mp4 | 2026-12-21 07:57 | text plugin: rich attributes and contrast check | ok |
 | 09-text-layers/09v2.mp4 | 2026-12-21 07:57 | text plugin: rich attributes and contrast check | ok |
+| 01-slideshow-kenburns/01v8.mp4 | 2026-12-21 08:27 | font library: Google Fonts, user fonts, CLI | ok |
+| 02-text-bg-image/02v8.mp4 | 2026-12-21 08:27 | font library: Google Fonts, user fonts, CLI | ok |
+| 03-concat-videos/03v8.mp4 | 2026-12-21 08:27 | font library: Google Fonts, user fonts, CLI | ok |
+| 04-vertical-social/04v8.mp4 | 2026-12-21 08:27 | font library: Google Fonts, user fonts, CLI | ok |
+| 05-product-promo/05v8.mp4 | 2026-12-21 08:27 | font library: Google Fonts, user fonts, CLI | ok |
+| 08-effects-lab/08v8.mp4 | 2026-12-21 08:27 | font library: Google Fonts, user fonts, CLI | ok |
+| 09-text-layers/09v3.mp4 | 2026-12-21 08:27 | font library: Google Fonts, user fonts, CLI | ok |

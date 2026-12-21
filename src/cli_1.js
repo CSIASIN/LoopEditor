@@ -13,6 +13,7 @@ import { runner_4 } from './runner_4.js';
 import { ffprobe } from './probe.js';
 import { PROFILES } from './profiles.js';
 import { configureDebug, getDebugger, getRecentDebugLines, writeRunSummary } from './shared_debug.js';
+import { listFonts, searchGoogleFonts, addGoogleFont, installUserFont, removeFont } from './shared_fonts.js';
 
 const HELP_TEXT = `vforge <command> [options]
 
@@ -21,6 +22,11 @@ const HELP_TEXT = `vforge <command> [options]
   validate <project>                 schema + variable check only
   probe  <media>                     show normalised ffprobe metadata
   templates                          list bundled example templates
+  fonts list                         list installed library fonts
+  fonts search <query>               search the offline Google Fonts catalog
+  fonts add-google <family>          download and cache a Google Font (--weights 400,700 --italic)
+  fonts install <file>               install a local .ttf/.otf font (--family, --weight, --style, --license)
+  fonts remove <family>              remove a font from the library
 
 Options
   -o, --out <file>        output file (default out/<name>.mp4)
@@ -30,6 +36,13 @@ Options
       --dry-run           print plan JSON, do not encode
       --jobs N            parallel scene chunks (default 2)   --cache-dir <dir>   (default .vforge-cache)
       --no-cache          ignore cached chunks
+      --fonts-dir <dir>   font library folder (default library/fonts)
+      --weights <list>    comma list for add-google (default 400,700)
+      --italic            include italic variants for add-google
+      --family <name>     font family name for fonts install
+      --weight <value>    font weight for fonts install (default 400)
+      --style <value>     normal | italic | oblique for fonts install (default normal)
+      --license <value>   personal | commercial | unknown for fonts install (default unknown)
 
 Debug (ON by default, see docs/DEBUGGING.md)
       --no-debug              turn debug logging off
@@ -58,12 +71,20 @@ export async function cli_1(argumentList) {
       'debug-level': { type: 'string' },
       'debug-only': { type: 'string' },
       'debug-dir': { type: 'string' },
+      'fonts-dir': { type: 'string' },
+      weights: { type: 'string' },
+      italic: { type: 'boolean' },
+      family: { type: 'string' },
+      weight: { type: 'string' },
+      style: { type: 'string' },
+      license: { type: 'string' },
       help: { type: 'boolean', short: 'h' },
     },
   });
   const values = parsed.values;
   const command = parsed.positionals[0];
   const file = parsed.positionals[1];
+  const extraArgument = parsed.positionals[2];
 
   cli_1_a(values);
   const log = getDebugger('cli_1');
@@ -81,7 +102,7 @@ export async function cli_1(argumentList) {
   let exitCode = 0;
   let failedMessage = '';
   try {
-    await cli_1_c(command, file, values, cli_1_b(values));
+    await cli_1_c(command, file, values, cli_1_b(values), extraArgument);
   } catch (error) {
     exitCode = 1;
     failedMessage = error.message;
@@ -156,9 +177,14 @@ function cli_1_b(values) {
 }
 
 // Child c: run one command.
-async function cli_1_c(command, file, values, variables) {
+async function cli_1_c(command, file, values, variables, extraArgument) {
   const log = getDebugger('cli_1_c');
   log.enter({ command: command });
+
+  if (command === 'fonts') {
+    await cli_1_d(file, extraArgument, values);
+    return;
+  }
 
   if (command === 'templates') {
     const here = path.dirname(fileURLToPath(import.meta.url));
@@ -246,4 +272,101 @@ async function cli_1_c(command, file, values, variables) {
 
   console.log(HELP_TEXT);
   throw new Error('unknown command "' + command + '"');
+}
+
+// Child d: handle "vforge fonts <subcommand> [target]".
+async function cli_1_d(subcommand, target, values) {
+  const log = getDebugger('cli_1_d');
+  log.enter({ subcommand: subcommand, target: target });
+  const fontOptions = {};
+  if (values['fonts-dir'] !== undefined) {
+    fontOptions.fontsDir = values['fonts-dir'];
+  }
+
+  if (subcommand === 'list') {
+    const entries = listFonts(fontOptions);
+    if (entries.length === 0) {
+      console.log('No fonts installed in library.');
+      return;
+    }
+    for (let i = 0; i < entries.length; i = i + 1) {
+      const entry = entries[i];
+      let note = '';
+      if (entry.personalOnly === true) {
+        note = ' [personal-only]';
+      }
+      // Step 1: join weight numbers with commas for display.
+      const weightText = entry.weights.join(',');
+      console.log(entry.family + '  (' + entry.source + ', weights: ' + weightText + ', license: ' + entry.license + ')' + note);
+    }
+    return;
+  }
+
+  if (subcommand === 'search') {
+    const matches = searchGoogleFonts(target);
+    if (matches.length === 0) {
+      console.log('No matching Google Fonts found.');
+      return;
+    }
+    for (let i = 0; i < matches.length; i = i + 1) {
+      const item = matches[i];
+      console.log(item.family + '  (' + item.category + ', weights: ' + item.weights.join(',') + ', license: ' + item.license + ')');
+    }
+    return;
+  }
+
+  if (subcommand === 'add-google') {
+    if (target === undefined || target === '') {
+      throw new Error('missing font family name. Usage: vforge fonts add-google "Poppins" --weights 400,700');
+    }
+    if (values.weights !== undefined) {
+      fontOptions.weights = values.weights;
+    }
+    if (values.italic === true) {
+      fontOptions.italic = true;
+    }
+    const added = await addGoogleFont(target, fontOptions);
+    console.log('Added Google Font: ' + added.family + ' (' + added.files.join(', ') + ')');
+    return;
+  }
+
+  if (subcommand === 'install') {
+    if (target === undefined || target === '') {
+      throw new Error('missing font file path. Usage: vforge fonts install ./MyFont.ttf --license personal');
+    }
+    if (values.family !== undefined) {
+      fontOptions.family = values.family;
+    }
+    if (values.weight !== undefined) {
+      fontOptions.weight = values.weight;
+    }
+    if (values.style !== undefined) {
+      fontOptions.style = values.style;
+    }
+    if (values.license !== undefined) {
+      fontOptions.license = values.license;
+    }
+    const installed = installUserFont(target, fontOptions);
+    let label = '';
+    if (installed.personalOnly === true) {
+      label = ' [personal-only: do not share or bundle]';
+    }
+    console.log('Installed user font: ' + installed.family + ' (' + installed.files.join(', ') + ', license: ' + installed.license + ')' + label);
+    return;
+  }
+
+  if (subcommand === 'remove') {
+    if (target === undefined || target === '') {
+      throw new Error('missing font family name. Usage: vforge fonts remove "MyFont"');
+    }
+    const removed = removeFont(target, fontOptions);
+    if (removed === true) {
+      console.log('Removed font: ' + target);
+    } else {
+      console.log('Font not found: ' + target);
+    }
+    return;
+  }
+
+  throw new Error('unknown fonts subcommand "' + subcommand + '". Allowed: list | search | add-google | install | remove');
 }
