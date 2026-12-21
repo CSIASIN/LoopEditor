@@ -77,3 +77,24 @@
 | 09-text-layers/09v5.mp4 | 2026-12-21 12:29 | watermark option: image, text, svg, icon, perExport | ok |
 | 10-text-svg-draw/10v3.mp4 | 2026-12-21 12:29 | watermark option: image, text, svg, icon, perExport | ok |
 | 11-watermark/11v1.mp4 | 2026-12-21 12:29 | watermark option: image, text, svg, icon, perExport | ok |
+| 01-slideshow-kenburns/01v11.mp4 | 2026-12-21 13:00 | multi-target export: exports list, overrides, focal scroll | ok |
+| 02-text-bg-image/02v11.mp4 | 2026-12-21 13:00 | multi-target export: exports list, overrides, focal scroll | ok |
+| 03-concat-videos/03v11.mp4 | 2026-12-21 13:00 | multi-target export: exports list, overrides, focal scroll | ok |
+| 04-vertical-social/04v11.mp4 | 2026-12-21 13:00 | multi-target export: exports list, overrides, focal scroll | ok |
+| 05-product-promo/05v11.mp4 | 2026-12-21 13:00 | multi-target export: exports list, overrides, focal scroll | ok |
+| 08-effects-lab/08v11.mp4 | 2026-12-21 13:00 | multi-target export: exports list, overrides, focal scroll | ok |
+| 09-text-layers/09v6.mp4 | 2026-12-21 13:00 | multi-target export: exports list, overrides, focal scroll | ok |
+| 10-text-svg-draw/10v4.mp4 | 2026-12-21 13:00 | multi-target export: exports list, overrides, focal scroll | ok |
+| 11-watermark/11v2.mp4 | 2026-12-21 13:00 | multi-target export: exports list, overrides, focal scroll | ok |
+| 12-multi-export/12v1.mp4 | 2026-12-21 13:00 | multi-target export: exports list, overrides, focal scroll | ok |
+| 01-slideshow-kenburns/01v12.mp4 | 2026-12-21 13:12 | audio concatenation, overlap crossfade, audio-only profile | ok |
+| 02-text-bg-image/02v12.mp4 | 2026-12-21 13:12 | audio concatenation, overlap crossfade, audio-only profile | ok |
+| 03-concat-videos/03v12.mp4 | 2026-12-21 13:12 | audio concatenation, overlap crossfade, audio-only profile | ok |
+| 04-vertical-social/04v12.mp4 | 2026-12-21 13:12 | audio concatenation, overlap crossfade, audio-only profile | ok |
+| 05-product-promo/05v12.mp4 | 2026-12-21 13:12 | audio concatenation, overlap crossfade, audio-only profile | ok |
+| 08-effects-lab/08v12.mp4 | 2026-12-21 13:12 | audio concatenation, overlap crossfade, audio-only profile | ok |
+| 09-text-layers/09v7.mp4 | 2026-12-21 13:12 | audio concatenation, overlap crossfade, audio-only profile | ok |
+| 10-text-svg-draw/10v5.mp4 | 2026-12-21 13:12 | audio concatenation, overlap crossfade, audio-only profile | ok |
+| 11-watermark/11v3.mp4 | 2026-12-21 13:12 | audio concatenation, overlap crossfade, audio-only profile | ok |
+| 12-multi-export/12v2.mp4 | 2026-12-21 13:12 | audio concatenation, overlap crossfade, audio-only profile | ok |
+| 13-audio-concat/13v1.mp4 | 2026-12-21 13:12 | audio concatenation, overlap crossfade, audio-only profile | ok |

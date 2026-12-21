@@ -201,8 +201,13 @@ export function resolveWatermarkForExport(rawWatermark, exportContext) {
   const perExport = rawWatermark.perExport;
   const candidateKeys = [];
   if (exportContext !== undefined) {
+    if (exportContext.exportName) {
+      candidateKeys.push(exportContext.exportName);
+    }
     if (exportContext.ratio) {
-      candidateKeys.push(exportContext.ratio);
+      if (candidateKeys.includes(exportContext.ratio) === false) {
+        candidateKeys.push(exportContext.ratio);
+      }
     }
     if (exportContext.width > 0 && exportContext.height > 0) {
       const computedRatio = computeAspectRatioLabel(exportContext.width, exportContext.height);

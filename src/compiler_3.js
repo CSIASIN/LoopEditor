@@ -194,6 +194,18 @@ export function compiler_3_b(input) {
     return first.position - second.position;
   });
 
+  // Remember which layers participate in an audio "after" chain (so concat/acrossfade handles their timing).
+  const chainedAudioIds = new Set();
+  for (let i = 0; i < layers.length; i = i + 1) {
+    const candidate = layers[i];
+    if (candidate.after) {
+      chainedAudioIds.add(candidate.after);
+      if (candidate.id) {
+        chainedAudioIds.add(candidate.id);
+      }
+    }
+  }
+
   let counter = 0;
   let currentLabel = input.baseLabel;
 
@@ -224,8 +236,21 @@ export function compiler_3_b(input) {
       }
       const pos = { x: asExpression(positionX), y: asExpression(positionY) };
 
+      let focalExpr = null;
+      if (tracks.focalX || tracks.focalY) {
+        let fxExpr = null;
+        if (tracks.focalX) {
+          fxExpr = keyframeExpr(tracks.focalX, 't');
+        }
+        let fyExpr = null;
+        if (tracks.focalY) {
+          fyExpr = keyframeExpr(tracks.focalY, 't');
+        }
+        focalExpr = { x: fxExpr, y: fyExpr };
+      }
+
       // Step 2: ask the layer plugin for its content picture (RGBA) and its input files.
-      built = plugin.build(layer, ctx, { inputIndex: inputBase + result.inputs.length, out: uid + 'c', uid: uid, pos: pos });
+      built = plugin.build(layer, ctx, { inputIndex: inputBase + result.inputs.length, out: uid + 'c', uid: uid, pos: pos, focalExpr: focalExpr });
       for (let j = 0; j < built.inputs.length; j = j + 1) {
         result.inputs.push(built.inputs[j]);
       }
@@ -259,7 +284,10 @@ export function compiler_3_b(input) {
       });
     }
 
-    compiler_3_b_d(result, { layer: layer, built: built, uid: uid, inputBase: inputBase, duration: duration, startTime: startTime, ctx: ctx });
+    compiler_3_b_d(result, {
+      layer: layer, built: built, uid: uid, inputBase: inputBase, duration: duration, startTime: startTime,
+      ctx: ctx, isChainedAudio: chainedAudioIds.has(layer.id),
+    });
   }
 
   result.vlabel = currentLabel;
@@ -497,14 +525,27 @@ function compiler_3_b_d(result, input) {
       }
       // Step 1: copy the audio options and replace the overflow value.
       const audioOptions = Object.assign({}, audio, { overflow: overflowChoice });
+      let audioStart = input.startTime;
+      if (input.isChainedAudio === true) {
+        audioStart = 0;
+      }
       result.filters.push(
-        audioChain({ inL: source.index + ':a', outL: uid + 'a', srcDur: source.duration, D: duration, start: input.startTime, a: audioOptions })
+        audioChain({ inL: source.index + ':a', outL: uid + 'a', srcDur: source.duration, D: duration, start: audioStart, a: audioOptions })
       );
       let role = 'sfx';
       if (audio.role) {
         role = audio.role;
       }
-      result.audio.push({ label: uid + 'a', role: role, duck: audio.duck });
+      const audioItem = { label: uid + 'a', role: role, duck: audio.duck };
+      if (input.isChainedAudio === true) {
+        audioItem.id = layer.id;
+        audioItem.after = layer.after;
+        audioItem.overlap = layer.overlap || 0;
+        audioItem.crossfade = layer.crossfade || 'tri';
+        audioItem.gap = layer.gap || 0;
+        audioItem.start = input.startTime;
+      }
+      result.audio.push(audioItem);
     }
   } else if (ownAudio) {
     // A video with no explicit audio options still plays its own sound.

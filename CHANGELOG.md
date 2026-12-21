@@ -15,6 +15,15 @@ Format: [Keep a Changelog](https://keepachangelog.com/). Versioning: [SemVer](ht
 - The old hand-off document moved to `docs/legacy/videoforge-project-reference.md`.
 
 ### Added
+- `src/shared_audio_concat.js`: audio concatenation (`concat=n=N:v=0:a=1`), overlap crossfade (`acrossfade=d=...:c1=...:c2=...` with `tri`/`qsin`/`esin`/`log`), gap silence insertion, `stitchAudioChains()`, and `buildAudioConcatProject()`.
+- `src/plugins/audio.js`, `src/timeline.js`, `src/compiler_3.js`, `src/audio.js`: added `overlap` & `crossfade` validation, chained global audio timeline math (`total = sum - overlaps`), and auto-expansion of a single `duration: "auto"` scene.
+- `src/profiles.js` & `src/planner_2.js`: added `audio-only` render profile (`audioEncodeArgs` for `.m4a`, `.mp3`, `.wav`).
+- `example.js`: added `audio-concat` CLI command with `--audio`, `--overlap`, `--crossfade`, and `--loudnorm`.
+- `templates/13-audio-concat.json` and `test/audio-concat.test.js`.
+- `src/shared_exports.js`: multi-target export support (`validateExports`, `selectExports`, `applyLayerOverrides`, `resolveExportOutputPath`) with specificity layering (orientation → computed ratio → explicit ratio → export name).
+- `src/cli_1.js` & `src/composition.js`: added `--export <names|all>` CLI flag, `Composition.exportTarget()`, and `Composition.renderExports()`.
+- `src/animation.js`, `src/compiler_3.js`, `src/fit.js`, `src/plugins/image.js`, `src/plugins/video.js`, `src/schema.js`: added animated `focalX`/`focalY` scroll position keyframes for `cover` and `blur-fill`.
+- `templates/12-multi-export.json` and `test/exports.test.js`.
 - `src/shared_watermark.js`: composition-level `watermark` option supporting `image`, `svg` (file or inline), `text` (forwards all text style fields), and `icon` (10 built-in icons + `library/icons/` lookup), plus `position` (all 9 spots including `middle-left`/`middle-right`), `margin`, `width`/`height`, `opacity`, `safe`, `from`/`to`, `animation` (`none`/`fade`/object), and `perExport` overrides.
 - `src/schema.js`, `src/project.js`, `src/composition.js`, `src/units.js`: integrated watermark expansion into IR normalization, added `Composition.watermark()`, and added `middle-left`/`middle-right` anchor aliases.
 - `templates/11-watermark.json` and `test/watermark.test.js`.

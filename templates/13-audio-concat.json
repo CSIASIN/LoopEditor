@@ -1,0 +1,48 @@
+{
+  "schemaVersion": "1.0",
+  "meta": { "name": "audio-concat" },
+  "composition": {
+    "width": 1280,
+    "height": 720,
+    "fps": 30,
+    "background": "#0f172a",
+    "audio": { "loudnorm": -14 }
+  },
+  "scenes": [
+    {
+      "id": "main",
+      "duration": "auto",
+      "layers": [
+        { "type": "bg", "gradient": { "colors": ["#0f172a", "#1e3a5f"], "angle": 135 } },
+        {
+          "type": "text",
+          "text": "Audio Concatenation\n& Overlap Crossfade",
+          "size": 76,
+          "weight": "bold",
+          "color": "#f8fafc",
+          "y": "45%"
+        },
+        {
+          "type": "text",
+          "text": "voice.mp3 (6s) + music.mp3 (8s), overlap 1.5s (qsin) = 12.5s",
+          "size": 34,
+          "color": "#93c5fd",
+          "y": "68%"
+        }
+      ]
+    }
+  ],
+  "global": [
+    { "type": "audio", "id": "a1", "src": "../assets/voice.mp3", "role": "voice" },
+    {
+      "type": "audio",
+      "id": "a2",
+      "src": "../assets/music.mp3",
+      "role": "music",
+      "after": "a1",
+      "overlap": 1.5,
+      "crossfade": "qsin",
+      "volume": 0.7
+    }
+  ]
+}

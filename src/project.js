@@ -6,7 +6,7 @@ import { interpolate, normalize } from './schema.js';
 import { isObj } from './util.js';
 
 /** Raw document -> validated, interpolated, versioned IR. */
-export function prepare(doc, { vars = {}, baseDir = process.cwd(), size, ratio } = {}) {
+export function prepare(doc, { vars = {}, baseDir = process.cwd(), size, ratio, exportName, safeZone } = {}) {
   doc = structuredClone(doc);
   const merged = { ...(doc.variables ?? {}), ...vars };
   const { variables, ...rest } = doc;
@@ -17,7 +17,7 @@ export function prepare(doc, { vars = {}, baseDir = process.cwd(), size, ratio }
     if (size) [c.width, c.height] = size.split('x').map(Number);
     else { const [a, b] = ratio.split(':').map(Number), L = Math.max(w, h); [c.width, c.height] = a >= b ? [L, Math.round((L * b) / a)] : [Math.round((L * a) / b), L]; }
   }
-  const ir = normalize(body, { baseDir, ratio });
+  const ir = normalize(body, { baseDir, ratio, exportName, safeZone });
   ir.variables = merged;
   return ir;
 }

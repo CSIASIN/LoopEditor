@@ -14,6 +14,7 @@ import { ffprobe } from './probe.js';
 import { PROFILES } from './profiles.js';
 import { configureDebug, getDebugger, getRecentDebugLines, writeRunSummary } from './shared_debug.js';
 import { listFonts, searchGoogleFonts, addGoogleFont, installUserFont, removeFont } from './shared_fonts.js';
+import { selectExports, resolveExportOutputPath } from './shared_exports.js';
 
 const HELP_TEXT = `vforge <command> [options]
 
@@ -33,6 +34,7 @@ Options
   -p, --profile <name>    ${Object.keys(PROFILES).join(' | ')}
       --var k=v           template variable (repeatable)      --vars file.json   variables from JSON
       --ratio 9:16        re-target aspect ratio              --size 1080x1920   explicit size
+      --export <names>    render named targets from "exports" (comma list or "all")
       --dry-run           print plan JSON, do not encode
       --jobs N            parallel scene chunks (default 2)   --cache-dir <dir>   (default .vforge-cache)
       --no-cache          ignore cached chunks
@@ -63,6 +65,7 @@ export async function cli_1(argumentList) {
       vars: { type: 'string' },
       ratio: { type: 'string' },
       size: { type: 'string' },
+      export: { type: 'string' },
       'dry-run': { type: 'boolean' },
       jobs: { type: 'string', default: '2' },
       'cache-dir': { type: 'string' },
@@ -207,6 +210,76 @@ async function cli_1_c(command, file, values, variables, extraArgument) {
       throw new Error('missing project file');
     }
     const loaded = await loadProject(file, variables);
+
+    if ((command === 'render' || command === 'plan') && values.export !== undefined) {
+      const targets = selectExports(loaded.doc, values.export);
+      let dryRunExport = false;
+      if (command === 'plan' || values['dry-run'] === true) {
+        dryRunExport = true;
+      }
+      let cacheFolderExport = '.vforge-cache';
+      if (values['cache-dir'] !== undefined) {
+        cacheFolderExport = values['cache-dir'];
+      }
+      cacheFolderExport = path.resolve(cacheFolderExport);
+      let rawDocName = path.basename(file, path.extname(file));
+      if (loaded.doc.meta && loaded.doc.meta.name) {
+        rawDocName = loaded.doc.meta.name;
+      }
+      const docName = rawDocName.replace(/[^\w-]+/g, '_');
+      let baseOut = 'out/' + docName + '.mp4';
+      if (values.out !== undefined) {
+        baseOut = values.out;
+      }
+      const planResults = [];
+      for (let t = 0; t < targets.length; t = t + 1) {
+        const target = targets[t];
+        const targetIr = prepare(loaded.doc, {
+          vars: variables,
+          baseDir: loaded.baseDir,
+          size: target.size,
+          ratio: target.ratio,
+          exportName: target.name,
+          safeZone: target.safeZone,
+        });
+        let targetProfile = values.profile;
+        if (target.profile) {
+          targetProfile = target.profile;
+        }
+        const targetOut = resolveExportOutputPath(baseOut, target);
+        const targetPlan = await createPlan(targetIr, {
+          out: targetOut,
+          profileName: targetProfile,
+          cacheDir: cacheFolderExport,
+          dryRun: dryRunExport,
+        });
+        if (values['no-cache'] === true) {
+          for (let i = 0; i < targetPlan.steps.length; i = i + 1) {
+            targetPlan.steps[i].cached = false;
+          }
+        }
+        if (dryRunExport === true) {
+          planResults.push({ name: target.name, plan: serializePlan(targetPlan, { relativeTo: cacheFolderExport }) });
+        } else {
+          for (let i = 0; i < targetPlan.warnings.length; i = i + 1) {
+            console.error('warn (' + target.name + '): ' + targetPlan.warnings[i]);
+          }
+          console.error('[' + target.name + '] strategy: ' + targetPlan.strategy + '  (' + targetPlan.reasons.join('; ') + ')');
+          await runner_4(targetPlan, {
+            jobs: Number(values.jobs),
+            log: function (message) {
+              console.error('[' + target.name + '] ' + message);
+            },
+          });
+          console.error('[' + target.name + '] done -> ' + targetPlan.output);
+        }
+      }
+      if (dryRunExport === true) {
+        console.log(JSON.stringify({ exports: planResults }, null, 2));
+      }
+      return;
+    }
+
     const ir = prepare(loaded.doc, { vars: variables, baseDir: loaded.baseDir, size: values.size, ratio: values.ratio });
 
     if (command === 'validate') {

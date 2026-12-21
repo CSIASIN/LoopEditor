@@ -1,4 +1,5 @@
 import { n } from './util.js';
+import { stitchAudioChains } from './shared_audio_concat.js';
 
 export const OVERFLOW = ['trim', 'loop', 'freeze', 'pad-silence', 'fit-speed'];
 export const SR = 48000;
@@ -46,8 +47,13 @@ export function mix(labels, outL, { first = true } = {}) {
  */
 export function buildFinalAudio({ mainLabel, globals, loudnorm, uid = 'fa' }) {
   const st = [];
-  const voices = globals.filter((g) => g.role !== 'music');
-  const music = globals.filter((g) => g.role === 'music');
+  const stitched = stitchAudioChains(globals, uid + 'ch');
+  for (let i = 0; i < stitched.filters.length; i = i + 1) {
+    st.push(stitched.filters[i]);
+  }
+  const activeGlobals = stitched.entries;
+  const voices = activeGlobals.filter((g) => g.role !== 'music');
+  const music = activeGlobals.filter((g) => g.role === 'music');
   let main = mainLabel;
   if (voices.length) { st.push(mix([main, ...voices.map((v) => v.label)], `${uid}main`)); main = `${uid}main`; }
   let bus = main;

@@ -2,17 +2,16 @@
 
 ## One project, many outputs
 
-Status: partial. `--ratio` and `--size` exist, and layers support `fit` modes. Planned: an `exports` list and per-layer rules.
+Status: **implemented** (`src/shared_exports.js`, `--export`, `overrides`, `focalX`/`focalY`, `templates/12-multi-export.json`).
 
 ```json
 "exports": [
-  { "name": "youtube", "ratio": "16:9", "size": "1920x1080" },
-  { "name": "shorts",  "ratio": "9:16", "size": "1080x1920" }
+  { "name": "youtube", "ratio": "16:9", "size": "1920x1080", "safeZone": "title-safe" },
+  { "name": "shorts",  "ratio": "9:16", "size": "1080x1920", "safeZone": "shorts" }
 ]
 ```
 
-CLI today: `vforge render project.json --ratio 9:16`. Planned: `--export youtube,shorts` (renders both in one run;
-unchanged scenes use the cache).
+CLI: `vforge render project.json --ratio 9:16` or `vforge render project.json --export youtube,shorts` (or `--export all` to render every target in one run; unchanged scenes reuse the cache). Outputs are named `<base>-<target>.mp4` unless `out` is set on the target.
 
 ### How a layer adapts
 
@@ -21,14 +20,13 @@ unchanged scenes use the cache).
 | `fit` | `cover` (fill, crop edges), `contain` (whole picture visible, bars added), `blur-fill`, `fill` (stretch), `none` | existing |
 | `focal` | `[x, y]`, each 0 to 1 (0.5 is centre) | which part stays visible when cropping. This is the "scroll position" control. existing |
 | `fitColor` | colour or `transparent` | bar colour for `contain` |
-| `overrides` | `{ "9:16": { ...layer fields } , "16:9": { ... } }` | **new**. change any field for one ratio, for example font size or position |
+| `overrides` | `{ "9:16": { ...layer fields } , "portrait": { ... }, "shorts": { ... } }` | **implemented**. specificity order: orientation → computed ratio → explicit ratio → export name |
 
 Sizes use `%` and named anchors (`bottom-center`) so one layout works in both shapes. Use `overrides` only where
 that is not enough.
 
-### Scroll position (planned)
-For a picture larger than the frame, `focal` can be animated with `keyframes` (`focalX`, `focalY`), giving a pan
-(scroll) across the picture.
+### Scroll position (**implemented**)
+For a picture larger than the frame, `focal` can be animated with `keyframes` (`focalX`, `focalY`), giving a smooth pan (scroll) across the picture in `cover` and `blur-fill` modes.
 
 ## Watermark
 

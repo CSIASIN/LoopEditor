@@ -6,6 +6,7 @@ import { FIT_MODES } from './fit.js';
 import { parseEase } from './easing.js';
 import { PRESETS_IN, PRESETS_OUT, CONTINUOUS } from './animation.js';
 import { expandWatermarkToGlobalLayer } from './shared_watermark.js';
+import { validateExports, applyLayerOverrides } from './shared_exports.js';
 
 export const XFADE = new Set(['fade', 'fadeblack', 'fadewhite', 'fadegrays', 'dissolve', 'wipeleft', 'wiperight', 'wipeup', 'wipedown',
   'slideleft', 'slideright', 'slideup', 'slidedown', 'smoothleft', 'smoothright', 'smoothup', 'smoothdown', 'circlecrop', 'rectcrop',
@@ -44,7 +45,7 @@ export function interpolate(doc, vars = {}) {
 const COMMON_PATH_KEYS = ['src', 'fontFile'];
 const resolveP = (p, dir) => (typeof p !== 'string' || /^(https?:)?\/\//.test(p) || path.isAbsolute(p) ? p : path.resolve(dir, p));
 
-export function normalize(input, { baseDir = process.cwd(), ratio } = {}) {
+export function normalize(input, { baseDir = process.cwd(), ratio, exportName, safeZone } = {}) {
   const errors = [];
   const err = (p, m) => errors.push({ path: p, message: m });
   const doc = migrate(structuredClone(input));
@@ -53,6 +54,9 @@ export function normalize(input, { baseDir = process.cwd(), ratio } = {}) {
   // ---- composition ----
   const c = { width: 1920, height: 1080, fps: 30, background: '#000000', safeZone: 'none', debugSafeZone: false,
     defaults: { duration: 3 }, audio: { loudnorm: null, duck: { threshold: 0.03, ratio: 10, attack: 20, release: 500 } }, ...(doc.composition ?? {}) };
+  if (safeZone !== undefined) {
+    c.safeZone = safeZone;
+  }
   c.audio = { loudnorm: null, ...c.audio, duck: { threshold: 0.03, ratio: 10, attack: 20, release: 500, ...(c.audio?.duck ?? {}) } };
   for (const k of ['width', 'height']) if (!(c[k] > 0)) err(`composition.${k}`, 'must be a positive number');
   if (!(c.fps >= 1 && c.fps <= 120)) err('composition.fps', 'must be 1..120');
@@ -62,10 +66,11 @@ export function normalize(input, { baseDir = process.cwd(), ratio } = {}) {
   // ---- layers ----
   function layer(raw, p, scope) {
     if (!isObj(raw)) { err(p, 'layer must be an object'); return null; }
-    const plugin = getLayer(raw.type);
-    if (!plugin) { err(`${p}.type`, `unknown layer type "${raw.type}" (registered: ${layerTypes().join(', ')})`); return null; }
-    const L = { opacity: 1, scale: 1, rotation: 0, anchor: 'center', zIndex: 0, blend: 'normal', ...plugin.defaults, ...raw };
-    L.id ??= `${scope}-${raw.type}-${ids.size}`;
+    const overridden = applyLayerOverrides(raw, { exportName: exportName, ratio: ratio, width: c.width, height: c.height });
+    const plugin = getLayer(overridden.type);
+    if (!plugin) { err(`${p}.type`, `unknown layer type "${overridden.type}" (registered: ${layerTypes().join(', ')})`); return null; }
+    const L = { opacity: 1, scale: 1, rotation: 0, anchor: 'center', zIndex: 0, blend: 'normal', ...plugin.defaults, ...overridden };
+    L.id ??= `${scope}-${overridden.type}-${ids.size}`;
     if (ids.has(L.id)) err(`${p}.id`, `duplicate id "${L.id}"`); ids.add(L.id);
     for (const k of COMMON_PATH_KEYS) if (L[k]) L[k] = resolveP(L[k], baseDir);
     if (L.filters?.lut) L.filters = { ...L.filters, lut: resolveP(L.filters.lut, baseDir) };
@@ -85,7 +90,7 @@ export function normalize(input, { baseDir = process.cwd(), ratio } = {}) {
       for (const x of [].concat(a.out ?? [])) if (!PRESETS_OUT.includes(x)) throw new Error(`animation.out "${x}" (${PRESETS_OUT.join(', ')})`);
       for (const x of [].concat(a.during ?? [])) if (!CONTINUOUS.includes(x)) throw new Error(`animation.during "${x}" (${CONTINUOUS.join(', ')})`);
       if (a.easing) parseEase(a.easing);
-      for (const [prop, kfs] of Object.entries(L.keyframes ?? {})) { if (!['x', 'y', 'scale', 'rotation', 'opacity'].includes(prop)) throw new Error(`keyframes.${prop} unsupported`); kfs.forEach((k) => parseEase(k.ease ?? 'linear')); }
+      for (const [prop, kfs] of Object.entries(L.keyframes ?? {})) { if (!['x', 'y', 'scale', 'rotation', 'opacity', 'focalX', 'focalY'].includes(prop)) throw new Error(`keyframes.${prop} unsupported`); kfs.forEach((k) => parseEase(k.ease ?? 'linear')); }
     } catch (e) { err(`${p}`, e.message); }
 
     // audio normalisation (every layer may carry its own audio)
@@ -124,8 +129,12 @@ export function normalize(input, { baseDir = process.cwd(), ratio } = {}) {
   });
   const globalLayers = (doc.global ?? []).map((l, j) => layer(l, `global[${j}]`, 'g')).filter(Boolean);
 
+  if (doc.exports !== undefined) {
+    validateExports(doc.exports, err);
+  }
+
   if (c.watermark !== undefined && c.watermark !== null && c.watermark !== false) {
-    const wmRaw = expandWatermarkToGlobalLayer(c.watermark, { width: c.width, height: c.height, ratio: ratio, baseDir: baseDir, err: err });
+    const wmRaw = expandWatermarkToGlobalLayer(c.watermark, { width: c.width, height: c.height, ratio: ratio, exportName: exportName, baseDir: baseDir, err: err });
     if (wmRaw !== null) {
       const wmLayer = layer(wmRaw, 'composition.watermark', 'g');
       if (wmLayer) {
@@ -135,5 +144,9 @@ export function normalize(input, { baseDir = process.cwd(), ratio } = {}) {
   }
 
   if (errors.length) throw new ValidationError(errors);
-  return { schemaVersion: SCHEMA_VERSION, meta: doc.meta ?? {}, composition: c, scenes, global: globalLayers };
+  const resultIr = { schemaVersion: SCHEMA_VERSION, meta: doc.meta ?? {}, composition: c, scenes, global: globalLayers };
+  if (Array.isArray(doc.exports) && doc.exports.length > 0) {
+    resultIr.exports = doc.exports;
+  }
+  return resultIr;
 }

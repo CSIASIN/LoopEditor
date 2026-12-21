@@ -46,14 +46,88 @@ export function resolveTimeline(ir, ctx) {
   scenes.forEach((s, i) => { const next = scenes[i + 1]?.transitionIn?.duration ?? 0, inn = s.transitionIn?.duration ?? 0;
     if (inn + next > s.duration + 1e-6) throw new Error(`scene "${s.id}" (${s.duration}s) is too short for its in/out transitions (${inn}s + ${next}s)`); });
 
-  const total = scenes.at(-1).end;
-  const globals = ir.global.map((l) => {
-    const L = { ...l }; L.start = r3(L.start ?? 0);
+  let total = scenes.at(-1).end;
+  const globalById = {};
+  const referencedByAfter = new Set();
+  for (let i = 0; i < ir.global.length; i = i + 1) {
+    if (ir.global[i].after) {
+      referencedByAfter.add(ir.global[i].after);
+    }
+  }
+
+  const globals = [];
+  let maxChainedEnd = 0;
+  let hasChainedGlobal = false;
+
+  for (let i = 0; i < ir.global.length; i = i + 1) {
+    const L = Object.assign({}, ir.global[i]);
+    const isChained = Boolean(L.after) || referencedByAfter.has(L.id);
     const natural = nat(L);
-    L.duration = L.duration === 'end' || (L.duration === undefined && getLayer(L.type).kind === 'audio' && L.audio?.role === 'music') ? total - L.start
-      : L.duration === undefined || L.duration === 'auto' ? natural ?? total - L.start : L.duration;
-    L.duration = r3(Math.min(L.duration, total - L.start));
-    return L;
-  });
+
+    if (L.duration === 'end') {
+      L.duration = total - r3(L.start ?? 0);
+    } else if (L.duration === undefined && getLayer(L.type).kind === 'audio' && L.audio && L.audio.role === 'music' && isChained === false) {
+      L.duration = total - r3(L.start ?? 0);
+    } else if (L.duration === undefined || L.duration === 'auto') {
+      if (natural !== null && natural !== undefined) {
+        L.duration = natural;
+      } else {
+        L.duration = total - r3(L.start ?? 0);
+      }
+    }
+    L.duration = r3(L.duration);
+
+    let start = L.start ?? 0;
+    if (L.after) {
+      hasChainedGlobal = true;
+      const ref = globalById[L.after];
+      if (!ref) {
+        throw new Error('global layer "' + L.id + '": after:"' + L.after + '" must reference an EARLIER global layer');
+      }
+      if (ref.duration == null) {
+        throw new Error('global layer "' + L.id + '": after:"' + L.after + '" needs that layer to have a known duration');
+      }
+      if (L.overlap && L.overlap > 0) {
+        const minLen = Math.min(ref.duration, L.duration);
+        if (L.overlap >= minLen) {
+          throw new Error('global layer "' + L.id + '": overlap (' + L.overlap + 's) must be shorter than both clip durations (' + ref.duration + 's, ' + L.duration + 's)');
+        }
+        start = ref.start + ref.duration - L.overlap;
+      } else {
+        start = ref.start + ref.duration + (L.gap ?? 0);
+      }
+    }
+    L.start = r3(start);
+    if (isChained === true) {
+      const end = r3(L.start + L.duration);
+      if (end > maxChainedEnd) {
+        maxChainedEnd = end;
+      }
+    }
+    globalById[L.id] = L;
+    globals.push(L);
+  }
+
+  // When a single auto-duration scene carries chained global audio (e.g. audio-concat), expand the scene and total length to fit the full audio chain.
+  if (hasChainedGlobal === true && maxChainedEnd > total && ir.scenes.length === 1 && ir.scenes[0].duration === 'auto') {
+    const oldDur = scenes[0].duration;
+    scenes[0].duration = r3(maxChainedEnd);
+    scenes[0].end = r3(scenes[0].start + scenes[0].duration);
+    for (let i = 0; i < scenes[0].layers.length; i = i + 1) {
+      const sl = scenes[0].layers[i];
+      if (sl.duration === oldDur) {
+        sl.duration = scenes[0].duration;
+      }
+    }
+    total = scenes[0].end;
+  }
+
+  for (let i = 0; i < globals.length; i = i + 1) {
+    const L = globals[i];
+    const remaining = r3(total - L.start);
+    if (L.duration > remaining) {
+      L.duration = remaining;
+    }
+  }
   return { scenes, globals, total: r3(total), overlapSum: r3(scenes.reduce((a, s) => a + (s.transitionIn?.duration ?? 0), 0)) };
 }

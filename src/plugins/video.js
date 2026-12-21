@@ -13,7 +13,7 @@ registerLayer({
   },
   assets: (L) => [L.src],
   naturalDuration: (L, ctx) => Math.max(0.04, ctx.probe(L.src).duration - (L.in ?? 0)),
-  build(L, ctx, { inputIndex: i, out, uid }) {
+  build(L, ctx, { inputIndex: i, out, uid, focalExpr }) {
     const { w, h } = boxSize(L, ctx), D = L.duration, m = ctx.probe(L.src);
     const S0 = Math.max(0.04, m.duration - (L.in ?? 0));
     const policy = L.overflow ?? 'freeze';
@@ -27,7 +27,7 @@ registerLayer({
     if (policy === 'fit-speed' && Math.abs(S0 - D) > 0.02) c.push(`setpts=PTS*${n(D / S0, 6)}`);
     if (policy === 'freeze' && S0 < D - 0.02) c.push(`tpad=stop_mode=clone:stop_duration=${n(D - S0)}`);
     c.push(`trim=duration=${n(D)}`, 'setpts=PTS-STARTPTS');
-    const filters = [`[${i}:v]${c.join(',')}[${uid}n]`, ...fitFilters({ inL: `${uid}n`, outL: out, id: uid, w, h, mode: L.fit, fill: L.fitColor, focal: L.focal, blur: L.blur })];
+    const filters = [`[${i}:v]${c.join(',')}[${uid}n]`, ...fitFilters({ inL: `${uid}n`, outL: out, id: uid, w, h, mode: L.fit, fill: L.fitColor, focal: L.focal, focalExpr, blur: L.blur })];
     const wantAudio = m.hasAudio && L.audio?.enabled !== false && !L.audio?.src;
     return {
       inputs: [{ args, path: L.src }], filters, size: { w, h },

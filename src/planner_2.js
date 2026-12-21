@@ -21,9 +21,10 @@ import path from 'node:path';
 import { ENGINE_VERSION, sha1, even, n, fmtCmd, ffColor } from './util.js';
 import { getLayer } from './plugins/index.js';
 import { resolveTimeline } from './timeline.js';
-import { compileScene, compileFinal, safeFor } from './compiler_3.js';
+import { compileScene, compileFinal, compileLayerSet, safeFor } from './compiler_3.js';
 import { probeAll, ffprobe } from './probe.js';
-import { getProfile, encodeArgs } from './profiles.js';
+import { getProfile, encodeArgs, audioEncodeArgs } from './profiles.js';
+import { silence, buildFinalAudio } from './audio.js';
 import { detectCaps, assumedCaps } from './ffcaps.js';
 import { pickRasterizer, svgToPng } from './rasterize.js';
 import { getFontsDir } from './shared_fonts.js';
@@ -145,6 +146,50 @@ export async function planner_2(ir, options) {
     warnings: warnings,
     caps: { ffmpeg: caps.version, hw: caps.hw, rasterizer: rasterizer },
   };
+
+  if (profile.audioOnly === true) {
+    log.decide('strategy is audio-only');
+    plan.strategy = 'audio-only';
+    plan.reasons.push('audio-only profile: skipping video render and exporting audio stream only');
+    const audioLayers = [];
+    for (let i = 0; i < timeline.globals.length; i = i + 1) {
+      const layer = timeline.globals[i];
+      if (getLayer(layer.type).kind === 'audio') {
+        audioLayers.push(layer);
+      }
+    }
+    const audioSet = compileLayerSet({
+      layers: audioLayers,
+      ctx: context,
+      inputBase: 0,
+      baseLabel: 'unused',
+      prefix: 'ao',
+      overlayFormat: 'auto',
+      canvasDuration: timeline.total,
+    });
+    const filterLines = [silence('sil', timeline.total)];
+    for (let i = 0; i < audioSet.filters.length; i = i + 1) {
+      filterLines.push(audioSet.filters[i]);
+    }
+    const busLines = buildFinalAudio({ mainLabel: 'sil', globals: audioSet.audio, loudnorm: context.loudnorm, uid: 'aoa' });
+    for (let i = 0; i < busLines.length; i = i + 1) {
+      filterLines.push(busLines[i]);
+    }
+    const scriptText = filterLines.join(';\n');
+    const scriptPath = path.join(cacheDir, 'graphs', 'audio-' + sha1(scriptText) + '.txt');
+    let args = FFMPEG_BASE_ARGUMENTS.slice();
+    for (let i = 0; i < audioSet.inputs.length; i = i + 1) {
+      args = args.concat(audioSet.inputs[i].args);
+    }
+    args = args.concat([
+      planner_2_i(caps), scriptPath, '-map', '[aout]', '-t', n(timeline.total),
+    ]).concat(audioEncodeArgs(profile, plan.output)).concat([plan.output]);
+    plan.steps.push(
+      planner_2_h('audio', 'audio-only', plan.output, { bin: ffmpeg, script: scriptText, scriptPath: scriptPath, files: [], jobs: [], args: args })
+    );
+    log.exit({ strategy: plan.strategy, steps: plan.steps.length });
+    return plan;
+  }
 
   const isImagesOnly = planner_2_g(timeline);
   if (isImagesOnly === true && needsFinal === false) {

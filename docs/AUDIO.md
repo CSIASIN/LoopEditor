@@ -1,6 +1,6 @@
 # Audio: concatenation and overlap
 
-Status: planned template + CLI option. The core already has per-layer audio, fades, overflow policies, ducking and loudnorm.
+Status: **implemented** (`src/shared_audio_concat.js`, `audio-only` profile, `templates/13-audio-concat.json`, `example.js audio-concat`). The core also has per-layer audio, fades, overflow policies, ducking and loudnorm.
 
 ## Two ways to join audio clips
 
@@ -36,8 +36,8 @@ New field proposed for audio layers:
 |---|---|---|
 | `after` | id of an earlier audio layer | start when that layer ends (exists today) |
 | `gap` | seconds, can be `0` | silence between the two (exists today) |
-| `overlap` | seconds, `0` or more | start earlier by this amount and crossfade. Must be less than both clip durations. **new** |
-| `crossfade` | `tri` (default), `qsin`, `esin`, `log` | curve passed to FFmpeg `acrossfade`. **new** |
+| `overlap` | seconds, `0` or more | start earlier by this amount and crossfade. Must be less than both clip durations. **implemented** |
+| `crossfade` | `tri` (default), `qsin`, `esin`, `log` | curve passed to FFmpeg `acrossfade`. **implemented** |
 
 `gap` and `overlap` together are rejected (they mean opposite things).
 
@@ -56,7 +56,7 @@ node example.js audio-concat --audio a.mp3 --audio b.mp3 --overlap 1.5 -o /tmp/o
 | `--crossfade <curve>` | curve name from the table above |
 | `--loudnorm <LUFS>` | optional loudness target, for example `-14` |
 
-Audio-only output needs the new `audio-only` render profile (m4a/mp3/wav). Planned together with this feature.
+Audio-only output uses the `audio-only` render profile (`.m4a` AAC, `.mp3` libmp3lame, `.wav` PCM). `example.js audio-concat` automatically chooses `audio-only` when `-o` ends with `.m4a`, `.mp3`, or `.wav`.
 
 ## FFmpeg used (for contributors)
 

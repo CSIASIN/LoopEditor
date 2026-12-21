@@ -21,7 +21,7 @@ export function normalizeAnimation(a) {
 export function resolveAnimation(L, base, { W, H, S }, D) {
   const a = normalizeAnimation(L.animation);
   const dIn = a.inDuration ?? 0.6, dOut = a.outDuration ?? 0.6, ease = a.easing ?? 'ease-out';
-  const parts = { x: [], y: [], scale: [], rotation: [], opacity: [] };
+  const parts = { x: [], y: [], scale: [], rotation: [], opacity: [], focalX: [], focalY: [] };
   const fades = {};
   const userOpacity = L.keyframes?.opacity;
 

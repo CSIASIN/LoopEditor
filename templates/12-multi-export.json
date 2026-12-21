@@ -1,0 +1,87 @@
+{
+  "schemaVersion": "1.0",
+  "meta": { "name": "multi-export" },
+  "composition": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "background": "#0f172a",
+    "safeZone": "title-safe",
+    "watermark": {
+      "type": "image",
+      "src": "../assets/logo.png",
+      "position": "bottom-right",
+      "margin": 24,
+      "width": "12%",
+      "opacity": 0.75,
+      "safe": true,
+      "perExport": {
+        "9:16": {
+          "position": "top-right",
+          "width": "18%"
+        }
+      }
+    }
+  },
+  "exports": [
+    { "name": "landscape", "ratio": "16:9", "size": "1920x1080", "safeZone": "title-safe" },
+    { "name": "portrait", "ratio": "9:16", "size": "1080x1920", "safeZone": "shorts" }
+  ],
+  "scenes": [
+    {
+      "id": "pan-photo",
+      "duration": 3,
+      "layers": [
+        {
+          "type": "image",
+          "src": "../assets/photo1.jpg",
+          "fit": "cover",
+          "keyframes": {
+            "focalX": [
+              { "t": 0, "v": 0 },
+              { "t": 3, "v": 1, "ease": "ease-in-out" }
+            ]
+          }
+        },
+        {
+          "type": "text",
+          "id": "hero",
+          "text": "Landscape 16:9",
+          "size": 100,
+          "weight": "bold",
+          "y": "45%",
+          "shadow": { "x": 3, "y": 3, "blur": 6, "color": "#000000aa" },
+          "overrides": {
+            "9:16": {
+              "size": 76,
+              "y": "30%",
+              "text": "Portrait 9:16\nAuto-Adapted"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "outro",
+      "duration": 2.5,
+      "transition": { "type": "fade", "duration": 0.4 },
+      "layers": [
+        { "type": "bg", "gradient": { "colors": ["#0f2027", "#2c5364"], "angle": 140 } },
+        {
+          "type": "text",
+          "id": "cta",
+          "text": "One Project, Every Ratio",
+          "size": 84,
+          "color": "#f8fafc",
+          "y": "50%",
+          "overrides": {
+            "9:16": {
+              "size": 68,
+              "maxWidth": "80%"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

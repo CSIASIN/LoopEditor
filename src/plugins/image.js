@@ -9,7 +9,7 @@ registerLayer({
   validate(L, err) { if (!L.src) err('src', 'required'); },
   assets: (L) => [L.src],
   naturalDuration: audioSrcDuration,
-  build(L, ctx, { inputIndex: i, out, uid }) {
+  build(L, ctx, { inputIndex: i, out, uid, focalExpr }) {
     const { w, h } = boxSize(L, ctx), D = L.duration;
     const inputs = [{ args: ['-loop', '1', '-framerate', String(ctx.fps), '-t', n(D), '-i', L.src], path: L.src }];
     const kb = L.motion === 'ken-burns' ? {} : L.motion?.type === 'ken-burns' ? L.motion : null;
@@ -24,6 +24,6 @@ registerLayer({
           `zoompan=z='${z}':x='(iw-iw/zoom)*${ax}':y='(ih-ih/zoom)*${ay}':d=1:s=${w}x${h}:fps=${ctx.fps},format=rgba[${out}]`],
       };
     }
-    return { inputs, size: { w, h }, filters: fitFilters({ inL: `${i}:v`, outL: out, id: uid, w, h, mode: L.fit, fill: L.fitColor, focal: L.focal, blur: L.blur }) };
+    return { inputs, size: { w, h }, filters: fitFilters({ inL: `${i}:v`, outL: out, id: uid, w, h, mode: L.fit, fill: L.fitColor, focal: L.focal, focalExpr, blur: L.blur }) };
   },
 });

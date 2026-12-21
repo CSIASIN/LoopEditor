@@ -30,6 +30,18 @@ export {
   resolveWatermarkForExport,
   expandWatermarkToGlobalLayer,
 } from './shared_watermark.js';
+export {
+  validateExports,
+  selectExports,
+  applyLayerOverrides,
+  resolveExportOutputPath,
+} from './shared_exports.js';
+export {
+  CROSSFADE_CURVES,
+  buildAudioSequenceFilters,
+  stitchAudioChains,
+  buildAudioConcatProject,
+} from './shared_audio_concat.js';
 export { registerLayer, getLayer, layerTypes } from './plugins/index.js';
 export { PROFILES } from './profiles.js';
 export { migrate, normalize, interpolate, MIGRATIONS } from './schema.js';
