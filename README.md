@@ -9,65 +9,50 @@
 - Runtime: Node.js 18.3 or newer, FFmpeg 4.4 or newer on your PATH (6.x recommended).
 
 <!-- TEST_VIDEOS_START -->
-## Latest Test Videos
+## Example Videos
 
-<sub>Auto-updated on every `npm run verify` run — newest video first. Full history: [test-output/INDEX.md](test-output/INDEX.md).</sub>
+<sub>Top 6 verified renders stored in `docs/examples/` (click any preview to open the video). Full render history: [test-output/INDEX.md](test-output/INDEX.md).</sub>
 
 <table>
   <tr>
     <td align="center" valign="top" width="33%">
-      <strong>10-text-svg-draw</strong><br/>
-      <video src="test-output/10-text-svg-draw/10v2.mp4" controls muted playsinline width="260"></video><br/>
-      <a href="test-output/10-text-svg-draw/10v2.mp4">10v2.mp4</a><br/>
-      <sub>2026-12-21 11:19 — README test videos grid check</sub>
+      <strong>example-video-1</strong><br/>
+      <a href="docs/examples/example-video-1.mp4"><img src="docs/examples/example-video-1.png" alt="example-video-1" width="260"/></a><br/>
+      <a href="docs/examples/example-video-1.mp4">example-video-1.mp4</a><br/>
+      <sub>Text-to-SVG Path Draw &amp; Sketch — <a href="templates/10-text-svg-draw.json">10-text-svg-draw.json</a></sub>
     </td>
     <td align="center" valign="top" width="33%">
-      <strong>09-text-layers</strong><br/>
-      <video src="test-output/09-text-layers/09v4.mp4" controls muted playsinline width="260"></video><br/>
-      <a href="test-output/09-text-layers/09v4.mp4">09v4.mp4</a><br/>
-      <sub>2026-12-21 09:51 — text to SVG paths: sketch and draw animation</sub>
+      <strong>example-video-2</strong><br/>
+      <a href="docs/examples/example-video-2.mp4"><img src="docs/examples/example-video-2.png" alt="example-video-2" width="260"/></a><br/>
+      <a href="docs/examples/example-video-2.mp4">example-video-2.mp4</a><br/>
+      <sub>Rich Text Layers &amp; Contrast — <a href="templates/09-text-layers.json">09-text-layers.json</a></sub>
     </td>
     <td align="center" valign="top" width="33%">
-      <strong>08-effects-lab</strong><br/>
-      <video src="test-output/08-effects-lab/08v9.mp4" controls muted playsinline width="260"></video><br/>
-      <a href="test-output/08-effects-lab/08v9.mp4">08v9.mp4</a><br/>
-      <sub>2026-12-21 09:51 — text to SVG paths: sketch and draw animation</sub>
+      <strong>example-video-3</strong><br/>
+      <a href="docs/examples/example-video-3.mp4"><img src="docs/examples/example-video-3.png" alt="example-video-3" width="260"/></a><br/>
+      <a href="docs/examples/example-video-3.mp4">example-video-3.mp4</a><br/>
+      <sub>Effects Lab — <a href="templates/08-effects-lab.json">08-effects-lab.json</a></sub>
     </td>
   </tr>
   <tr>
     <td align="center" valign="top" width="33%">
-      <strong>05-product-promo</strong><br/>
-      <video src="test-output/05-product-promo/05v9.mp4" controls muted playsinline width="260"></video><br/>
-      <a href="test-output/05-product-promo/05v9.mp4">05v9.mp4</a><br/>
-      <sub>2026-12-21 09:51 — text to SVG paths: sketch and draw animation</sub>
+      <strong>example-video-4</strong><br/>
+      <a href="docs/examples/example-video-4.mp4"><img src="docs/examples/example-video-4.png" alt="example-video-4" width="260"/></a><br/>
+      <a href="docs/examples/example-video-4.mp4">example-video-4.mp4</a><br/>
+      <sub>Product Promo — <a href="templates/05-product-promo.json">05-product-promo.json</a></sub>
     </td>
     <td align="center" valign="top" width="33%">
-      <strong>04-vertical-social</strong><br/>
-      <video src="test-output/04-vertical-social/04v9.mp4" controls muted playsinline width="260"></video><br/>
-      <a href="test-output/04-vertical-social/04v9.mp4">04v9.mp4</a><br/>
-      <sub>2026-12-21 09:51 — text to SVG paths: sketch and draw animation</sub>
+      <strong>example-video-5</strong><br/>
+      <a href="docs/examples/example-video-5.mp4"><img src="docs/examples/example-video-5.png" alt="example-video-5" width="260"/></a><br/>
+      <a href="docs/examples/example-video-5.mp4">example-video-5.mp4</a><br/>
+      <sub>Vertical Social 9:16 — <a href="templates/04-vertical-social.json">04-vertical-social.json</a></sub>
     </td>
     <td align="center" valign="top" width="33%">
-      <strong>03-concat-videos</strong><br/>
-      <video src="test-output/03-concat-videos/03v9.mp4" controls muted playsinline width="260"></video><br/>
-      <a href="test-output/03-concat-videos/03v9.mp4">03v9.mp4</a><br/>
-      <sub>2026-12-21 09:51 — text to SVG paths: sketch and draw animation</sub>
+      <strong>example-video-6</strong><br/>
+      <a href="docs/examples/example-video-6.mp4"><img src="docs/examples/example-video-6.png" alt="example-video-6" width="260"/></a><br/>
+      <a href="docs/examples/example-video-6.mp4">example-video-6.mp4</a><br/>
+      <sub>Slideshow &amp; Ken Burns — <a href="templates/01-slideshow-kenburns.json">01-slideshow-kenburns.json</a></sub>
     </td>
-  </tr>
-  <tr>
-    <td align="center" valign="top" width="33%">
-      <strong>02-text-bg-image</strong><br/>
-      <video src="test-output/02-text-bg-image/02v9.mp4" controls muted playsinline width="260"></video><br/>
-      <a href="test-output/02-text-bg-image/02v9.mp4">02v9.mp4</a><br/>
-      <sub>2026-12-21 09:51 — text to SVG paths: sketch and draw animation</sub>
-    </td>
-    <td align="center" valign="top" width="33%">
-      <strong>01-slideshow-kenburns</strong><br/>
-      <video src="test-output/01-slideshow-kenburns/01v9.mp4" controls muted playsinline width="260"></video><br/>
-      <a href="test-output/01-slideshow-kenburns/01v9.mp4">01v9.mp4</a><br/>
-      <sub>2026-12-21 09:51 — text to SVG paths: sketch and draw animation</sub>
-    </td>
-    <td></td>
   </tr>
 </table>
 <!-- TEST_VIDEOS_END -->
