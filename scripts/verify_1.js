@@ -15,6 +15,7 @@ import path from 'node:path';
 import { parseArgs } from 'node:util';
 import { fileURLToPath } from 'node:url';
 import { Composition, configureDebug } from '../src/index.js';
+import { updateReadmeVideos } from '../src/shared_readme_videos.js';
 
 const rootFolder = path.join(path.dirname(fileURLToPath(import.meta.url)), '..');
 const templateFolder = path.join(rootFolder, 'templates');
@@ -82,6 +83,7 @@ function addIndexRow(fileLabel, note, result) {
 }
 
 let failedCount = 0;
+let passedCount = 0;
 for (let i = 0; i < chosen.length; i = i + 1) {
   const fileName = chosen[i];
   const baseName = path.basename(fileName, '.json');
@@ -96,6 +98,7 @@ for (let i = 0; i < chosen.length; i = i + 1) {
     await composition.render({ out: outputPath, profile: parsed.values.profile });
     console.log('OK     ' + label);
     addIndexRow(label, parsed.values.note, 'ok');
+    passedCount = passedCount + 1;
   } catch (error) {
     failedCount = failedCount + 1;
     const firstLine = error.message.split('\n')[0];
@@ -103,5 +106,16 @@ for (let i = 0; i < chosen.length; i = i + 1) {
     addIndexRow(label, parsed.values.note, 'FAILED: ' + firstLine);
   }
 }
+
+if (passedCount > 0) {
+  const readmePath = path.join(rootFolder, 'README.md');
+  const updated = updateReadmeVideos({ readmePath: readmePath, outputFolder: outputFolder });
+  console.log('README updated with ' + updated.count + ' latest test video(s) (newest first).');
+}
+
 console.log('\nFolder: ' + outputFolder);
-process.exitCode = failedCount > 0 ? 1 : 0;
+if (failedCount > 0) {
+  process.exitCode = 1;
+} else {
+  process.exitCode = 0;
+}

@@ -67,3 +67,4 @@
 | 08-effects-lab/08v9.mp4 | 2026-12-21 09:51 | text to SVG paths: sketch and draw animation | ok |
 | 09-text-layers/09v4.mp4 | 2026-12-21 09:51 | text to SVG paths: sketch and draw animation | ok |
 | 10-text-svg-draw/10v1.mp4 | 2026-12-21 09:52 | text to SVG paths: sketch and draw animation | ok |
+| 10-text-svg-draw/10v2.mp4 | 2026-12-21 11:19 | README test videos grid check | ok |

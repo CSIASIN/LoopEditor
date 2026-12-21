@@ -14,6 +14,8 @@ Format: [Keep a Changelog](https://keepachangelog.com/). Versioning: [SemVer](ht
 - The old hand-off document moved to `docs/legacy/videoforge-project-reference.md`.
 
 ### Added
+- `src/shared_readme_videos.js`: auto-updates `README.md` with a 3-column grid of the latest test videos (newest generated video first), wired into `scripts/verify_1.js` (`npm run verify`).
+- `test/readme-videos.test.js`: unit tests for `INDEX.md` parsing, newest-first sorting, and in-place README grid updates.
 - `src/shared_text_svg.js`: text-to-SVG path extraction and draw/sketch animation powered by `opentype.js` (`outline`, `fill-after`, `sketch`; `left-to-right`, `right-to-left`, `bottom-to-top`, `top-to-bottom`, `path-order`; `all`, `lines`, `words`, `characters`).
 - `src/plugins/text.js`: added `draw` validation and PNG sequence rendering (`frame_%05d.png` with `tpad` hold) for animated SVG text outlines.
 - `templates/10-text-svg-draw.json`: example showcasing `path-order` draw, `bottom-to-top` reveal, and `sketch` word animation.

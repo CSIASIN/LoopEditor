@@ -8,6 +8,70 @@
 - Status: **early stage (v0.1, pre-alpha)**. The API and the JSON format can still change.
 - Runtime: Node.js 18.3 or newer, FFmpeg 4.4 or newer on your PATH (6.x recommended).
 
+<!-- TEST_VIDEOS_START -->
+## Latest Test Videos
+
+<sub>Auto-updated on every `npm run verify` run — newest video first. Full history: [test-output/INDEX.md](test-output/INDEX.md).</sub>
+
+<table>
+  <tr>
+    <td align="center" valign="top" width="33%">
+      <strong>10-text-svg-draw</strong><br/>
+      <video src="test-output/10-text-svg-draw/10v2.mp4" controls muted playsinline width="260"></video><br/>
+      <a href="test-output/10-text-svg-draw/10v2.mp4">10v2.mp4</a><br/>
+      <sub>2026-12-21 11:19 — README test videos grid check</sub>
+    </td>
+    <td align="center" valign="top" width="33%">
+      <strong>09-text-layers</strong><br/>
+      <video src="test-output/09-text-layers/09v4.mp4" controls muted playsinline width="260"></video><br/>
+      <a href="test-output/09-text-layers/09v4.mp4">09v4.mp4</a><br/>
+      <sub>2026-12-21 09:51 — text to SVG paths: sketch and draw animation</sub>
+    </td>
+    <td align="center" valign="top" width="33%">
+      <strong>08-effects-lab</strong><br/>
+      <video src="test-output/08-effects-lab/08v9.mp4" controls muted playsinline width="260"></video><br/>
+      <a href="test-output/08-effects-lab/08v9.mp4">08v9.mp4</a><br/>
+      <sub>2026-12-21 09:51 — text to SVG paths: sketch and draw animation</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" valign="top" width="33%">
+      <strong>05-product-promo</strong><br/>
+      <video src="test-output/05-product-promo/05v9.mp4" controls muted playsinline width="260"></video><br/>
+      <a href="test-output/05-product-promo/05v9.mp4">05v9.mp4</a><br/>
+      <sub>2026-12-21 09:51 — text to SVG paths: sketch and draw animation</sub>
+    </td>
+    <td align="center" valign="top" width="33%">
+      <strong>04-vertical-social</strong><br/>
+      <video src="test-output/04-vertical-social/04v9.mp4" controls muted playsinline width="260"></video><br/>
+      <a href="test-output/04-vertical-social/04v9.mp4">04v9.mp4</a><br/>
+      <sub>2026-12-21 09:51 — text to SVG paths: sketch and draw animation</sub>
+    </td>
+    <td align="center" valign="top" width="33%">
+      <strong>03-concat-videos</strong><br/>
+      <video src="test-output/03-concat-videos/03v9.mp4" controls muted playsinline width="260"></video><br/>
+      <a href="test-output/03-concat-videos/03v9.mp4">03v9.mp4</a><br/>
+      <sub>2026-12-21 09:51 — text to SVG paths: sketch and draw animation</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" valign="top" width="33%">
+      <strong>02-text-bg-image</strong><br/>
+      <video src="test-output/02-text-bg-image/02v9.mp4" controls muted playsinline width="260"></video><br/>
+      <a href="test-output/02-text-bg-image/02v9.mp4">02v9.mp4</a><br/>
+      <sub>2026-12-21 09:51 — text to SVG paths: sketch and draw animation</sub>
+    </td>
+    <td align="center" valign="top" width="33%">
+      <strong>01-slideshow-kenburns</strong><br/>
+      <video src="test-output/01-slideshow-kenburns/01v9.mp4" controls muted playsinline width="260"></video><br/>
+      <a href="test-output/01-slideshow-kenburns/01v9.mp4">01v9.mp4</a><br/>
+      <sub>2026-12-21 09:51 — text to SVG paths: sketch and draw animation</sub>
+    </td>
+    <td></td>
+  </tr>
+</table>
+<!-- TEST_VIDEOS_END -->
+
 ## What it does today (Phase 1: core + CLI)
 
 - A **Composition** holds scenes. A scene holds stacked layers (text, bg, image, video, shape, audio).
