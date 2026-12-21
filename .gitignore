@@ -157,7 +157,6 @@ vite.config.ts.timestamp-*
 .nx/migrate-runs
 
 .DS_Store
-test-output/
 .vforge-cache/
 test/
 misterhorse/
