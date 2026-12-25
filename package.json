@@ -22,6 +22,7 @@
   "scripts": {
     "test": "node --test test/*.test.js",
     "assets": "node scripts/make-assets.js",
+    "assets:magnific": "node scripts/fetch_magnific_assets_1.js",
     "verify": "node scripts/verify_1.js",
     "build:catalog": "python3 catalog/scripts/build_base_1.py && node catalog/scripts/build_pilot_2.js",
     "verify:catalog": "node catalog/scripts/audit_catalog_1.js",

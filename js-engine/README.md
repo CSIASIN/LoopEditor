@@ -10,8 +10,10 @@ Zero-dependency, browser- and Node-compatible ES module engine for evaluating, m
 
 ```bash
 npm test       # Verify all 108 pilot specs evaluate cleanly + 3D backface culling
-npm run serve  # Start local HTTP server and open http://localhost:4173/js-engine/demos/index.html
+npm run serve  # Start local Range-capable HTTP server and open http://127.0.0.1:4173/js-engine/demos/index.html
 ```
+
+The demo server supports HTTP `Range` (`206 Partial Content`) so looping `<video>` backdrops play and scrub smoothly in Chrome and Safari. Demos automatically load private Magnific core assets from `/library/core-assets/manifest.json` when available, and fall back to built-in `/assets/` sample media plus Studio Dark and Alpha Checkerboard modes.
 
 ## Demos (`demos/`)
 

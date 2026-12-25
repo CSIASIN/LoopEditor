@@ -38,7 +38,10 @@
         <h1 style="margin:0;font-size:22px;">Hero Section Animations</h1>
         <p class="muted small" style="margin:4px 0 0 0;">4 complete layered web hero compositions powered live by canonical pilot specs.</p>
       </div>
-      <button id="replayAllBtn" class="primary">Replay All Heroes</button>
+      <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap;">
+        <span id="heroMediaBadge" class="badge">Loading media...</span>
+        <button id="replayAllBtn" class="primary">Replay All Heroes</button>
+      </div>
     </div>
 
     <section class="hero-box">
@@ -71,7 +74,7 @@
   <script type="module">
     import { engine_1_mount, configureDebug } from '../src/engine_1.js';
     import { PILOT_CATALOG } from './pilot-data.js';
-    import { renderTopNav } from './shared-demo.js';
+    import { renderTopNav, loadDemoBackdrops, pickFirstMediaBackdrop } from './shared-demo.js';
 
     configureDebug({ enabled: false });
     renderTopNav('hero-animations.html');
@@ -111,6 +114,24 @@
         instances[i].play();
       }
     });
+
+    async function enhanceHeroWithMedia() {
+      const info = await loadDemoBackdrops();
+      const badge = document.getElementById('heroMediaBadge');
+      if (info.source === 'magnific') {
+        badge.className = 'badge good';
+        badge.textContent = 'Magnific Core Assets: ' + String(info.magnificCount);
+        const media = pickFirstMediaBackdrop(info);
+        if (media && media.kind === 'videos') {
+          const h2Bg = document.getElementById('h2-bg');
+          h2Bg.innerHTML = '<video src="' + media.url + '" autoplay muted loop playsinline style="width:100%;height:100%;object-fit:cover;"></video>';
+        }
+      } else {
+        badge.className = 'badge warn';
+        badge.textContent = 'Procedural / Built-in Media (run npm run assets:magnific)';
+      }
+    }
+    enhanceHeroWithMedia();
   </script>
 </body>
 </html>

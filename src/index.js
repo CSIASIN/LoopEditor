@@ -49,6 +49,21 @@ export {
   expandEffectLayer,
   expandSceneEffectTransition,
 } from '../effects/effects_1.js';
+export { loadDotEnv, getEnvValue } from './shared_env.js';
+export {
+  DEFAULT_MAGNIFIC_BASE_URL,
+  DEFAULT_CORE_PRESET,
+  getCoreAssetsDir,
+  getMagnificApiKey,
+  searchMagnific,
+  resolveMagnificDownloadUrl,
+  fetchCoreAssetPack,
+  readCoreAssetsManifest,
+} from './shared_magnific.js';
+export {
+  selectPilotEffects,
+  buildEffectsShowcaseProject,
+} from './shared_effects_demo.js';
 export { registerLayer, getLayer, layerTypes } from './plugins/index.js';
 export { PROFILES } from './profiles.js';
 export { migrate, normalize, interpolate, MIGRATIONS } from './schema.js';

@@ -110,3 +110,15 @@
 | 12-multi-export/12v3.mp4 | 2026-12-25 15:28 | Add trifurcated 19-pack catalog, js-engine, ae-plugin, and LoopEditor 108-item effects pilot | ok |
 | 13-audio-concat/13v2.mp4 | 2026-12-25 15:28 | Add trifurcated 19-pack catalog, js-engine, ae-plugin, and LoopEditor 108-item effects pilot | ok |
 | 14-effects-pilot/14v1.mp4 | 2026-12-25 15:28 | Add trifurcated 19-pack catalog, js-engine, ae-plugin, and LoopEditor 108-item effects pilot | ok |
+| 01-slideshow-kenburns/01v14.mp4 | 2026-12-25 16:14 | Add example.js effects showcase, Magnific core assets fetcher, and media-composited demos | ok |
+| 02-text-bg-image/02v14.mp4 | 2026-12-25 16:14 | Add example.js effects showcase, Magnific core assets fetcher, and media-composited demos | ok |
+| 03-concat-videos/03v14.mp4 | 2026-12-25 16:14 | Add example.js effects showcase, Magnific core assets fetcher, and media-composited demos | ok |
+| 04-vertical-social/04v14.mp4 | 2026-12-25 16:14 | Add example.js effects showcase, Magnific core assets fetcher, and media-composited demos | ok |
+| 05-product-promo/05v14.mp4 | 2026-12-25 16:14 | Add example.js effects showcase, Magnific core assets fetcher, and media-composited demos | ok |
+| 08-effects-lab/08v14.mp4 | 2026-12-25 16:14 | Add example.js effects showcase, Magnific core assets fetcher, and media-composited demos | ok |
+| 09-text-layers/09v9.mp4 | 2026-12-25 16:14 | Add example.js effects showcase, Magnific core assets fetcher, and media-composited demos | ok |
+| 10-text-svg-draw/10v7.mp4 | 2026-12-25 16:14 | Add example.js effects showcase, Magnific core assets fetcher, and media-composited demos | ok |
+| 11-watermark/11v5.mp4 | 2026-12-25 16:14 | Add example.js effects showcase, Magnific core assets fetcher, and media-composited demos | ok |
+| 12-multi-export/12v4.mp4 | 2026-12-25 16:14 | Add example.js effects showcase, Magnific core assets fetcher, and media-composited demos | ok |
+| 13-audio-concat/13v3.mp4 | 2026-12-25 16:14 | Add example.js effects showcase, Magnific core assets fetcher, and media-composited demos | ok |
+| 14-effects-pilot/14v2.mp4 | 2026-12-25 16:14 | Add example.js effects showcase, Magnific core assets fetcher, and media-composited demos | ok |

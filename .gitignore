@@ -158,6 +158,6 @@ vite.config.ts.timestamp-*
 
 .DS_Store
 .vforge-cache/
-test/
 misterhorse/
 library/fonts/
+library/core-assets/

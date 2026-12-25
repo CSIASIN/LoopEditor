@@ -51,8 +51,12 @@
             <input id="durationInput" type="number" min="0.4" max="10" step="0.1" value="2.0" style="width:72px;display:inline-block;">
           </label>
           <label class="small muted">Text:
-            <input id="customText" type="text" placeholder="Optional override" style="width:180px;display:inline-block;">
+            <input id="customText" type="text" placeholder="Optional override" style="width:160px;display:inline-block;">
           </label>
+          <label class="small muted">Backdrop:
+            <select id="backdropSelect" style="width:210px;display:inline-block;"></select>
+          </label>
+          <span id="coreAssetsBadge" class="badge">Loading media...</span>
         </div>
 
         <div style="margin-top:18px;">
@@ -71,7 +75,7 @@
   <script type="module">
     import { engine_1_mount, configureDebug } from '../src/engine_1.js';
     import { PILOT_CATALOG, MASTER_INDEX } from './pilot-data.js';
-    import { renderTopNav, buildJsSnippet, buildLoopEditorSnippet, buildAeSnippetPreview } from './shared-demo.js';
+    import { renderTopNav, buildJsSnippet, buildLoopEditorSnippet, buildAeSnippetPreview, loadDemoBackdrops, prepareCompositeStage, pickFirstMediaBackdrop, shouldUseMediaBackdropFor } from './shared-demo.js';
 
     configureDebug({ enabled: false });
     renderTopNav('index.html');
@@ -109,6 +113,9 @@
     const progressReadout = document.getElementById('progressReadout');
     const durationInput = document.getElementById('durationInput');
     const customText = document.getElementById('customText');
+    const backdropSelect = document.getElementById('backdropSelect');
+    const coreAssetsBadge = document.getElementById('coreAssetsBadge');
+    let backdropInfo = { source: 'builtin-fallback', magnificCount: 0, options: [{ id: 'none', label: 'Studio Dark', kind: 'none', url: '' }] };
     const codeOut = document.getElementById('codeOut');
     const playBtn = document.getElementById('playBtn');
     const replayBtn = document.getElementById('replayBtn');
@@ -146,7 +153,21 @@
       durationInput.value = String(selected.default_duration);
       isPlaying = true;
       playBtn.textContent = 'Pause';
-      mounted = engine_1_mount(stage, selected, {
+      let chosenBackdrop = backdropInfo.options[0];
+      for (let i = 0; i < backdropInfo.options.length; i = i + 1) {
+        if (backdropInfo.options[i].id === backdropSelect.value) {
+          chosenBackdrop = backdropInfo.options[i];
+        }
+      }
+      if (chosenBackdrop && chosenBackdrop.kind === 'auto') {
+        if (shouldUseMediaBackdropFor(selected)) {
+          chosenBackdrop = pickFirstMediaBackdrop(backdropInfo) || chosenBackdrop;
+        } else {
+          chosenBackdrop = { id: 'none', kind: 'none', url: '' };
+        }
+      }
+      const fgStage = prepareCompositeStage(stage, chosenBackdrop, selected);
+      mounted = engine_1_mount(fgStage, selected, {
         duration: Number(durationInput.value) || selected.default_duration,
         loop: true,
         autoPlay: true,
@@ -196,6 +217,7 @@
     packFilter.addEventListener('change', renderList);
     durationInput.addEventListener('change', mountSelected);
     customText.addEventListener('input', mountSelected);
+    backdropSelect.addEventListener('change', mountSelected);
     playBtn.addEventListener('click', function () {
       if (mounted === null) {
         return;
@@ -239,8 +261,27 @@
       });
     }
 
+    async function initBackdrops() {
+      backdropInfo = await loadDemoBackdrops();
+      backdropSelect.innerHTML = '';
+      for (let i = 0; i < backdropInfo.options.length; i = i + 1) {
+        const opt = document.createElement('option');
+        opt.value = backdropInfo.options[i].id;
+        opt.textContent = backdropInfo.options[i].label;
+        backdropSelect.appendChild(opt);
+      }
+      if (backdropInfo.source === 'magnific') {
+        coreAssetsBadge.className = 'badge good';
+        coreAssetsBadge.textContent = 'Magnific Core Assets: ' + String(backdropInfo.magnificCount) + ' loaded';
+      } else {
+        coreAssetsBadge.className = 'badge warn';
+        coreAssetsBadge.textContent = 'Built-in Fallback Media (run npm run assets:magnific)';
+      }
+      mountSelected();
+    }
+
     renderList();
-    mountSelected();
+    initBackdrops();
   </script>
 </body>
 </html>

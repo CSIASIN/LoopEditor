@@ -36,7 +36,7 @@
   <script type="module">
     import { engine_1_mount, configureDebug } from '../src/engine_1.js';
     import { PILOT_CATALOG } from './pilot-data.js';
-    import { renderTopNav } from './shared-demo.js';
+    import { renderTopNav, loadDemoBackdrops, prepareCompositeStage, pickFirstMediaBackdrop } from './shared-demo.js';
 
     configureDebug({ enabled: false });
     renderTopNav('page-animations.html');
@@ -62,37 +62,47 @@
     const bandsContainer = document.getElementById('bands');
     const controllers = [];
 
-    for (let i = 0; i < showcaseIds.length; i = i + 1) {
-      const entry = showcaseIds[i];
-      const spec = byId(entry.id);
-      const section = document.createElement('section');
-      section.className = 'scroll-band';
-      section.innerHTML =
-        '<div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;">' +
-          '<h2 style="margin:0;font-size:18px;">' + entry.title + '</h2>' +
-          '<span class="badge accent">' + spec.catalog_id + ' · ' + spec.display_name + '</span>' +
-        '</div>' +
-        '<div class="stage scroll-stage" id="scroll-stage-' + i + '"></div>';
-      bandsContainer.appendChild(section);
+    async function initPageScroll() {
+      const info = await loadDemoBackdrops();
+      const media = pickFirstMediaBackdrop(info);
+      for (let i = 0; i < showcaseIds.length; i = i + 1) {
+        const entry = showcaseIds[i];
+        const spec = byId(entry.id);
+        const section = document.createElement('section');
+        section.className = 'scroll-band';
+        section.innerHTML =
+          '<div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;">' +
+            '<h2 style="margin:0;font-size:18px;">' + entry.title + '</h2>' +
+            '<span class="badge accent">' + spec.catalog_id + ' · ' + spec.display_name + '</span>' +
+          '</div>' +
+          '<div class="stage scroll-stage" id="scroll-stage-' + i + '"></div>';
+        bandsContainer.appendChild(section);
 
-      const ctrl = engine_1_mount(document.getElementById('scroll-stage-' + i), spec, {
-        duration: spec.default_duration,
-        loop: false,
-        autoPlay: false,
-        initialProgress: 0.15,
-      });
-      controllers.push(ctrl);
-
-      const observer = new IntersectionObserver(function (entries) {
-        for (let e = 0; e < entries.length; e = e + 1) {
-          if (entries[e].isIntersecting) {
-            ctrl.setProgress(0);
-            ctrl.play();
-          }
+        const stageEl = document.getElementById('scroll-stage-' + i);
+        let fgEl = stageEl;
+        if (media !== null && spec.pack_slug !== 'animated-textures') {
+          fgEl = prepareCompositeStage(stageEl, media, spec);
         }
-      }, { threshold: 0.35 });
-      observer.observe(section);
+        const ctrl = engine_1_mount(fgEl, spec, {
+          duration: spec.default_duration,
+          loop: false,
+          autoPlay: false,
+          initialProgress: 0.15,
+        });
+        controllers.push(ctrl);
+
+        const observer = new IntersectionObserver(function (entries) {
+          for (let e = 0; e < entries.length; e = e + 1) {
+            if (entries[e].isIntersecting) {
+              ctrl.setProgress(0);
+              ctrl.play();
+            }
+          }
+        }, { threshold: 0.35 });
+        observer.observe(section);
+      }
     }
+    initPageScroll();
 
     document.getElementById('replayBtn').addEventListener('click', function () {
       for (let i = 0; i < controllers.length; i = i + 1) {
