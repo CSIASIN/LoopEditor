@@ -7,6 +7,7 @@ import { parseEase } from './easing.js';
 import { PRESETS_IN, PRESETS_OUT, CONTINUOUS } from './animation.js';
 import { expandWatermarkToGlobalLayer } from './shared_watermark.js';
 import { validateExports, applyLayerOverrides } from './shared_exports.js';
+import { expandEffectLayer, applyLayerEffectPreset, expandSceneEffectTransition } from '../effects/effects_1.js';
 
 export const XFADE = new Set(['fade', 'fadeblack', 'fadewhite', 'fadegrays', 'dissolve', 'wipeleft', 'wiperight', 'wipeup', 'wipedown',
   'slideleft', 'slideright', 'slideup', 'slidedown', 'smoothleft', 'smoothright', 'smoothup', 'smoothdown', 'circlecrop', 'rectcrop',
@@ -116,6 +117,12 @@ export function normalize(input, { baseDir = process.cwd(), ratio, exportName, s
     const p = `scenes[${i}]`, sc = { id: s.id ?? `scene-${i + 1}`, duration: s.duration ?? 'auto', background: s.background, transition: s.transition ?? null, layers: [] };
     if (ids.has(sc.id)) err(`${p}.id`, 'duplicate id'); ids.add(sc.id);
     if (sc.duration !== 'auto' && !(sc.duration > 0)) err(`${p}.duration`, 'positive seconds or "auto"');
+    if (s.effectTransition !== undefined && s.effectTransition !== null) {
+      const expandedTrans = expandSceneEffectTransition(s.effectTransition, function (f, m) { err(p + '.' + f, m); });
+      if (expandedTrans !== null) {
+        sc.transition = expandedTrans;
+      }
+    }
     if (sc.transition) {
       const t = typeof sc.transition === 'string' ? { type: sc.transition } : sc.transition;
       sc.transition = t.type === 'none' || t.type === 'cut' ? null : { type: t.type, duration: t.duration ?? 0.5 };
@@ -123,7 +130,27 @@ export function normalize(input, { baseDir = process.cwd(), ratio, exportName, s
       if (sc.transition && !(sc.transition.duration > 0)) err(`${p}.transition.duration`, '> 0');
       if (sc.transition && i === 0) sc.transition = null; // nothing to transition from
     }
-    (s.layers ?? []).forEach((l, j) => { const L = layer(l, `${p}.layers[${j}]`, sc.id); if (L) sc.layers.push(L); });
+    (s.layers ?? []).forEach((l, j) => {
+      if (isObj(l) && l.type === 'effect') {
+        const expandedLayers = expandEffectLayer(l, { width: c.width, height: c.height }, function (f, m) { err(p + '.layers[' + j + '].' + f, m); });
+        for (let eIdx = 0; eIdx < expandedLayers.length; eIdx = eIdx + 1) {
+          let candidate = expandedLayers[eIdx];
+          if (l.effect !== undefined && l.effect !== null) {
+            const withEffect = Object.assign({}, candidate, { effect: l.effect });
+            candidate = applyLayerEffectPreset(withEffect, function (f, m) { err(p + '.layers[' + j + '].' + f, m); });
+          }
+          const L = layer(candidate, `${p}.layers[${j}]`, sc.id);
+          if (L) sc.layers.push(L);
+        }
+      } else {
+        let withPreset = l;
+        if (isObj(l)) {
+          withPreset = applyLayerEffectPreset(l, function (f, m) { err(p + '.layers[' + j + '].' + f, m); });
+        }
+        const L = layer(withPreset, `${p}.layers[${j}]`, sc.id);
+        if (L) sc.layers.push(L);
+      }
+    });
     if (!sc.layers.length) err(`${p}.layers`, 'scene needs at least one layer');
     return sc;
   });

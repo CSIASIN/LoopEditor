@@ -1,0 +1,14 @@
+{
+  "name": "loopeditor-ae-plugin",
+  "version": "0.1.0",
+  "description": "Standalone After Effects ExtendScript (.jsx) compiler consuming canonical LoopEditor v2.0 effect specs.",
+  "license": "MIT",
+  "type": "module",
+  "main": "src/ae_compiler_1.js",
+  "engines": {
+    "node": ">=18.3"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  }
+}

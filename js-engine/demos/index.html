@@ -1,0 +1,246 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>LoopEditor JS Engine — Hub &amp; Interactive Playground</title>
+  <link rel="stylesheet" href="shared-demo.css">
+</head>
+<body>
+  <header id="topbar" class="topbar"></header>
+  <main class="container">
+    <div id="stats" class="stat-row"></div>
+
+    <div class="grid-2">
+      <section class="card">
+        <div style="font-weight:700;margin-bottom:8px;">Filter 108 Pilot Specs</div>
+        <input id="searchBox" type="search" placeholder="Search id, name, pack...">
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:8px;">
+          <select id="groupFilter">
+            <option value="all">All 3 Groups</option>
+            <option value="animation-presets">Animation Presets</option>
+            <option value="motion-templates">Motion Templates</option>
+            <option value="visual-assets">Visual Assets</option>
+          </select>
+          <select id="packFilter">
+            <option value="all">All 19 Packs</option>
+          </select>
+        </div>
+        <div id="effectList" class="list"></div>
+      </section>
+
+      <section class="card">
+        <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:12px;flex-wrap:wrap;">
+          <div>
+            <h2 id="effectTitle" style="margin:0 0 6px 0;font-size:20px;">Select an effect</h2>
+            <div id="effectBadges" style="display:flex;gap:6px;flex-wrap:wrap;"></div>
+          </div>
+          <a id="refLink" class="btn" href="#" target="_blank" rel="noopener">Open Reference Page</a>
+        </div>
+
+        <div id="stage" class="stage" style="margin-top:14px;"></div>
+
+        <div class="controls">
+          <button id="playBtn" class="primary">Pause</button>
+          <button id="replayBtn">Replay</button>
+          <label class="small muted">Progress:
+            <input id="scrubber" type="range" min="0" max="1" step="0.01" value="0" style="width:180px;vertical-align:middle;">
+            <span id="progressReadout" class="mono">0.00</span>
+          </label>
+          <label class="small muted">Duration (s):
+            <input id="durationInput" type="number" min="0.4" max="10" step="0.1" value="2.0" style="width:72px;display:inline-block;">
+          </label>
+          <label class="small muted">Text:
+            <input id="customText" type="text" placeholder="Optional override" style="width:180px;display:inline-block;">
+          </label>
+        </div>
+
+        <div style="margin-top:18px;">
+          <div class="tabs">
+            <button data-tab="json" class="active">Canonical JSON</button>
+            <button data-tab="js">JS Engine</button>
+            <button data-tab="ae">AE .jsx Preview</button>
+            <button data-tab="loop">LoopEditor JSON</button>
+          </div>
+          <pre id="codeOut" class="code"></pre>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <script type="module">
+    import { engine_1_mount, configureDebug } from '../src/engine_1.js';
+    import { PILOT_CATALOG, MASTER_INDEX } from './pilot-data.js';
+    import { renderTopNav, buildJsSnippet, buildLoopEditorSnippet, buildAeSnippetPreview } from './shared-demo.js';
+
+    configureDebug({ enabled: false });
+    renderTopNav('index.html');
+
+    const statsEl = document.getElementById('stats');
+    statsEl.innerHTML =
+      '<div class="stat"><div class="num">' + MASTER_INDEX.totalItems.toLocaleString('en-US') + '</div><div class="lbl">Canonical Excel Items (19 Packs)</div></div>' +
+      '<div class="stat"><div class="num">' + PILOT_CATALOG.totalPilotItems + '</div><div class="lbl">Horizontal Pilot Specs Ready</div></div>' +
+      '<div class="stat"><div class="num">' + MASTER_INDEX.groupCounts['animation-presets'] + '</div><div class="lbl">Animation Presets (Sheets 1–3)</div></div>' +
+      '<div class="stat"><div class="num">' + MASTER_INDEX.groupCounts['motion-templates'] + '</div><div class="lbl">Motion Templates (Sheets 4,5,9,11–13)</div></div>' +
+      '<div class="stat"><div class="num">' + MASTER_INDEX.groupCounts['visual-assets'] + '</div><div class="lbl">Visual Asset Packs (10 Sheets)</div></div>';
+
+    const packFilter = document.getElementById('packFilter');
+    for (let i = 0; i < MASTER_INDEX.packs.length; i = i + 1) {
+      const p = MASTER_INDEX.packs[i];
+      const opt = document.createElement('option');
+      opt.value = p.packSlug;
+      opt.textContent = String(p.packIndex).padStart(2, '0') + ' · ' + p.packSlug;
+      packFilter.appendChild(opt);
+    }
+
+    let selected = PILOT_CATALOG.items[0];
+    let currentTab = 'json';
+    let mounted = null;
+    let isPlaying = true;
+
+    const searchBox = document.getElementById('searchBox');
+    const groupFilter = document.getElementById('groupFilter');
+    const effectList = document.getElementById('effectList');
+    const effectTitle = document.getElementById('effectTitle');
+    const effectBadges = document.getElementById('effectBadges');
+    const refLink = document.getElementById('refLink');
+    const stage = document.getElementById('stage');
+    const scrubber = document.getElementById('scrubber');
+    const progressReadout = document.getElementById('progressReadout');
+    const durationInput = document.getElementById('durationInput');
+    const customText = document.getElementById('customText');
+    const codeOut = document.getElementById('codeOut');
+    const playBtn = document.getElementById('playBtn');
+    const replayBtn = document.getElementById('replayBtn');
+
+    function updateCodePane() {
+      if (currentTab === 'json') {
+        codeOut.textContent = JSON.stringify(selected, null, 2);
+      } else if (currentTab === 'js') {
+        codeOut.textContent = buildJsSnippet(selected);
+      } else if (currentTab === 'ae') {
+        codeOut.textContent = buildAeSnippetPreview(selected);
+      } else {
+        codeOut.textContent = buildLoopEditorSnippet(selected);
+      }
+    }
+
+    function mountSelected() {
+      if (mounted !== null) {
+        mounted.destroy();
+      }
+      effectTitle.textContent = selected.display_name;
+      let badgesHtml =
+        '<span class="badge accent">' + selected.catalog_id + '</span>' +
+        '<span class="badge">' + selected.pack_slug + '</span>' +
+        '<span class="badge">' + selected.category_group + '</span>' +
+        '<span class="badge warn">Tile #' + selected.reference.serial + '</span>';
+      if (selected.is_3d === true) {
+        badgesHtml = badgesHtml + '<span class="badge good">3D backface-visibility: ' + selected.backface_visibility + '</span>';
+      }
+      if (selected.asset_meta) {
+        badgesHtml = badgesHtml + '<span class="badge good">License: ' + selected.asset_meta.license + '</span>';
+      }
+      effectBadges.innerHTML = badgesHtml;
+      refLink.href = selected.reference.url;
+      durationInput.value = String(selected.default_duration);
+      isPlaying = true;
+      playBtn.textContent = 'Pause';
+      mounted = engine_1_mount(stage, selected, {
+        duration: Number(durationInput.value) || selected.default_duration,
+        loop: true,
+        autoPlay: true,
+        text: customText.value.trim(),
+        onFrame: function (state) {
+          scrubber.value = String(state.progress);
+          progressReadout.textContent = state.progress.toFixed(2);
+        },
+      });
+      updateCodePane();
+    }
+
+    function renderList() {
+      const q = searchBox.value.trim().toLowerCase();
+      const grp = groupFilter.value;
+      const pk = packFilter.value;
+      effectList.innerHTML = '';
+      for (let i = 0; i < PILOT_CATALOG.items.length; i = i + 1) {
+        const item = PILOT_CATALOG.items[i];
+        if (grp !== 'all' && item.category_group !== grp) {
+          continue;
+        }
+        if (pk !== 'all' && item.pack_slug !== pk) {
+          continue;
+        }
+        const hay = (item.catalog_id + ' ' + item.display_name + ' ' + item.pack_slug + ' ' + item.tags.join(' ')).toLowerCase();
+        if (q !== '' && hay.indexOf(q) === -1) {
+          continue;
+        }
+        const btn = document.createElement('button');
+        btn.className = 'list-item';
+        if (item.catalog_id === selected.catalog_id) {
+          btn.classList.add('selected');
+        }
+        btn.innerHTML = '<div class="title">' + item.display_name + '</div><div class="meta">' + item.catalog_id + ' · ' + item.pack_slug + ' · #' + item.reference.serial + '</div>';
+        btn.addEventListener('click', function () {
+          selected = item;
+          renderList();
+          mountSelected();
+        });
+        effectList.appendChild(btn);
+      }
+    }
+
+    searchBox.addEventListener('input', renderList);
+    groupFilter.addEventListener('change', renderList);
+    packFilter.addEventListener('change', renderList);
+    durationInput.addEventListener('change', mountSelected);
+    customText.addEventListener('input', mountSelected);
+    playBtn.addEventListener('click', function () {
+      if (mounted === null) {
+        return;
+      }
+      if (isPlaying) {
+        mounted.pause();
+        isPlaying = false;
+        playBtn.textContent = 'Play';
+      } else {
+        mounted.play();
+        isPlaying = true;
+        playBtn.textContent = 'Pause';
+      }
+    });
+    replayBtn.addEventListener('click', function () {
+      if (mounted !== null) {
+        mounted.setProgress(0);
+        mounted.play();
+        isPlaying = true;
+        playBtn.textContent = 'Pause';
+      }
+    });
+    scrubber.addEventListener('input', function () {
+      if (mounted !== null) {
+        mounted.pause();
+        isPlaying = false;
+        playBtn.textContent = 'Play';
+        mounted.setProgress(Number(scrubber.value));
+      }
+    });
+
+    const tabBtns = document.querySelectorAll('.tabs button');
+    for (let i = 0; i < tabBtns.length; i = i + 1) {
+      tabBtns[i].addEventListener('click', function () {
+        for (let j = 0; j < tabBtns.length; j = j + 1) {
+          tabBtns[j].classList.remove('active');
+        }
+        tabBtns[i].classList.add('active');
+        currentTab = tabBtns[i].getAttribute('data-tab');
+        updateCodePane();
+      });
+    }
+
+    renderList();
+    mountSelected();
+  </script>
+</body>
+</html>

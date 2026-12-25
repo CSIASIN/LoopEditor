@@ -98,3 +98,15 @@
 | 11-watermark/11v3.mp4 | 2026-12-21 13:12 | audio concatenation, overlap crossfade, audio-only profile | ok |
 | 12-multi-export/12v2.mp4 | 2026-12-21 13:12 | audio concatenation, overlap crossfade, audio-only profile | ok |
 | 13-audio-concat/13v1.mp4 | 2026-12-21 13:12 | audio concatenation, overlap crossfade, audio-only profile | ok |
+| 01-slideshow-kenburns/01v13.mp4 | 2026-12-25 15:28 | Add trifurcated 19-pack catalog, js-engine, ae-plugin, and LoopEditor 108-item effects pilot | ok |
+| 02-text-bg-image/02v13.mp4 | 2026-12-25 15:28 | Add trifurcated 19-pack catalog, js-engine, ae-plugin, and LoopEditor 108-item effects pilot | ok |
+| 03-concat-videos/03v13.mp4 | 2026-12-25 15:28 | Add trifurcated 19-pack catalog, js-engine, ae-plugin, and LoopEditor 108-item effects pilot | ok |
+| 04-vertical-social/04v13.mp4 | 2026-12-25 15:28 | Add trifurcated 19-pack catalog, js-engine, ae-plugin, and LoopEditor 108-item effects pilot | ok |
+| 05-product-promo/05v13.mp4 | 2026-12-25 15:28 | Add trifurcated 19-pack catalog, js-engine, ae-plugin, and LoopEditor 108-item effects pilot | ok |
+| 08-effects-lab/08v13.mp4 | 2026-12-25 15:28 | Add trifurcated 19-pack catalog, js-engine, ae-plugin, and LoopEditor 108-item effects pilot | ok |
+| 09-text-layers/09v8.mp4 | 2026-12-25 15:28 | Add trifurcated 19-pack catalog, js-engine, ae-plugin, and LoopEditor 108-item effects pilot | ok |
+| 10-text-svg-draw/10v6.mp4 | 2026-12-25 15:28 | Add trifurcated 19-pack catalog, js-engine, ae-plugin, and LoopEditor 108-item effects pilot | ok |
+| 11-watermark/11v4.mp4 | 2026-12-25 15:28 | Add trifurcated 19-pack catalog, js-engine, ae-plugin, and LoopEditor 108-item effects pilot | ok |
+| 12-multi-export/12v3.mp4 | 2026-12-25 15:28 | Add trifurcated 19-pack catalog, js-engine, ae-plugin, and LoopEditor 108-item effects pilot | ok |
+| 13-audio-concat/13v2.mp4 | 2026-12-25 15:28 | Add trifurcated 19-pack catalog, js-engine, ae-plugin, and LoopEditor 108-item effects pilot | ok |
+| 14-effects-pilot/14v1.mp4 | 2026-12-25 15:28 | Add trifurcated 19-pack catalog, js-engine, ae-plugin, and LoopEditor 108-item effects pilot | ok |

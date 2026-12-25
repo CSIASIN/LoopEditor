@@ -1,5 +1,33 @@
 # Effects JSON Reference
 
+> **Canonical v2.0 Notice:** The authoritative schema for all 19 packs (11,127 rows) now lives in [`catalog/schemas/effect.schema.json`](../catalog/schemas/effect.schema.json) and `catalog/base/*.json` (generated from the manually-scraped Excel workbook). Legacy AI-assisted JSONs in `misterhorse/` are kept read-only for historical reference only.
+
+## Canonical v2.0 Keying & Common Fields
+
+| Field | Type | Valid values | Meaning | Read by |
+|---|---|---|---|---|
+| `schemaVersion` | string | `"2.0"` | Canonical catalog schema version | `audit_catalog_1.js`, `effects_1.js` |
+| `catalog_id` | string | `mh_00001`..`mh_11127` | **Primary unique key.** Never key effects by `effect_name`. | all 3 targets, ledger |
+| `source_id` | integer | `1`..`11127` | Original integer row id from Excel | `audit_catalog_1.js` |
+| `pack_slug` | string | normalized sheet slug | Pack identifier (19 packs) | demos, loader, auditor |
+| `pack_index` | integer | `1`..`19` | 1-based sheet index | builder, auditor |
+| `category_group` | string | `animation-presets`, `motion-templates`, `visual-assets` | 3-way split | `engine_1.js`, `ae_compiler_1.js`, `effects_1.js` |
+| `effect_name` | string | free text | Raw scraped name (repeats across rows — never a key) | metadata only |
+| `display_name` | string | free text | Disambiguated human-readable name with hierarchy context | demos, AE undo groups, logs |
+| `variant_tag` | string | comma-separated tags | Variant markers (`vhs`, `betacam`, `animated`, `static`, `v2`, `overshoot`, `bounce`, `linear`, `ease`, `flickering`, `3d`, `edgy`, `outlined`, `colorful`) | workbench, filters |
+| `hierarchy` | object | `{ level_1, level_2, level_3, level_4, level_5 }` | Normalized taxonomy (separates overloaded `ease` / `ease_option` columns) | workbench, display_name builder |
+| `easing_hint` | string | string | Actual easing hint on sheets 2–3 only | `build_base_1.py`, demos |
+| `reference` | object | `{ url, serial, locator_key }` | Exact `misterhorse.com` reference URL and tile serial | Verification Workbench |
+| `is_3d` | boolean | `true` / `false` | Marks 3D effects | `engine_1.js`, `ae_compiler_1.js` |
+| `backface_visibility` | string | `"hidden"` / `"visible"` | MUST be `"hidden"` when `is_3d === true` and `has_backside_color !== true` | `engine_1.js`, `audit_catalog_1.js` |
+| `has_backside_color` | boolean | `true` / `false` | Explicit two-sided color override | `engine_1.js`, `ae_compiler_1.js` |
+| `position` | string | `top-left`, `top-center`, `top-right`, `middle-left`, `center`, `middle-right`, `bottom-left`, `bottom-center`, `bottom-right` | Logical anchor (cannot combine `top`+`bottom` or `left`+`right`) | `effects_1.b.js`, auditor |
+| `asset_meta` | object | `{ id, catalog_id, kind, format, license: "MIT", source: "own-reimplementation", personalOnly }` | Central-registry compatible metadata for `visual-assets` | `audit_catalog_1.js`, `ae_compiler_1.c.js` |
+
+---
+
+## Legacy v1 Catalog Reference (Historical)
+
 Documents every field in the four finished catalogs in `misterhorse/`. All values below were read from the
 actual files (869 + 1416 + 846 + 2091 presets). Anything marked **(planned)** is a rule we want the
 interpreter to enforce. The interpreter does not exist yet, so the "Read by" column names the planned file

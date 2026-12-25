@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Page Scroll &amp; Reveal Animations — LoopEditor JS Engine</title>
+  <link rel="stylesheet" href="shared-demo.css">
+  <style>
+    .scroll-band {
+      margin-bottom: 42px;
+      padding: 28px;
+      border-radius: 16px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+    }
+    .scroll-stage {
+      height: 280px;
+      margin-top: 14px;
+    }
+  </style>
+</head>
+<body>
+  <header id="topbar" class="topbar"></header>
+  <main class="container">
+    <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;margin-bottom:18px;">
+      <div>
+        <h1 style="margin:0;font-size:22px;">Page Scroll &amp; Reveal Animations</h1>
+        <p class="muted small" style="margin:4px 0 0 0;">Scroll down to trigger each section reveal via <code>IntersectionObserver</code> + <code>js-engine</code>.</p>
+      </div>
+      <button id="replayBtn" class="primary">Replay All Scroll Reveals</button>
+    </div>
+
+    <div id="bands"></div>
+  </main>
+
+  <script type="module">
+    import { engine_1_mount, configureDebug } from '../src/engine_1.js';
+    import { PILOT_CATALOG } from './pilot-data.js';
+    import { renderTopNav } from './shared-demo.js';
+
+    configureDebug({ enabled: false });
+    renderTopNav('page-animations.html');
+
+    const showcaseIds = [
+      { id: 'mh_01067', title: 'Bounce Motion Reveal (Sheet 02)' },
+      { id: 'mh_02231', title: '3D Rotate Reveal — backface-visibility: hidden (Sheet 02)' },
+      { id: 'mh_00270', title: 'Filmmaker Zoom Transition Divider (Sheet 01)' },
+      { id: 'mh_03218', title: 'Line-by-Line Overshoot Text Preset (Sheet 03)' },
+      { id: 'mh_04747', title: 'Essential Typography Quote Callout (Sheet 04)' },
+      { id: 'mh_08988', title: 'Animated Graph Paper Texture Backdrop (Sheet 15)' },
+    ];
+
+    function byId(id) {
+      for (let i = 0; i < PILOT_CATALOG.items.length; i = i + 1) {
+        if (PILOT_CATALOG.items[i].catalog_id === id) {
+          return PILOT_CATALOG.items[i];
+        }
+      }
+      return PILOT_CATALOG.items[0];
+    }
+
+    const bandsContainer = document.getElementById('bands');
+    const controllers = [];
+
+    for (let i = 0; i < showcaseIds.length; i = i + 1) {
+      const entry = showcaseIds[i];
+      const spec = byId(entry.id);
+      const section = document.createElement('section');
+      section.className = 'scroll-band';
+      section.innerHTML =
+        '<div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;">' +
+          '<h2 style="margin:0;font-size:18px;">' + entry.title + '</h2>' +
+          '<span class="badge accent">' + spec.catalog_id + ' · ' + spec.display_name + '</span>' +
+        '</div>' +
+        '<div class="stage scroll-stage" id="scroll-stage-' + i + '"></div>';
+      bandsContainer.appendChild(section);
+
+      const ctrl = engine_1_mount(document.getElementById('scroll-stage-' + i), spec, {
+        duration: spec.default_duration,
+        loop: false,
+        autoPlay: false,
+        initialProgress: 0.15,
+      });
+      controllers.push(ctrl);
+
+      const observer = new IntersectionObserver(function (entries) {
+        for (let e = 0; e < entries.length; e = e + 1) {
+          if (entries[e].isIntersecting) {
+            ctrl.setProgress(0);
+            ctrl.play();
+          }
+        }
+      }, { threshold: 0.35 });
+      observer.observe(section);
+    }
+
+    document.getElementById('replayBtn').addEventListener('click', function () {
+      for (let i = 0; i < controllers.length; i = i + 1) {
+        controllers[i].setProgress(0);
+        controllers[i].play();
+      }
+    });
+  </script>
+</body>
+</html>

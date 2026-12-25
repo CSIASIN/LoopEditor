@@ -1,0 +1,169 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/CSIASIN/LoopEditor/catalog/schemas/effect.schema.json",
+  "title": "LoopEditor Canonical Effect Specification v2.0",
+  "description": "Unified schema for animation-presets, motion-templates, and visual-assets consumed by js-engine, ae-plugin, and LoopEditor. Never key effects by effect_name; always key by catalog_id.",
+  "type": "object",
+  "required": [
+    "schemaVersion",
+    "catalog_id",
+    "source_id",
+    "pack_slug",
+    "pack_index",
+    "category_group",
+    "effect_name",
+    "display_name",
+    "variant_tag",
+    "hierarchy",
+    "reference",
+    "status",
+    "is_3d",
+    "backface_visibility",
+    "has_backside_color",
+    "default_duration",
+    "tags",
+    "targets"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "const": "2.0",
+      "description": "Canonical catalog schema version. Read by: catalog/scripts/audit_catalog_1.js, effects/effects_1.js."
+    },
+    "catalog_id": {
+      "type": "string",
+      "pattern": "^mh_[0-9]{5}$",
+      "description": "Stable unique primary key derived from Excel id (mh_00001..mh_11127). Read by: all three targets and verification ledger."
+    },
+    "source_id": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 11127,
+      "description": "Original integer id from the scraped Mister Horse Excel workbook. Read by: audit_catalog_1.js."
+    },
+    "pack_slug": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Normalized sheet slug (e.g. filmmakers-transitions). Read by: demos, auditor, LoopEditor loader."
+    },
+    "pack_index": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 19,
+      "description": "1-based sheet number (1..19). Read by: build_base_1.py, audit_catalog_1.js, demos."
+    },
+    "category_group": {
+      "type": "string",
+      "enum": ["animation-presets", "motion-templates", "visual-assets"],
+      "description": "3-way taxonomy split. animation-presets = sheets 1-3; motion-templates = sheets 4,5,9,11,12,13; visual-assets = sheets 6,7,8,10,14-19. Read by: engine_1.js, ae_compiler_1.js, effects_1.js."
+    },
+    "effect_name": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Raw effect name as scraped from Mister Horse. Never use as a lookup key because names repeat heavily."
+    },
+    "display_name": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Disambiguated human-readable label appending hierarchy context when effect_name collides inside a pack. Read by: UI demos, AE undo groups, LoopEditor logs."
+    },
+    "variant_tag": {
+      "type": "string",
+      "description": "Comma-separated variant markers such as betacam, vhs, animated, static, v2, overshoot, bounce, linear, ease, flickering, 3d, edgy, outlined, colorful."
+    },
+    "hierarchy": {
+      "type": "object",
+      "required": ["level_1", "level_2", "level_3", "level_4", "level_5"],
+      "properties": {
+        "level_1": { "type": "string" },
+        "level_2": { "type": "string" },
+        "level_3": { "type": "string" },
+        "level_4": { "type": "string" },
+        "level_5": { "type": "string" }
+      }
+    },
+    "easing_hint": {
+      "type": "string",
+      "description": "Normalized easing hint extracted from sheets 2 and 3 (empty on non-easing sheets)."
+    },
+    "reference": {
+      "type": "object",
+      "required": ["url", "serial", "locator_key"],
+      "properties": {
+        "url": { "type": "string", "format": "uri" },
+        "serial": { "type": "integer", "minimum": 1 },
+        "locator_key": { "type": "string", "minLength": 1 }
+      }
+    },
+    "status": {
+      "type": "string",
+      "enum": ["unverified", "in-review", "verified", "needs-fix"],
+      "description": "Out-of-system visual verification status stored in catalog/verification-ledger.json."
+    },
+    "is_3d": {
+      "type": "boolean",
+      "description": "True when the effect rotates or translates in 3D space. When true and has_backside_color is false, backface_visibility MUST be 'hidden'."
+    },
+    "backface_visibility": {
+      "type": "string",
+      "enum": ["hidden", "visible"],
+      "description": "Controls 3D back-face culling in js-engine CSS/DOM rendering and AE opacity culling expression."
+    },
+    "has_backside_color": {
+      "type": "boolean",
+      "description": "Set true only when an explicit two-sided design defines a back color; otherwise backface_visibility must remain 'hidden'."
+    },
+    "default_duration": {
+      "type": "number",
+      "exclusiveMinimum": 0,
+      "description": "Default animation playback length in seconds."
+    },
+    "position": {
+      "type": "string",
+      "enum": [
+        "top-left", "top-center", "top-right",
+        "middle-left", "center", "middle-right",
+        "bottom-left", "bottom-center", "bottom-right"
+      ],
+      "description": "Logical anchor position. Cannot combine contradictory edges (e.g. top+bottom or left+right)."
+    },
+    "tags": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "targets": {
+      "type": "object",
+      "required": ["js", "ae", "loopeditor"],
+      "properties": {
+        "js": { "type": "boolean" },
+        "ae": { "type": "boolean" },
+        "loopeditor": { "type": "boolean" }
+      }
+    },
+    "math_parameters": {
+      "type": "object",
+      "description": "Used by category_group='animation-presets'. Contains distinct motion/transition/text-animator math so SHA-256 hash detects duplicates."
+    },
+    "template_spec": {
+      "type": "object",
+      "description": "Used by category_group='motion-templates'. Defines title lines, box style, social badge, timer/counter format, palette, and motion mode."
+    },
+    "asset_spec": {
+      "type": "object",
+      "description": "Used by category_group='visual-assets'. Defines procedural SVG/Canvas generator kind, palette, geometry parameters, blend mode, and motion behavior."
+    },
+    "asset_meta": {
+      "type": "object",
+      "description": "Central registry compatible metadata (Milestone 5 ready). Required for visual-assets.",
+      "required": ["id", "catalog_id", "kind", "format", "license", "source", "personalOnly"],
+      "properties": {
+        "id": { "type": "string" },
+        "catalog_id": { "type": "string" },
+        "kind": { "type": "string", "enum": ["svg", "effect-overlay", "background", "texture", "icon", "illustration", "hand-drawn", "shape-element"] },
+        "format": { "type": "string", "enum": ["svg-procedural", "lottie-json", "canvas-procedural"] },
+        "license": { "type": "string", "enum": ["MIT"] },
+        "source": { "type": "string", "enum": ["own-reimplementation"] },
+        "personalOnly": { "type": "boolean" }
+      }
+    }
+  }
+}

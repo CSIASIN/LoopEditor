@@ -19,7 +19,7 @@ Status: `done` · `partial` · `planned` · `later`
 | 11 | HTTP access for network rendering (desktop only) | planned | [NETWORK_AND_API.md](NETWORK_AND_API.md) |
 | 12 | Adapters, connections, REST API | planned | [NETWORK_AND_API.md](NETWORK_AND_API.md) |
 | 13 | Shared library: icons, graphics | planned | [NETWORK_AND_API.md](NETWORK_AND_API.md) |
-| 14 | Effects as plugins (4 packs done as JSON) | partial (data exists, no interpreter) | [EFFECTS_PLUGINS.md](EFFECTS_PLUGINS.md) |
+| 14 | Effects as plugins (19-pack canonical catalog + 108-item pilot) | **partial (Phase 1 done)**: 11,127-row canonical catalog, 108-item pilot across all 19 packs, standalone `js-engine/` + 5 HTML demos + Verification Workbench, standalone `ae-plugin/`, LoopEditor `effects/` + `templates/14-effects-pilot.json`, 5-gate `verify:catalog`. Deferred: `animated-fonts/3314`, `essential-sound-effects/3263`. | [EFFECTS_PLUGINS.md](EFFECTS_PLUGINS.md) |
 | 15 | Transition JSON documentation (all fields, all valid values) | **done (first version)** | [EFFECTS_JSON.md](EFFECTS_JSON.md) |
 | 16 | `llms.txt` and agent files | **done** | [llms.txt](../llms.txt) |
 | 17 | Coding standards, rewrite | standards **done**, rewrite planned | [CODING_STANDARDS.md](../CODING_STANDARDS.md) |
@@ -52,7 +52,7 @@ Development and testing machines are Windows and Linux (macOS FFmpeg builds may 
 1. **Milestone 1: Foundation.** Debug logger, linear-naming rewrite of the core (module by module), tests stay green.
 2. **Milestone 2: Text.** Text layer attributes, multiple text layers, contrast check, fonts (Google + user), text to SVG.
 3. **Milestone 3: Output.** Watermark, landscape/portrait export, audio concatenation/overlap template and `example.js` option.
-4. **Milestone 4: Effects.** Effect plugin loader, interpret the four JSON packs, decide the frame-render path for 3D/blur/clip effects.
+4. **Milestone 4: Effects.** Phase 1 **done** (`catalog/` 11,127-row base + 108-item pilot across all 19 packs, `js-engine/` + 5 demos, `ae-plugin/`, LoopEditor `effects/`, `templates/14-effects-pilot.json`, `verify:catalog`). Next: scale remaining items via Verification Workbench; decide `animated-fonts` and `essential-sound-effects` strategy.
 5. **Milestone 5: Network.** REST API, HTTP rendering, adapters/connections, shared library service.
 6. **Milestone 6: Web UI** (the old Phase 2), then desktop and mobile apps (the old Phase 3).
 

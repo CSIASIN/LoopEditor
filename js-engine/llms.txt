@@ -1,0 +1,19 @@
+# LoopEditor JS Animation Engine
+
+> Standalone zero-dependency ESM animation engine and interactive HTML/JS showcase & visual verification hub for canonical LoopEditor v2.0 effect specs.
+
+## Entry Points
+
+- [Engine API](src/engine_1.js): `engine_1_evaluate()`, `engine_1_mount()`, `engine_1_render_svg()`
+- [Easing & Math](src/engine_1.a.js): linear, ease, cubic-bezier, overshoot, bounce, elastic, cosine-wave, wiggle, flicker, step-decode
+- [2D/3D & Text Compositor](src/engine_1.b.js): CSS transforms with `backface-visibility: hidden` culling and line/word/character/decode splitting
+- [Motion Templates](src/engine_1.c.js): SVG composer for essential typography, 3D titles, cinematic titles, scale titles, social media, timers & counters
+- [Procedural Visual Assets](src/engine_1.d.js): MIT procedural animated SVG renderer for FX, shapes, overlays, hand-drawn, backgrounds, textures, icons, and illustrations
+
+## Interactive Demos
+
+- [Hub & Playground](demos/index.html)
+- [Verification Workbench](demos/verification-workbench.html)
+- [Hero Section Animations](demos/hero-animations.html)
+- [Page Scroll Animations](demos/page-animations.html)
+- [Web UI Animations](demos/web-ui-animations.html)

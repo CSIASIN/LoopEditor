@@ -1,0 +1,10 @@
+# LoopEditor After Effects Plugin Compiler
+
+> Standalone ExtendScript (`.jsx`) generator compiling canonical LoopEditor v2.0 effect specs for Adobe After Effects.
+
+## Modules
+
+- [Compiler Entry](src/ae_compiler_1.js): `ae_compiler_1(effectSpec, options)`
+- [Animation Presets Emitter](src/ae_compiler_1.a.js): keyframes, 3D backface culling expression, text animators
+- [Motion Templates Emitter](src/ae_compiler_1.b.js): typography rigs, 3D/cinematic/scale titles, social badges, live timer/counter expressions
+- [Visual Assets Emitter](src/ae_compiler_1.c.js): shape/solid layers, blend modes, procedural comments, MIT license metadata

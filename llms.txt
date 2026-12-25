@@ -13,8 +13,11 @@ Repository: https://github.com/CSIASIN/LoopEditor . Old name: videoforge (the CL
 
 ## Reference
 
-- [Effects JSON reference](docs/EFFECTS_JSON.md): every field and valid value of the transition, text effect, typography and motion preset catalogs
-- [Effects as plugins](docs/EFFECTS_PLUGINS.md): packs (done and future) and the plugin contract
+- [Effects JSON reference](docs/EFFECTS_JSON.md): canonical v2.0 fields, valid values, and legacy v1 reference
+- [Effects as plugins](docs/EFFECTS_PLUGINS.md): trifurcated 19-pack architecture (`catalog/`, `js-engine/`, `ae-plugin/`, `effects/`)
+- [Canonical effect catalog](catalog/llms.txt): 11,127 base items + 108-item pilot across all 19 packs
+- [Standalone JS animation engine](js-engine/llms.txt): zero-dependency engine + 5 HTML demos & Verification Workbench
+- [Standalone AE plugin compiler](ae-plugin/llms.txt): After Effects ExtendScript `.jsx` compiler
 - [Text and fonts](docs/TEXT_AND_FONTS.md): text layer attributes, contrast check, Google and user fonts, SVG text animation
 - [Audio](docs/AUDIO.md): concatenation and overlap
 - [Export and watermark](docs/EXPORT_AND_WATERMARK.md): landscape/portrait export, fit modes, watermark

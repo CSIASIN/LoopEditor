@@ -42,6 +42,13 @@ export {
   stitchAudioChains,
   buildAudioConcatProject,
 } from './shared_audio_concat.js';
+export {
+  loadEffectCatalog,
+  getEffectById,
+  listEffects,
+  expandEffectLayer,
+  expandSceneEffectTransition,
+} from '../effects/effects_1.js';
 export { registerLayer, getLayer, layerTypes } from './plugins/index.js';
 export { PROFILES } from './profiles.js';
 export { migrate, normalize, interpolate, MIGRATIONS } from './schema.js';

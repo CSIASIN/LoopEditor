@@ -1,0 +1,48 @@
+{
+  "schemaVersion": "1.0",
+  "meta": {
+    "name": "effects-pilot",
+    "description": "Demonstrates real pilot specs across all 3 category groups: animation-presets, motion-templates, and visual-assets."
+  },
+  "composition": {
+    "width": 1280,
+    "height": 720,
+    "fps": 30,
+    "background": "#0b1120"
+  },
+  "scenes": [
+    {
+      "id": "pilot-intro",
+      "duration": 2.8,
+      "layers": [
+        { "type": "effect", "catalogId": "mh_08768", "id": "bg-grad", "duration": 2.8, "zIndex": 0 },
+        { "type": "effect", "catalogId": "mh_06380", "id": "fx-impact", "width": 520, "height": 520, "duration": 2.8, "zIndex": 1 },
+        { "type": "effect", "catalogId": "mh_04377", "id": "title-box", "width": 880, "height": 220, "y": "42%", "duration": 2.8, "zIndex": 2 },
+        { "type": "effect", "catalogId": "mh_09831", "id": "icon-coin", "width": 120, "height": 120, "x": "50%", "y": "76%", "duration": 2.8, "zIndex": 3, "effect": { "catalogId": "mh_01067", "duration": 1.1 } }
+      ]
+    },
+    {
+      "id": "pilot-showcase",
+      "duration": 3.0,
+      "effectTransition": { "catalogId": "mh_00270", "duration": 0.65 },
+      "layers": [
+        { "type": "effect", "catalogId": "mh_08723", "id": "bg-geo", "duration": 3.0, "zIndex": 0 },
+        { "type": "effect", "catalogId": "mh_07103", "id": "ov-leak", "duration": 3.0, "opacity": 0.45, "zIndex": 1 },
+        { "type": "effect", "catalogId": "mh_08236", "id": "cine-neon", "width": 780, "height": 280, "x": "38%", "y": "40%", "duration": 3.0, "zIndex": 2 },
+        { "type": "effect", "catalogId": "mh_10866", "id": "ill-phone", "width": 260, "height": 260, "x": "80%", "y": "46%", "duration": 3.0, "zIndex": 3 },
+        { "type": "effect", "catalogId": "mh_07280", "id": "social-yt", "width": 660, "height": 140, "x": "50%", "y": "82%", "duration": 3.0, "zIndex": 4 }
+      ]
+    },
+    {
+      "id": "pilot-widgets",
+      "duration": 3.0,
+      "effectTransition": { "catalogId": "mh_00110", "duration": 0.6 },
+      "layers": [
+        { "type": "effect", "catalogId": "mh_08988", "id": "tex-graph", "duration": 3.0, "zIndex": 0 },
+        { "type": "effect", "catalogId": "mh_08491", "id": "scale-title", "width": 680, "height": 160, "x": "50%", "y": "24%", "duration": 3.0, "zIndex": 1 },
+        { "type": "effect", "catalogId": "mh_08421", "id": "timer-ring", "width": 360, "height": 300, "x": "36%", "y": "62%", "duration": 3.0, "zIndex": 2 },
+        { "type": "effect", "catalogId": "mh_07451", "id": "arrow-mk", "width": 300, "height": 200, "x": "68%", "y": "62%", "duration": 3.0, "zIndex": 3 }
+      ]
+    }
+  ]
+}

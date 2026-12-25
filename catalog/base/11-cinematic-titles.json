@@ -1,0 +1,3900 @@
+{
+  "schemaVersion": "2.0",
+  "packIndex": 11,
+  "packSlug": "cinematic-titles",
+  "sheetName": "cinematic-titles",
+  "categoryLabel": "Cinematic Titles",
+  "categoryGroup": "motion-templates",
+  "totalItems": 169,
+  "minSourceId": 8236,
+  "maxSourceId": 8404,
+  "items": [
+    {
+      "catalog_id": "mh_08236",
+      "source_id": 8236,
+      "pack_slug": "cinematic-titles",
+      "category_group": "motion-templates",
+      "effect_name": "3-Line Neon 01",
+      "display_name": "3-Line Neon 01 (Neon #1)",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Cinematic Titles",
+        "level_2": "Neon",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/cinematic-titles/neon",
+        "serial": 1,
+        "locator_key": "https://misterhorse.com/category/cinematic-titles/neon||1"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08237",
+      "source_id": 8237,
+      "pack_slug": "cinematic-titles",
+      "category_group": "motion-templates",
+      "effect_name": "1-Line Neon 01",
+      "display_name": "1-Line Neon 01 (Neon #2)",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Cinematic Titles",
+        "level_2": "Neon",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/cinematic-titles/neon",
+        "serial": 2,
+        "locator_key": "https://misterhorse.com/category/cinematic-titles/neon||2"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08238",
+      "source_id": 8238,
+      "pack_slug": "cinematic-titles",
+      "category_group": "motion-templates",
+      "effect_name": "1-Line Neon 01",
+      "display_name": "1-Line Neon 01 (Neon #3)",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Cinematic Titles",
+        "level_2": "Neon",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/cinematic-titles/neon",
+        "serial": 3,
+        "locator_key": "https://misterhorse.com/category/cinematic-titles/neon||3"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08239",
+      "source_id": 8239,
+      "pack_slug": "cinematic-titles",
+      "category_group": "motion-templates",
+      "effect_name": "Lower Third Neon 04",
+      "display_name": "Lower Third Neon 04 (Neon #4)",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Cinematic Titles",
+        "level_2": "Neon",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/cinematic-titles/neon",
+        "serial": 4,
+        "locator_key": "https://misterhorse.com/category/cinematic-titles/neon||4"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08240",
+      "source_id": 8240,
+      "pack_slug": "cinematic-titles",
+      "category_group": "motion-templates",
+      "effect_name": "Lower Third Neon 04",
+      "display_name": "Lower Third Neon 04 (Neon #5)",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Cinematic Titles",
+        "level_2": "Neon",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/cinematic-titles/neon",
+        "serial": 5,
+        "locator_key": "https://misterhorse.com/category/cinematic-titles/neon||5"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08241",
+      "source_id": 8241,
+      "pack_slug": "cinematic-titles",
+      "category_group": "motion-templates",
+      "effect_name": "Lower Third Neon 03",
+      "display_name": "Lower Third Neon 03 (Neon #6)",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Cinematic Titles",
+        "level_2": "Neon",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/cinematic-titles/neon",
+        "serial": 6,
+        "locator_key": "https://misterhorse.com/category/cinematic-titles/neon||6"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08242",
+      "source_id": 8242,
+      "pack_slug": "cinematic-titles",
+      "category_group": "motion-templates",
+      "effect_name": "1-Line Neon 01",
+      "display_name": "1-Line Neon 01 (Neon #7)",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Cinematic Titles",
+        "level_2": "Neon",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/cinematic-titles/neon",
+        "serial": 7,
+        "locator_key": "https://misterhorse.com/category/cinematic-titles/neon||7"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08243",
+      "source_id": 8243,
+      "pack_slug": "cinematic-titles",
+      "category_group": "motion-templates",
+      "effect_name": "Lower Third Neon 01",
+      "display_name": "Lower Third Neon 01 (Neon #8)",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Cinematic Titles",
+        "level_2": "Neon",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/cinematic-titles/neon",
+        "serial": 8,
+        "locator_key": "https://misterhorse.com/category/cinematic-titles/neon||8"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08244",
+      "source_id": 8244,
+      "pack_slug": "cinematic-titles",
+      "category_group": "motion-templates",
+      "effect_name": "3-Line Neon 01",
+      "display_name": "3-Line Neon 01 (Neon #9)",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Cinematic Titles",
+        "level_2": "Neon",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/cinematic-titles/neon",
+        "serial": 9,
+        "locator_key": "https://misterhorse.com/category/cinematic-titles/neon||9"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08245",
+      "source_id": 8245,
+      "pack_slug": "cinematic-titles",
+      "category_group": "motion-templates",
+      "effect_name": "Lower Third Neon 02",
+      "display_name": "Lower Third Neon 02 (Neon #10)",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Cinematic Titles",
+        "level_2": "Neon",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/cinematic-titles/neon",
+        "serial": 10,
+        "locator_key": "https://misterhorse.com/category/cinematic-titles/neon||10"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08246",
+      "source_id": 8246,
+      "pack_slug": "cinematic-titles",
+      "category_group": "motion-templates",
+      "effect_name": "Lower Third Neon 01",
+      "display_name": "Lower Third Neon 01 (Neon #11)",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Cinematic Titles",
+        "level_2": "Neon",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/cinematic-titles/neon",
+        "serial": 11,
+        "locator_key": "https://misterhorse.com/category/cinematic-titles/neon||11"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08247",
+      "source_id": 8247,
+      "pack_slug": "cinematic-titles",
+      "category_group": "motion-templates",
+      "effect_name": "3-Line Neon 01",
+      "display_name": "3-Line Neon 01 (Neon #12)",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Cinematic Titles",
+        "level_2": "Neon",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/cinematic-titles/neon",
+        "serial": 12,
+        "locator_key": "https://misterhorse.com/category/cinematic-titles/neon||12"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08248",
+      "source_id": 8248,
+      "pack_slug": "cinematic-titles",
+      "category_group": "motion-templates",
+      "effect_name": "Lower Third Neon 04",
+      "display_name": "Lower Third Neon 04 (Neon #13)",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Cinematic Titles",
+        "level_2": "Neon",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/cinematic-titles/neon",
+        "serial": 13,
+        "locator_key": "https://misterhorse.com/category/cinematic-titles/neon||13"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08249",
+      "source_id": 8249,
+      "pack_slug": "cinematic-titles",
+      "category_group": "motion-templates",
+      "effect_name": "2-Line Neon 01",
+      "display_name": "2-Line Neon 01 (Neon #14)",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Cinematic Titles",
+        "level_2": "Neon",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/cinematic-titles/neon",
+        "serial": 14,
+        "locator_key": "https://misterhorse.com/category/cinematic-titles/neon||14"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08250",
+      "source_id": 8250,
+      "pack_slug": "cinematic-titles",
+      "category_group": "motion-templates",
+      "effect_name": "Lower Third Neon 02",
+      "display_name": "Lower Third Neon 02 (Neon #15)",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Cinematic Titles",
+        "level_2": "Neon",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/cinematic-titles/neon",
+        "serial": 15,
+        "locator_key": "https://misterhorse.com/category/cinematic-titles/neon||15"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08251",
+      "source_id": 8251,
+      "pack_slug": "cinematic-titles",
+      "category_group": "motion-templates",
+      "effect_name": "2-Line Neon 01",
+      "display_name": "2-Line Neon 01 (Neon #16)",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Cinematic Titles",
+        "level_2": "Neon",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/cinematic-titles/neon",
+        "serial": 16,
+        "locator_key": "https://misterhorse.com/category/cinematic-titles/neon||16"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08252",
+      "source_id": 8252,
+      "pack_slug": "cinematic-titles",
+      "category_group": "motion-templates",
+      "effect_name": "Lower Third Neon 03",
+      "display_name": "Lower Third Neon 03 (Neon #17)",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Cinematic Titles",
+        "level_2": "Neon",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/cinematic-titles/neon",
+        "serial": 17,
+        "locator_key": "https://misterhorse.com/category/cinematic-titles/neon||17"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08253",
+      "source_id": 8253,
+      "pack_slug": "cinematic-titles",
+      "category_group": "motion-templates",
+      "effect_name": "Lower Third Neon 01",
+      "display_name": "Lower Third Neon 01 (Neon #18)",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Cinematic Titles",
+        "level_2": "Neon",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/cinematic-titles/neon",
+        "serial": 18,
+        "locator_key": "https://misterhorse.com/category/cinematic-titles/neon||18"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08254",
+      "source_id": 8254,
+      "pack_slug": "cinematic-titles",
+      "category_group": "motion-templates",
+      "effect_name": "2-Line Neon 01",
+      "display_name": "2-Line Neon 01 (Neon #19)",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Cinematic Titles",
+        "level_2": "Neon",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/cinematic-titles/neon",
+        "serial": 19,
+        "locator_key": "https://misterhorse.com/category/cinematic-titles/neon||19"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08255",
+      "source_id": 8255,
+      "pack_slug": "cinematic-titles",
+      "category_group": "motion-templates",
+      "effect_name": "3-Line Position 01",
+      "display_name": "3-Line Position 01 (Position #1)",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Cinematic Titles",
+        "level_2": "Position",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/cinematic-titles/position",
+        "serial": 1,
+        "locator_key": "https://misterhorse.com/category/cinematic-titles/position||1"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08256",
+      "source_id": 8256,
+      "pack_slug": "cinematic-titles",
+      "category_group": "motion-templates",
+      "effect_name": "2-Line Position 04",
+      "display_name": "2-Line Position 04",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Cinematic Titles",
+        "level_2": "Position",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/cinematic-titles/position",
+        "serial": 2,
+        "locator_key": "https://misterhorse.com/category/cinematic-titles/position||2"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08257",
+      "source_id": 8257,
+      "pack_slug": "cinematic-titles",
+      "category_group": "motion-templates",
+      "effect_name": "1-Line Position 01",
+      "display_name": "1-Line Position 01",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Cinematic Titles",
+        "level_2": "Position",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/cinematic-titles/position",
+        "serial": 3,
+        "locator_key": "https://misterhorse.com/category/cinematic-titles/position||3"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08258",
+      "source_id": 8258,
+      "pack_slug": "cinematic-titles",
+      "category_group": "motion-templates",
+      "effect_name": "1-Line Position 09",
+      "display_name": "1-Line Position 09",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Cinematic Titles",
+        "level_2": "Position",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/cinematic-titles/position",
+        "serial": 4,
+        "locator_key": "https://misterhorse.com/category/cinematic-titles/position||4"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08259",
+      "source_id": 8259,
+      "pack_slug": "cinematic-titles",
+      "category_group": "motion-templates",
+      "effect_name": "2-Line Position 01",
+      "display_name": "2-Line Position 01 (Position #5)",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Cinematic Titles",
+        "level_2": "Position",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/cinematic-titles/position",
+        "serial": 5,
+        "locator_key": "https://misterhorse.com/category/cinematic-titles/position||5"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08260",
+      "source_id": 8260,
+      "pack_slug": "cinematic-titles",
+      "category_group": "motion-templates",
+      "effect_name": "Lower Third Position 03",
+      "display_name": "Lower Third Position 03 (Position #6)",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Cinematic Titles",
+        "level_2": "Position",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/cinematic-titles/position",
+        "serial": 6,
+        "locator_key": "https://misterhorse.com/category/cinematic-titles/position||6"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08261",
+      "source_id": 8261,
+      "pack_slug": "cinematic-titles",
+      "category_group": "motion-templates",
+      "effect_name": "2-Line Position 03",
+      "display_name": "2-Line Position 03",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Cinematic Titles",
+        "level_2": "Position",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/cinematic-titles/position",
+        "serial": 7,
+        "locator_key": "https://misterhorse.com/category/cinematic-titles/position||7"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08262",
+      "source_id": 8262,
+      "pack_slug": "cinematic-titles",
+      "category_group": "motion-templates",
+      "effect_name": "2-Line Position 02",
+      "display_name": "2-Line Position 02",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Cinematic Titles",
+        "level_2": "Position",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/cinematic-titles/position",
+        "serial": 8,
+        "locator_key": "https://misterhorse.com/category/cinematic-titles/position||8"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08263",
+      "source_id": 8263,
+      "pack_slug": "cinematic-titles",
+      "category_group": "motion-templates",
+      "effect_name": "1-Line Position 05",
+      "display_name": "1-Line Position 05",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Cinematic Titles",
+        "level_2": "Position",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/cinematic-titles/position",
+        "serial": 9,
+        "locator_key": "https://misterhorse.com/category/cinematic-titles/position||9"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08264",
+      "source_id": 8264,
+      "pack_slug": "cinematic-titles",
+      "category_group": "motion-templates",
+      "effect_name": "Lower Third Position 02",
+      "display_name": "Lower Third Position 02 (Position #10)",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Cinematic Titles",
+        "level_2": "Position",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/cinematic-titles/position",
+        "serial": 10,
+        "locator_key": "https://misterhorse.com/category/cinematic-titles/position||10"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08265",
+      "source_id": 8265,
+      "pack_slug": "cinematic-titles",
+      "category_group": "motion-templates",
+      "effect_name": "1-Line Position 08",
+      "display_name": "1-Line Position 08",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Cinematic Titles",
+        "level_2": "Position",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/cinematic-titles/position",
+        "serial": 11,
+        "locator_key": "https://misterhorse.com/category/cinematic-titles/position||11"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08266",
+      "source_id": 8266,
+      "pack_slug": "cinematic-titles",
+      "category_group": "motion-templates",
+      "effect_name": "Lower Third Position 02",
+      "display_name": "Lower Third Position 02 (Position #12)",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Cinematic Titles",
+        "level_2": "Position",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/cinematic-titles/position",
+        "serial": 12,
+        "locator_key": "https://misterhorse.com/category/cinematic-titles/position||12"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08267",
+      "source_id": 8267,
+      "pack_slug": "cinematic-titles",
+      "category_group": "motion-templates",
+      "effect_name": "Lower Third Position 02",
+      "display_name": "Lower Third Position 02 (Position #13)",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Cinematic Titles",
+        "level_2": "Position",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/cinematic-titles/position",
+        "serial": 13,
+        "locator_key": "https://misterhorse.com/category/cinematic-titles/position||13"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08268",
+      "source_id": 8268,
+      "pack_slug": "cinematic-titles",
+      "category_group": "motion-templates",
+      "effect_name": "1-Line Position 07",
+      "display_name": "1-Line Position 07",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Cinematic Titles",
+        "level_2": "Position",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/cinematic-titles/position",
+        "serial": 14,
+        "locator_key": "https://misterhorse.com/category/cinematic-titles/position||14"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08269",
+      "source_id": 8269,
+      "pack_slug": "cinematic-titles",
+      "category_group": "motion-templates",
+      "effect_name": "Lower Third Position 03",
+      "display_name": "Lower Third Position 03 (Position #15)",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Cinematic Titles",
+        "level_2": "Position",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/cinematic-titles/position",
+        "serial": 15,
+        "locator_key": "https://misterhorse.com/category/cinematic-titles/position||15"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08270",
+      "source_id": 8270,
+      "pack_slug": "cinematic-titles",
+      "category_group": "motion-templates",
+      "effect_name": "Lower Third Position 01",
+      "display_name": "Lower Third Position 01 (Position #16)",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Cinematic Titles",
+        "level_2": "Position",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/cinematic-titles/position",
+        "serial": 16,
+        "locator_key": "https://misterhorse.com/category/cinematic-titles/position||16"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08271",
+      "source_id": 8271,
+      "pack_slug": "cinematic-titles",
+      "category_group": "motion-templates",
+      "effect_name": "1-Line Position 06",
+      "display_name": "1-Line Position 06",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Cinematic Titles",
+        "level_2": "Position",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/cinematic-titles/position",
+        "serial": 17,
+        "locator_key": "https://misterhorse.com/category/cinematic-titles/position||17"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08272",
+      "source_id": 8272,
+      "pack_slug": "cinematic-titles",
+      "category_group": "motion-templates",
+      "effect_name": "1-Line Position 02",
+      "display_name": "1-Line Position 02",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Cinematic Titles",
+        "level_2": "Position",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/cinematic-titles/position",
+        "serial": 18,
+        "locator_key": "https://misterhorse.com/category/cinematic-titles/position||18"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08273",
+      "source_id": 8273,
+      "pack_slug": "cinematic-titles",
+      "category_group": "motion-templates",
+      "effect_name": "3-Line Position 01",
+      "display_name": "3-Line Position 01 (Position #19)",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Cinematic Titles",
+        "level_2": "Position",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/cinematic-titles/position",
+        "serial": 19,
+        "locator_key": "https://misterhorse.com/category/cinematic-titles/position||19"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08274",
+      "source_id": 8274,
+      "pack_slug": "cinematic-titles",
+      "category_group": "motion-templates",
+      "effect_name": "1-Line Position 03",
+      "display_name": "1-Line Position 03",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Cinematic Titles",
+        "level_2": "Position",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/cinematic-titles/position",
+        "serial": 20,
+        "locator_key": "https://misterhorse.com/category/cinematic-titles/position||20"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08275",
+      "source_id": 8275,
+      "pack_slug": "cinematic-titles",
+      "category_group": "motion-templates",
+      "effect_name": "Lower Third Position 01",
+      "display_name": "Lower Third Position 01 (Position #21)",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Cinematic Titles",
+        "level_2": "Position",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/cinematic-titles/position",
+        "serial": 21,
+        "locator_key": "https://misterhorse.com/category/cinematic-titles/position||21"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08276",
+      "source_id": 8276,
+      "pack_slug": "cinematic-titles",
+      "category_group": "motion-templates",
+      "effect_name": "Lower Third Position 01",
+      "display_name": "Lower Third Position 01 (Position #22)",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Cinematic Titles",
+        "level_2": "Position",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/cinematic-titles/position",
+        "serial": 22,
+        "locator_key": "https://misterhorse.com/category/cinematic-titles/position||22"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08277",
+      "source_id": 8277,
+      "pack_slug": "cinematic-titles",
+      "category_group": "motion-templates",
+      "effect_name": "2-Line Position 05",
+      "display_name": "2-Line Position 05",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Cinematic Titles",
+        "level_2": "Position",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/cinematic-titles/position",
+        "serial": 23,
+        "locator_key": "https://misterhorse.com/category/cinematic-titles/position||23"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08278",
+      "source_id": 8278,
+      "pack_slug": "cinematic-titles",
+      "category_group": "motion-templates",
+      "effect_name": "3-Line Position 02",
+      "display_name": "3-Line Position 02",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Cinematic Titles",
+        "level_2": "Position",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/cinematic-titles/position",
+        "serial": 24,
+        "locator_key": "https://misterhorse.com/category/cinematic-titles/position||24"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08279",
+      "source_id": 8279,
+      "pack_slug": "cinematic-titles",
+      "category_group": "motion-templates",
+      "effect_name": "2-Line Position 01",
+      "display_name": "2-Line Position 01 (Position #25)",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Cinematic Titles",
+        "level_2": "Position",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/cinematic-titles/position",
+        "serial": 25,
+        "locator_key": "https://misterhorse.com/category/cinematic-titles/position||25"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08280",
+      "source_id": 8280,
+      "pack_slug": "cinematic-titles",
+      "category_group": "motion-templates",
+      "effect_name": "1-Line Position 04",
+      "display_name": "1-Line Position 04",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Cinematic Titles",
+        "level_2": "Position",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/cinematic-titles/position",
+        "serial": 26,
+        "locator_key": "https://misterhorse.com/category/cinematic-titles/position||26"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08281",
+      "source_id": 8281,
+      "pack_slug": "cinematic-titles",
+      "category_group": "motion-templates",
+      "effect_name": "2-Line Position 01",
+      "display_name": "2-Line Position 01 (Position #27)",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Cinematic Titles",
+        "level_2": "Position",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/cinematic-titles/position",
+        "serial": 27,
+        "locator_key": "https://misterhorse.com/category/cinematic-titles/position||27"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08282",
+      "source_id": 8282,
+      "pack_slug": "cinematic-titles",
+      "category_group": "motion-templates",
+      "effect_name": "3-Line Position 01",
+      "display_name": "3-Line Position 01 (Position #28)",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Cinematic Titles",
+        "level_2": "Position",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/cinematic-titles/position",
+        "serial": 28,
+        "locator_key": "https://misterhorse.com/category/cinematic-titles/position||28"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08283",
+      "source_id": 8283,
+      "pack_slug": "cinematic-titles",
+      "category_group": "motion-templates",
+      "effect_name": "2-Line Blur 02",
+      "display_name": "2-Line Blur 02",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Cinematic Titles",
+        "level_2": "Blur",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/cinematic-titles/blur",
+        "serial": 1,
+        "locator_key": "https://misterhorse.com/category/cinematic-titles/blur||1"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08284",
+      "source_id": 8284,
+      "pack_slug": "cinematic-titles",
+      "category_group": "motion-templates",
+      "effect_name": "1-Line Blur 04",
+      "display_name": "1-Line Blur 04",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Cinematic Titles",
+        "level_2": "Blur",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/cinematic-titles/blur",
+        "serial": 2,
+        "locator_key": "https://misterhorse.com/category/cinematic-titles/blur||2"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08285",
+      "source_id": 8285,
+      "pack_slug": "cinematic-titles",
+      "category_group": "motion-templates",
+      "effect_name": "2-Line Blur 03",
+      "display_name": "2-Line Blur 03",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Cinematic Titles",
+        "level_2": "Blur",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/cinematic-titles/blur",
+        "serial": 3,
+        "locator_key": "https://misterhorse.com/category/cinematic-titles/blur||3"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08286",
+      "source_id": 8286,
+      "pack_slug": "cinematic-titles",
+      "category_group": "motion-templates",
+      "effect_name": "1-Line Blur 02",
+      "display_name": "1-Line Blur 02 (Blur #4)",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Cinematic Titles",
+        "level_2": "Blur",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/cinematic-titles/blur",
+        "serial": 4,
+        "locator_key": "https://misterhorse.com/category/cinematic-titles/blur||4"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08287",
+      "source_id": 8287,
+      "pack_slug": "cinematic-titles",
+      "category_group": "motion-templates",
+      "effect_name": "Lower Third Blur 02",
+      "display_name": "Lower Third Blur 02 (Blur #5)",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Cinematic Titles",
+        "level_2": "Blur",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/cinematic-titles/blur",
+        "serial": 5,
+        "locator_key": "https://misterhorse.com/category/cinematic-titles/blur||5"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08288",
+      "source_id": 8288,
+      "pack_slug": "cinematic-titles",
+      "category_group": "motion-templates",
+      "effect_name": "Lower Third Blur 01",
+      "display_name": "Lower Third Blur 01 (Blur #6)",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Cinematic Titles",
+        "level_2": "Blur",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/cinematic-titles/blur",
+        "serial": 6,
+        "locator_key": "https://misterhorse.com/category/cinematic-titles/blur||6"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08289",
+      "source_id": 8289,
+      "pack_slug": "cinematic-titles",
+      "category_group": "motion-templates",
+      "effect_name": "Lower Third Blur 02",
+      "display_name": "Lower Third Blur 02 (Blur #7)",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Cinematic Titles",
+        "level_2": "Blur",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/cinematic-titles/blur",
+        "serial": 7,
+        "locator_key": "https://misterhorse.com/category/cinematic-titles/blur||7"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08290",
+      "source_id": 8290,
+      "pack_slug": "cinematic-titles",
+      "category_group": "motion-templates",
+      "effect_name": "1-Line Blur 03",
+      "display_name": "1-Line Blur 03",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Cinematic Titles",
+        "level_2": "Blur",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/cinematic-titles/blur",
+        "serial": 8,
+        "locator_key": "https://misterhorse.com/category/cinematic-titles/blur||8"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08291",
+      "source_id": 8291,
+      "pack_slug": "cinematic-titles",
+      "category_group": "motion-templates",
+      "effect_name": "3-Line Blur 02",
+      "display_name": "3-Line Blur 02",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Cinematic Titles",
+        "level_2": "Blur",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/cinematic-titles/blur",
+        "serial": 9,
+        "locator_key": "https://misterhorse.com/category/cinematic-titles/blur||9"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08292",
+      "source_id": 8292,
+      "pack_slug": "cinematic-titles",
+      "category_group": "motion-templates",
+      "effect_name": "3-Line Blur 01",
+      "display_name": "3-Line Blur 01 (Blur #10)",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Cinematic Titles",
+        "level_2": "Blur",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/cinematic-titles/blur",
+        "serial": 10,
+        "locator_key": "https://misterhorse.com/category/cinematic-titles/blur||10"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08293",
+      "source_id": 8293,
+      "pack_slug": "cinematic-titles",
+      "category_group": "motion-templates",
+      "effect_name": "1-Line Blur 02",
+      "display_name": "1-Line Blur 02 (Blur #11)",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Cinematic Titles",
+        "level_2": "Blur",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/cinematic-titles/blur",
+        "serial": 11,
+        "locator_key": "https://misterhorse.com/category/cinematic-titles/blur||11"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08294",
+      "source_id": 8294,
+      "pack_slug": "cinematic-titles",
+      "category_group": "motion-templates",
+      "effect_name": "1-Line Blur 02",
+      "display_name": "1-Line Blur 02 (Blur #12)",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Cinematic Titles",
+        "level_2": "Blur",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/cinematic-titles/blur",
+        "serial": 12,
+        "locator_key": "https://misterhorse.com/category/cinematic-titles/blur||12"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08295",
+      "source_id": 8295,
+      "pack_slug": "cinematic-titles",
+      "category_group": "motion-templates",
+      "effect_name": "3-Line Blur 01",
+      "display_name": "3-Line Blur 01 (Blur #13)",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Cinematic Titles",
+        "level_2": "Blur",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/cinematic-titles/blur",
+        "serial": 13,
+        "locator_key": "https://misterhorse.com/category/cinematic-titles/blur||13"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08296",
+      "source_id": 8296,
+      "pack_slug": "cinematic-titles",
+      "category_group": "motion-templates",
+      "effect_name": "2-Line Blur 01",
+      "display_name": "2-Line Blur 01 (Blur #14)",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Cinematic Titles",
+        "level_2": "Blur",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/cinematic-titles/blur",
+        "serial": 14,
+        "locator_key": "https://misterhorse.com/category/cinematic-titles/blur||14"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08297",
+      "source_id": 8297,
+      "pack_slug": "cinematic-titles",
+      "category_group": "motion-templates",
+      "effect_name": "2-Line Blur 01",
+      "display_name": "2-Line Blur 01 (Blur #15)",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Cinematic Titles",
+        "level_2": "Blur",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/cinematic-titles/blur",
+        "serial": 15,
+        "locator_key": "https://misterhorse.com/category/cinematic-titles/blur||15"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08298",
+      "source_id": 8298,
+      "pack_slug": "cinematic-titles",
+      "category_group": "motion-templates",
+      "effect_name": "1-Line Blur 01",
+      "display_name": "1-Line Blur 01",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Cinematic Titles",
+        "level_2": "Blur",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/cinematic-titles/blur",
+        "serial": 16,
+        "locator_key": "https://misterhorse.com/category/cinematic-titles/blur||16"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08299",
+      "source_id": 8299,
+      "pack_slug": "cinematic-titles",
+      "category_group": "motion-templates",
+      "effect_name": "Lower Third Blur 01",
+      "display_name": "Lower Third Blur 01 (Blur #17)",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Cinematic Titles",
+        "level_2": "Blur",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/cinematic-titles/blur",
+        "serial": 17,
+        "locator_key": "https://misterhorse.com/category/cinematic-titles/blur||17"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08300",
+      "source_id": 8300,
+      "pack_slug": "cinematic-titles",
+      "category_group": "motion-templates",
+      "effect_name": "3-Line Blur 01",
+      "display_name": "3-Line Blur 01 (Blur #18)",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Cinematic Titles",
+        "level_2": "Blur",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/cinematic-titles/blur",
+        "serial": 18,
+        "locator_key": "https://misterhorse.com/category/cinematic-titles/blur||18"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08301",
+      "source_id": 8301,
+      "pack_slug": "cinematic-titles",
+      "category_group": "motion-templates",
+      "effect_name": "3-Line Blur 03",
+      "display_name": "3-Line Blur 03",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Cinematic Titles",
+        "level_2": "Blur",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/cinematic-titles/blur",
+        "serial": 19,
+        "locator_key": "https://misterhorse.com/category/cinematic-titles/blur||19"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08302",
+      "source_id": 8302,
+      "pack_slug": "cinematic-titles",
+      "category_group": "motion-templates",
+      "effect_name": "2-Line Blur 01",
+      "display_name": "2-Line Blur 01 (Blur #20)",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Cinematic Titles",
+        "level_2": "Blur",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/cinematic-titles/blur",
+        "serial": 20,
+        "locator_key": "https://misterhorse.com/category/cinematic-titles/blur||20"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08303",
+      "source_id": 8303,
+      "pack_slug": "cinematic-titles",
+      "category_group": "motion-templates",
+      "effect_name": "Lower Third Blur 01",
+      "display_name": "Lower Third Blur 01 (Blur #21)",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Cinematic Titles",
+        "level_2": "Blur",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/cinematic-titles/blur",
+        "serial": 21,
+        "locator_key": "https://misterhorse.com/category/cinematic-titles/blur||21"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08304",
+      "source_id": 8304,
+      "pack_slug": "cinematic-titles",
+      "category_group": "motion-templates",
+      "effect_name": "Lower Third Fractal 02",
+      "display_name": "Lower Third Fractal 02 (Fractal #1)",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Cinematic Titles",
+        "level_2": "Fractal",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/cinematic-titles/fractal",
+        "serial": 1,
+        "locator_key": "https://misterhorse.com/category/cinematic-titles/fractal||1"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08305",
+      "source_id": 8305,
+      "pack_slug": "cinematic-titles",
+      "category_group": "motion-templates",
+      "effect_name": "2-Line Fractal 01",
+      "display_name": "2-Line Fractal 01 (Fractal #2)",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Cinematic Titles",
+        "level_2": "Fractal",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/cinematic-titles/fractal",
+        "serial": 2,
+        "locator_key": "https://misterhorse.com/category/cinematic-titles/fractal||2"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08306",
+      "source_id": 8306,
+      "pack_slug": "cinematic-titles",
+      "category_group": "motion-templates",
+      "effect_name": "2-Line Fractal 01",
+      "display_name": "2-Line Fractal 01 (Fractal #3)",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Cinematic Titles",
+        "level_2": "Fractal",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/cinematic-titles/fractal",
+        "serial": 3,
+        "locator_key": "https://misterhorse.com/category/cinematic-titles/fractal||3"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08307",
+      "source_id": 8307,
+      "pack_slug": "cinematic-titles",
+      "category_group": "motion-templates",
+      "effect_name": "Lower Third Fractal 02",
+      "display_name": "Lower Third Fractal 02 (Fractal #4)",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Cinematic Titles",
+        "level_2": "Fractal",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/cinematic-titles/fractal",
+        "serial": 4,
+        "locator_key": "https://misterhorse.com/category/cinematic-titles/fractal||4"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08308",
+      "source_id": 8308,
+      "pack_slug": "cinematic-titles",
+      "category_group": "motion-templates",
+      "effect_name": "1-Line Fractal 03",
+      "display_name": "1-Line Fractal 03",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Cinematic Titles",
+        "level_2": "Fractal",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/cinematic-titles/fractal",
+        "serial": 5,
+        "locator_key": "https://misterhorse.com/category/cinematic-titles/fractal||5"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08309",
+      "source_id": 8309,
+      "pack_slug": "cinematic-titles",
+      "category_group": "motion-templates",
+      "effect_name": "2-Line Fractal 04",
+      "display_name": "2-Line Fractal 04",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Cinematic Titles",
+        "level_2": "Fractal",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/cinematic-titles/fractal",
+        "serial": 6,
+        "locator_key": "https://misterhorse.com/category/cinematic-titles/fractal||6"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08310",
+      "source_id": 8310,
+      "pack_slug": "cinematic-titles",
+      "category_group": "motion-templates",
+      "effect_name": "3-Line Fractal 02",
+      "display_name": "3-Line Fractal 02",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Cinematic Titles",
+        "level_2": "Fractal",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/cinematic-titles/fractal",
+        "serial": 7,
+        "locator_key": "https://misterhorse.com/category/cinematic-titles/fractal||7"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08311",
+      "source_id": 8311,
+      "pack_slug": "cinematic-titles",
+      "category_group": "motion-templates",
+      "effect_name": "1-Line Fractal 01",
+      "display_name": "1-Line Fractal 01 (Fractal #8)",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Cinematic Titles",
+        "level_2": "Fractal",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/cinematic-titles/fractal",
+        "serial": 8,
+        "locator_key": "https://misterhorse.com/category/cinematic-titles/fractal||8"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08312",
+      "source_id": 8312,
+      "pack_slug": "cinematic-titles",
+      "category_group": "motion-templates",
+      "effect_name": "1-Line Fractal 01",
+      "display_name": "1-Line Fractal 01 (Fractal #9)",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Cinematic Titles",
+        "level_2": "Fractal",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/cinematic-titles/fractal",
+        "serial": 9,
+        "locator_key": "https://misterhorse.com/category/cinematic-titles/fractal||9"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08313",
+      "source_id": 8313,
+      "pack_slug": "cinematic-titles",
+      "category_group": "motion-templates",
+      "effect_name": "3-Line Fractal 01",
+      "display_name": "3-Line Fractal 01 (Fractal #10)",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Cinematic Titles",
+        "level_2": "Fractal",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/cinematic-titles/fractal",
+        "serial": 10,
+        "locator_key": "https://misterhorse.com/category/cinematic-titles/fractal||10"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08314",
+      "source_id": 8314,
+      "pack_slug": "cinematic-titles",
+      "category_group": "motion-templates",
+      "effect_name": "1-Line Fractal 02",
+      "display_name": "1-Line Fractal 02",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Cinematic Titles",
+        "level_2": "Fractal",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/cinematic-titles/fractal",
+        "serial": 11,
+        "locator_key": "https://misterhorse.com/category/cinematic-titles/fractal||11"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08315",
+      "source_id": 8315,
+      "pack_slug": "cinematic-titles",
+      "category_group": "motion-templates",
+      "effect_name": "3-Line Fractal 01",
+      "display_name": "3-Line Fractal 01 (Fractal #12)",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Cinematic Titles",
+        "level_2": "Fractal",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/cinematic-titles/fractal",
+        "serial": 12,
+        "locator_key": "https://misterhorse.com/category/cinematic-titles/fractal||12"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08316",
+      "source_id": 8316,
+      "pack_slug": "cinematic-titles",
+      "category_group": "motion-templates",
+      "effect_name": "3-Line Fractal 01",
+      "display_name": "3-Line Fractal 01 (Fractal #13)",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Cinematic Titles",
+        "level_2": "Fractal",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/cinematic-titles/fractal",
+        "serial": 13,
+        "locator_key": "https://misterhorse.com/category/cinematic-titles/fractal||13"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08317",
+      "source_id": 8317,
+      "pack_slug": "cinematic-titles",
+      "category_group": "motion-templates",
+      "effect_name": "Lower Third Fractal 01",
+      "display_name": "Lower Third Fractal 01 (Fractal #14)",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Cinematic Titles",
+        "level_2": "Fractal",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/cinematic-titles/fractal",
+        "serial": 14,
+        "locator_key": "https://misterhorse.com/category/cinematic-titles/fractal||14"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08318",
+      "source_id": 8318,
+      "pack_slug": "cinematic-titles",
+      "category_group": "motion-templates",
+      "effect_name": "2-Line Fractal 03",
+      "display_name": "2-Line Fractal 03",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Cinematic Titles",
+        "level_2": "Fractal",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/cinematic-titles/fractal",
+        "serial": 15,
+        "locator_key": "https://misterhorse.com/category/cinematic-titles/fractal||15"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08319",
+      "source_id": 8319,
+      "pack_slug": "cinematic-titles",
+      "category_group": "motion-templates",
+      "effect_name": "2-Line Fractal 01",
+      "display_name": "2-Line Fractal 01 (Fractal #16)",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Cinematic Titles",
+        "level_2": "Fractal",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/cinematic-titles/fractal",
+        "serial": 16,
+        "locator_key": "https://misterhorse.com/category/cinematic-titles/fractal||16"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08320",
+      "source_id": 8320,
+      "pack_slug": "cinematic-titles",
+      "category_group": "motion-templates",
+      "effect_name": "2-Line Fractal 02",
+      "display_name": "2-Line Fractal 02",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Cinematic Titles",
+        "level_2": "Fractal",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/cinematic-titles/fractal",
+        "serial": 17,
+        "locator_key": "https://misterhorse.com/category/cinematic-titles/fractal||17"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08321",
+      "source_id": 8321,
+      "pack_slug": "cinematic-titles",
+      "category_group": "motion-templates",
+      "effect_name": "Lower Third Fractal 01",
+      "display_name": "Lower Third Fractal 01 (Fractal #18)",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Cinematic Titles",
+        "level_2": "Fractal",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/cinematic-titles/fractal",
+        "serial": 18,
+        "locator_key": "https://misterhorse.com/category/cinematic-titles/fractal||18"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08322",
+      "source_id": 8322,
+      "pack_slug": "cinematic-titles",
+      "category_group": "motion-templates",
+      "effect_name": "1-Line Fractal 04",
+      "display_name": "1-Line Fractal 04",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Cinematic Titles",
+        "level_2": "Fractal",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/cinematic-titles/fractal",
+        "serial": 19,
+        "locator_key": "https://misterhorse.com/category/cinematic-titles/fractal||19"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08323",
+      "source_id": 8323,
+      "pack_slug": "cinematic-titles",
+      "category_group": "motion-templates",
+      "effect_name": "Lower Third Fractal 02",
+      "display_name": "Lower Third Fractal 02 (Fractal #20)",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Cinematic Titles",
+        "level_2": "Fractal",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/cinematic-titles/fractal",
+        "serial": 20,
+        "locator_key": "https://misterhorse.com/category/cinematic-titles/fractal||20"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08324",
+      "source_id": 8324,
+      "pack_slug": "cinematic-titles",
+      "category_group": "motion-templates",
+      "effect_name": "Lower Third Fractal 01",
+      "display_name": "Lower Third Fractal 01 (Fractal #21)",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Cinematic Titles",
+        "level_2": "Fractal",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/cinematic-titles/fractal",
+        "serial": 21,
+        "locator_key": "https://misterhorse.com/category/cinematic-titles/fractal||21"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08325",
+      "source_id": 8325,
+      "pack_slug": "cinematic-titles",
+      "category_group": "motion-templates",
+      "effect_name": "1-Line Fractal 01",
+      "display_name": "1-Line Fractal 01 (Fractal #22)",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Cinematic Titles",
+        "level_2": "Fractal",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/cinematic-titles/fractal",
+        "serial": 22,
+        "locator_key": "https://misterhorse.com/category/cinematic-titles/fractal||22"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08326",
+      "source_id": 8326,
+      "pack_slug": "cinematic-titles",
+      "category_group": "motion-templates",
+      "effect_name": "1-Line Kerning 01",
+      "display_name": "1-Line Kerning 01",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Cinematic Titles",
+        "level_2": "Kerning",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/cinematic-titles/kerning",
+        "serial": 1,
+        "locator_key": "https://misterhorse.com/category/cinematic-titles/kerning||1"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08327",
+      "source_id": 8327,
+      "pack_slug": "cinematic-titles",
+      "category_group": "motion-templates",
+      "effect_name": "1-Line Kerning 03",
+      "display_name": "1-Line Kerning 03",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Cinematic Titles",
+        "level_2": "Kerning",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/cinematic-titles/kerning",
+        "serial": 2,
+        "locator_key": "https://misterhorse.com/category/cinematic-titles/kerning||2"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08328",
+      "source_id": 8328,
+      "pack_slug": "cinematic-titles",
+      "category_group": "motion-templates",
+      "effect_name": "3-Line Kerning 03",
+      "display_name": "3-Line Kerning 03",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Cinematic Titles",
+        "level_2": "Kerning",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/cinematic-titles/kerning",
+        "serial": 3,
+        "locator_key": "https://misterhorse.com/category/cinematic-titles/kerning||3"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08329",
+      "source_id": 8329,
+      "pack_slug": "cinematic-titles",
+      "category_group": "motion-templates",
+      "effect_name": "Lower Third Kerning 01",
+      "display_name": "Lower Third Kerning 01 (Kerning #4)",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Cinematic Titles",
+        "level_2": "Kerning",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/cinematic-titles/kerning",
+        "serial": 4,
+        "locator_key": "https://misterhorse.com/category/cinematic-titles/kerning||4"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08330",
+      "source_id": 8330,
+      "pack_slug": "cinematic-titles",
+      "category_group": "motion-templates",
+      "effect_name": "2-Line Kerning 01",
+      "display_name": "2-Line Kerning 01 (Kerning #5)",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Cinematic Titles",
+        "level_2": "Kerning",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/cinematic-titles/kerning",
+        "serial": 5,
+        "locator_key": "https://misterhorse.com/category/cinematic-titles/kerning||5"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08331",
+      "source_id": 8331,
+      "pack_slug": "cinematic-titles",
+      "category_group": "motion-templates",
+      "effect_name": "3-Line Kerning 01",
+      "display_name": "3-Line Kerning 01 (Kerning #6)",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Cinematic Titles",
+        "level_2": "Kerning",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/cinematic-titles/kerning",
+        "serial": 6,
+        "locator_key": "https://misterhorse.com/category/cinematic-titles/kerning||6"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08332",
+      "source_id": 8332,
+      "pack_slug": "cinematic-titles",
+      "category_group": "motion-templates",
+      "effect_name": "Lower Third Kerning 01",
+      "display_name": "Lower Third Kerning 01 (Kerning #7)",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Cinematic Titles",
+        "level_2": "Kerning",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/cinematic-titles/kerning",
+        "serial": 7,
+        "locator_key": "https://misterhorse.com/category/cinematic-titles/kerning||7"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08333",
+      "source_id": 8333,
+      "pack_slug": "cinematic-titles",
+      "category_group": "motion-templates",
+      "effect_name": "2-Line Kerning 03",
+      "display_name": "2-Line Kerning 03",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Cinematic Titles",
+        "level_2": "Kerning",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/cinematic-titles/kerning",
+        "serial": 8,
+        "locator_key": "https://misterhorse.com/category/cinematic-titles/kerning||8"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08334",
+      "source_id": 8334,
+      "pack_slug": "cinematic-titles",
+      "category_group": "motion-templates",
+      "effect_name": "2-Line Kerning 01",
+      "display_name": "2-Line Kerning 01 (Kerning #9)",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Cinematic Titles",
+        "level_2": "Kerning",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/cinematic-titles/kerning",
+        "serial": 9,
+        "locator_key": "https://misterhorse.com/category/cinematic-titles/kerning||9"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08335",
+      "source_id": 8335,
+      "pack_slug": "cinematic-titles",
+      "category_group": "motion-templates",
+      "effect_name": "3-Line Kerning 01",
+      "display_name": "3-Line Kerning 01 (Kerning #10)",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Cinematic Titles",
+        "level_2": "Kerning",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/cinematic-titles/kerning",
+        "serial": 10,
+        "locator_key": "https://misterhorse.com/category/cinematic-titles/kerning||10"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08336",
+      "source_id": 8336,
+      "pack_slug": "cinematic-titles",
+      "category_group": "motion-templates",
+      "effect_name": "Lower Third Kerning 01",
+      "display_name": "Lower Third Kerning 01 (Kerning #11)",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Cinematic Titles",
+        "level_2": "Kerning",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/cinematic-titles/kerning",
+        "serial": 11,
+        "locator_key": "https://misterhorse.com/category/cinematic-titles/kerning||11"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08337",
+      "source_id": 8337,
+      "pack_slug": "cinematic-titles",
+      "category_group": "motion-templates",
+      "effect_name": "1-Line Kerning 02",
+      "display_name": "1-Line Kerning 02",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Cinematic Titles",
+        "level_2": "Kerning",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/cinematic-titles/kerning",
+        "serial": 12,
+        "locator_key": "https://misterhorse.com/category/cinematic-titles/kerning||12"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08338",
+      "source_id": 8338,
+      "pack_slug": "cinematic-titles",
+      "category_group": "motion-templates",
+      "effect_name": "2-Line Kerning 02",
+      "display_name": "2-Line Kerning 02",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Cinematic Titles",
+        "level_2": "Kerning",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/cinematic-titles/kerning",
+        "serial": 13,
+        "locator_key": "https://misterhorse.com/category/cinematic-titles/kerning||13"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08339",
+      "source_id": 8339,
+      "pack_slug": "cinematic-titles",
+      "category_group": "motion-templates",
+      "effect_name": "3-Line Kerning 02",
+      "display_name": "3-Line Kerning 02",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Cinematic Titles",
+        "level_2": "Kerning",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/cinematic-titles/kerning",
+        "serial": 14,
+        "locator_key": "https://misterhorse.com/category/cinematic-titles/kerning||14"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08340",
+      "source_id": 8340,
+      "pack_slug": "cinematic-titles",
+      "category_group": "motion-templates",
+      "effect_name": "3-Line Kerning 01",
+      "display_name": "3-Line Kerning 01 (Kerning #15)",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Cinematic Titles",
+        "level_2": "Kerning",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/cinematic-titles/kerning",
+        "serial": 15,
+        "locator_key": "https://misterhorse.com/category/cinematic-titles/kerning||15"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08341",
+      "source_id": 8341,
+      "pack_slug": "cinematic-titles",
+      "category_group": "motion-templates",
+      "effect_name": "1-Line Kerning 04",
+      "display_name": "1-Line Kerning 04",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Cinematic Titles",
+        "level_2": "Kerning",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/cinematic-titles/kerning",
+        "serial": 16,
+        "locator_key": "https://misterhorse.com/category/cinematic-titles/kerning||16"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08342",
+      "source_id": 8342,
+      "pack_slug": "cinematic-titles",
+      "category_group": "motion-templates",
+      "effect_name": "2-Line Kerning 01",
+      "display_name": "2-Line Kerning 01 (Kerning #17)",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Cinematic Titles",
+        "level_2": "Kerning",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/cinematic-titles/kerning",
+        "serial": 17,
+        "locator_key": "https://misterhorse.com/category/cinematic-titles/kerning||17"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08343",
+      "source_id": 8343,
+      "pack_slug": "cinematic-titles",
+      "category_group": "motion-templates",
+      "effect_name": "2-Line Deformation 01",
+      "display_name": "2-Line Deformation 01 (Deformation #1)",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Cinematic Titles",
+        "level_2": "Deformation",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/cinematic-titles/deformation",
+        "serial": 1,
+        "locator_key": "https://misterhorse.com/category/cinematic-titles/deformation||1"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08344",
+      "source_id": 8344,
+      "pack_slug": "cinematic-titles",
+      "category_group": "motion-templates",
+      "effect_name": "Lower Third Deformation 01",
+      "display_name": "Lower Third Deformation 01 (Deformation #2)",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Cinematic Titles",
+        "level_2": "Deformation",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/cinematic-titles/deformation",
+        "serial": 2,
+        "locator_key": "https://misterhorse.com/category/cinematic-titles/deformation||2"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08345",
+      "source_id": 8345,
+      "pack_slug": "cinematic-titles",
+      "category_group": "motion-templates",
+      "effect_name": "Lower Third Deformation 02",
+      "display_name": "Lower Third Deformation 02 (Deformation #3)",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Cinematic Titles",
+        "level_2": "Deformation",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/cinematic-titles/deformation",
+        "serial": 3,
+        "locator_key": "https://misterhorse.com/category/cinematic-titles/deformation||3"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08346",
+      "source_id": 8346,
+      "pack_slug": "cinematic-titles",
+      "category_group": "motion-templates",
+      "effect_name": "Lower Third Deformation 02",
+      "display_name": "Lower Third Deformation 02 (Deformation #4)",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Cinematic Titles",
+        "level_2": "Deformation",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/cinematic-titles/deformation",
+        "serial": 4,
+        "locator_key": "https://misterhorse.com/category/cinematic-titles/deformation||4"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08347",
+      "source_id": 8347,
+      "pack_slug": "cinematic-titles",
+      "category_group": "motion-templates",
+      "effect_name": "3-Line Deformation 01",
+      "display_name": "3-Line Deformation 01 (Deformation #5)",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Cinematic Titles",
+        "level_2": "Deformation",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/cinematic-titles/deformation",
+        "serial": 5,
+        "locator_key": "https://misterhorse.com/category/cinematic-titles/deformation||5"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08348",
+      "source_id": 8348,
+      "pack_slug": "cinematic-titles",
+      "category_group": "motion-templates",
+      "effect_name": "3-Line Deformation 03",
+      "display_name": "3-Line Deformation 03 (Deformation #6)",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Cinematic Titles",
+        "level_2": "Deformation",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/cinematic-titles/deformation",
+        "serial": 6,
+        "locator_key": "https://misterhorse.com/category/cinematic-titles/deformation||6"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08349",
+      "source_id": 8349,
+      "pack_slug": "cinematic-titles",
+      "category_group": "motion-templates",
+      "effect_name": "1-Line Deformation 01",
+      "display_name": "1-Line Deformation 01 (Deformation #7)",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Cinematic Titles",
+        "level_2": "Deformation",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/cinematic-titles/deformation",
+        "serial": 7,
+        "locator_key": "https://misterhorse.com/category/cinematic-titles/deformation||7"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08350",
+      "source_id": 8350,
+      "pack_slug": "cinematic-titles",
+      "category_group": "motion-templates",
+      "effect_name": "1-Line Deformation 02",
+      "display_name": "1-Line Deformation 02 (Deformation #8)",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Cinematic Titles",
+        "level_2": "Deformation",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/cinematic-titles/deformation",
+        "serial": 8,
+        "locator_key": "https://misterhorse.com/category/cinematic-titles/deformation||8"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08351",
+      "source_id": 8351,
+      "pack_slug": "cinematic-titles",
+      "category_group": "motion-templates",
+      "effect_name": "1-Line Deformation 02",
+      "display_name": "1-Line Deformation 02 (Deformation #9)",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Cinematic Titles",
+        "level_2": "Deformation",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/cinematic-titles/deformation",
+        "serial": 9,
+        "locator_key": "https://misterhorse.com/category/cinematic-titles/deformation||9"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08352",
+      "source_id": 8352,
+      "pack_slug": "cinematic-titles",
+      "category_group": "motion-templates",
+      "effect_name": "1-Line Deformation 01",
+      "display_name": "1-Line Deformation 01 (Deformation #10)",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Cinematic Titles",
+        "level_2": "Deformation",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/cinematic-titles/deformation",
+        "serial": 10,
+        "locator_key": "https://misterhorse.com/category/cinematic-titles/deformation||10"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08353",
+      "source_id": 8353,
+      "pack_slug": "cinematic-titles",
+      "category_group": "motion-templates",
+      "effect_name": "Lower Third Deformation 02",
+      "display_name": "Lower Third Deformation 02 (Deformation #11)",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Cinematic Titles",
+        "level_2": "Deformation",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/cinematic-titles/deformation",
+        "serial": 11,
+        "locator_key": "https://misterhorse.com/category/cinematic-titles/deformation||11"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08354",
+      "source_id": 8354,
+      "pack_slug": "cinematic-titles",
+      "category_group": "motion-templates",
+      "effect_name": "Lower Third Deformation 01",
+      "display_name": "Lower Third Deformation 01 (Deformation #12)",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Cinematic Titles",
+        "level_2": "Deformation",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/cinematic-titles/deformation",
+        "serial": 12,
+        "locator_key": "https://misterhorse.com/category/cinematic-titles/deformation||12"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08355",
+      "source_id": 8355,
+      "pack_slug": "cinematic-titles",
+      "category_group": "motion-templates",
+      "effect_name": "2-Line Deformation 02",
+      "display_name": "2-Line Deformation 02 (Deformation #13)",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Cinematic Titles",
+        "level_2": "Deformation",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/cinematic-titles/deformation",
+        "serial": 13,
+        "locator_key": "https://misterhorse.com/category/cinematic-titles/deformation||13"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08356",
+      "source_id": 8356,
+      "pack_slug": "cinematic-titles",
+      "category_group": "motion-templates",
+      "effect_name": "3-Line Deformation 03",
+      "display_name": "3-Line Deformation 03 (Deformation #14)",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Cinematic Titles",
+        "level_2": "Deformation",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/cinematic-titles/deformation",
+        "serial": 14,
+        "locator_key": "https://misterhorse.com/category/cinematic-titles/deformation||14"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08357",
+      "source_id": 8357,
+      "pack_slug": "cinematic-titles",
+      "category_group": "motion-templates",
+      "effect_name": "1-Line Deformation 02",
+      "display_name": "1-Line Deformation 02 (Deformation #15)",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Cinematic Titles",
+        "level_2": "Deformation",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/cinematic-titles/deformation",
+        "serial": 15,
+        "locator_key": "https://misterhorse.com/category/cinematic-titles/deformation||15"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08358",
+      "source_id": 8358,
+      "pack_slug": "cinematic-titles",
+      "category_group": "motion-templates",
+      "effect_name": "2-Line Deformation 02",
+      "display_name": "2-Line Deformation 02 (Deformation #16)",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Cinematic Titles",
+        "level_2": "Deformation",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/cinematic-titles/deformation",
+        "serial": 16,
+        "locator_key": "https://misterhorse.com/category/cinematic-titles/deformation||16"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08359",
+      "source_id": 8359,
+      "pack_slug": "cinematic-titles",
+      "category_group": "motion-templates",
+      "effect_name": "2-Line Deformation 01",
+      "display_name": "2-Line Deformation 01 (Deformation #17)",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Cinematic Titles",
+        "level_2": "Deformation",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/cinematic-titles/deformation",
+        "serial": 17,
+        "locator_key": "https://misterhorse.com/category/cinematic-titles/deformation||17"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08360",
+      "source_id": 8360,
+      "pack_slug": "cinematic-titles",
+      "category_group": "motion-templates",
+      "effect_name": "1-Line Deformation 01",
+      "display_name": "1-Line Deformation 01 (Deformation #18)",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Cinematic Titles",
+        "level_2": "Deformation",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/cinematic-titles/deformation",
+        "serial": 18,
+        "locator_key": "https://misterhorse.com/category/cinematic-titles/deformation||18"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08361",
+      "source_id": 8361,
+      "pack_slug": "cinematic-titles",
+      "category_group": "motion-templates",
+      "effect_name": "3-Line Deformation 01",
+      "display_name": "3-Line Deformation 01 (Deformation #19)",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Cinematic Titles",
+        "level_2": "Deformation",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/cinematic-titles/deformation",
+        "serial": 19,
+        "locator_key": "https://misterhorse.com/category/cinematic-titles/deformation||19"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08362",
+      "source_id": 8362,
+      "pack_slug": "cinematic-titles",
+      "category_group": "motion-templates",
+      "effect_name": "2-Line Deformation 03",
+      "display_name": "2-Line Deformation 03",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Cinematic Titles",
+        "level_2": "Deformation",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/cinematic-titles/deformation",
+        "serial": 20,
+        "locator_key": "https://misterhorse.com/category/cinematic-titles/deformation||20"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08363",
+      "source_id": 8363,
+      "pack_slug": "cinematic-titles",
+      "category_group": "motion-templates",
+      "effect_name": "Lower Third Deformation 01",
+      "display_name": "Lower Third Deformation 01 (Deformation #21)",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Cinematic Titles",
+        "level_2": "Deformation",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/cinematic-titles/deformation",
+        "serial": 21,
+        "locator_key": "https://misterhorse.com/category/cinematic-titles/deformation||21"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08364",
+      "source_id": 8364,
+      "pack_slug": "cinematic-titles",
+      "category_group": "motion-templates",
+      "effect_name": "3-Line Deformation 03",
+      "display_name": "3-Line Deformation 03 (Deformation #22)",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Cinematic Titles",
+        "level_2": "Deformation",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/cinematic-titles/deformation",
+        "serial": 22,
+        "locator_key": "https://misterhorse.com/category/cinematic-titles/deformation||22"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08365",
+      "source_id": 8365,
+      "pack_slug": "cinematic-titles",
+      "category_group": "motion-templates",
+      "effect_name": "2-Line Deformation 01",
+      "display_name": "2-Line Deformation 01 (Deformation #23)",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Cinematic Titles",
+        "level_2": "Deformation",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/cinematic-titles/deformation",
+        "serial": 23,
+        "locator_key": "https://misterhorse.com/category/cinematic-titles/deformation||23"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08366",
+      "source_id": 8366,
+      "pack_slug": "cinematic-titles",
+      "category_group": "motion-templates",
+      "effect_name": "2-Line Deformation 02",
+      "display_name": "2-Line Deformation 02 (Deformation #24)",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Cinematic Titles",
+        "level_2": "Deformation",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/cinematic-titles/deformation",
+        "serial": 24,
+        "locator_key": "https://misterhorse.com/category/cinematic-titles/deformation||24"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08367",
+      "source_id": 8367,
+      "pack_slug": "cinematic-titles",
+      "category_group": "motion-templates",
+      "effect_name": "3-Line Deformation 01",
+      "display_name": "3-Line Deformation 01 (Deformation #25)",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Cinematic Titles",
+        "level_2": "Deformation",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/cinematic-titles/deformation",
+        "serial": 25,
+        "locator_key": "https://misterhorse.com/category/cinematic-titles/deformation||25"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08368",
+      "source_id": 8368,
+      "pack_slug": "cinematic-titles",
+      "category_group": "motion-templates",
+      "effect_name": "2-Line Scale Character 02",
+      "display_name": "2-Line Scale Character 02",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Cinematic Titles",
+        "level_2": "Scale Character",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/cinematic-titles/scale-character",
+        "serial": 1,
+        "locator_key": "https://misterhorse.com/category/cinematic-titles/scale-character||1"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08369",
+      "source_id": 8369,
+      "pack_slug": "cinematic-titles",
+      "category_group": "motion-templates",
+      "effect_name": "2-Line Scale Character 03",
+      "display_name": "2-Line Scale Character 03",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Cinematic Titles",
+        "level_2": "Scale Character",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/cinematic-titles/scale-character",
+        "serial": 2,
+        "locator_key": "https://misterhorse.com/category/cinematic-titles/scale-character||2"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08370",
+      "source_id": 8370,
+      "pack_slug": "cinematic-titles",
+      "category_group": "motion-templates",
+      "effect_name": "Lower Third Scale Character 01",
+      "display_name": "Lower Third Scale Character 01 (Scale Character #3)",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Cinematic Titles",
+        "level_2": "Scale Character",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/cinematic-titles/scale-character",
+        "serial": 3,
+        "locator_key": "https://misterhorse.com/category/cinematic-titles/scale-character||3"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08371",
+      "source_id": 8371,
+      "pack_slug": "cinematic-titles",
+      "category_group": "motion-templates",
+      "effect_name": "2-Line Scale Character 01",
+      "display_name": "2-Line Scale Character 01 (Scale Character #4)",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Cinematic Titles",
+        "level_2": "Scale Character",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/cinematic-titles/scale-character",
+        "serial": 4,
+        "locator_key": "https://misterhorse.com/category/cinematic-titles/scale-character||4"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08372",
+      "source_id": 8372,
+      "pack_slug": "cinematic-titles",
+      "category_group": "motion-templates",
+      "effect_name": "2-Line Scale Character 01",
+      "display_name": "2-Line Scale Character 01 (Scale Character #5)",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Cinematic Titles",
+        "level_2": "Scale Character",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/cinematic-titles/scale-character",
+        "serial": 5,
+        "locator_key": "https://misterhorse.com/category/cinematic-titles/scale-character||5"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08373",
+      "source_id": 8373,
+      "pack_slug": "cinematic-titles",
+      "category_group": "motion-templates",
+      "effect_name": "3-Line Scale Character 01",
+      "display_name": "3-Line Scale Character 01 (Scale Character #6)",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Cinematic Titles",
+        "level_2": "Scale Character",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/cinematic-titles/scale-character",
+        "serial": 6,
+        "locator_key": "https://misterhorse.com/category/cinematic-titles/scale-character||6"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08374",
+      "source_id": 8374,
+      "pack_slug": "cinematic-titles",
+      "category_group": "motion-templates",
+      "effect_name": "1-Line Scale Character 04",
+      "display_name": "1-Line Scale Character 04",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Cinematic Titles",
+        "level_2": "Scale Character",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/cinematic-titles/scale-character",
+        "serial": 7,
+        "locator_key": "https://misterhorse.com/category/cinematic-titles/scale-character||7"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08375",
+      "source_id": 8375,
+      "pack_slug": "cinematic-titles",
+      "category_group": "motion-templates",
+      "effect_name": "1-Line Scale Character 01",
+      "display_name": "1-Line Scale Character 01",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Cinematic Titles",
+        "level_2": "Scale Character",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/cinematic-titles/scale-character",
+        "serial": 8,
+        "locator_key": "https://misterhorse.com/category/cinematic-titles/scale-character||8"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08376",
+      "source_id": 8376,
+      "pack_slug": "cinematic-titles",
+      "category_group": "motion-templates",
+      "effect_name": "Lower Third Scale Character 01",
+      "display_name": "Lower Third Scale Character 01 (Scale Character #9)",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Cinematic Titles",
+        "level_2": "Scale Character",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/cinematic-titles/scale-character",
+        "serial": 9,
+        "locator_key": "https://misterhorse.com/category/cinematic-titles/scale-character||9"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08377",
+      "source_id": 8377,
+      "pack_slug": "cinematic-titles",
+      "category_group": "motion-templates",
+      "effect_name": "1-Line Scale Character 02",
+      "display_name": "1-Line Scale Character 02",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Cinematic Titles",
+        "level_2": "Scale Character",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/cinematic-titles/scale-character",
+        "serial": 10,
+        "locator_key": "https://misterhorse.com/category/cinematic-titles/scale-character||10"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08378",
+      "source_id": 8378,
+      "pack_slug": "cinematic-titles",
+      "category_group": "motion-templates",
+      "effect_name": "3-Line Scale Character 01",
+      "display_name": "3-Line Scale Character 01 (Scale Character #11)",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Cinematic Titles",
+        "level_2": "Scale Character",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/cinematic-titles/scale-character",
+        "serial": 11,
+        "locator_key": "https://misterhorse.com/category/cinematic-titles/scale-character||11"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08379",
+      "source_id": 8379,
+      "pack_slug": "cinematic-titles",
+      "category_group": "motion-templates",
+      "effect_name": "3-Line Scale Character 01",
+      "display_name": "3-Line Scale Character 01 (Scale Character #12)",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Cinematic Titles",
+        "level_2": "Scale Character",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/cinematic-titles/scale-character",
+        "serial": 12,
+        "locator_key": "https://misterhorse.com/category/cinematic-titles/scale-character||12"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08380",
+      "source_id": 8380,
+      "pack_slug": "cinematic-titles",
+      "category_group": "motion-templates",
+      "effect_name": "Lower Third Scale Character 01",
+      "display_name": "Lower Third Scale Character 01 (Scale Character #13)",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Cinematic Titles",
+        "level_2": "Scale Character",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/cinematic-titles/scale-character",
+        "serial": 13,
+        "locator_key": "https://misterhorse.com/category/cinematic-titles/scale-character||13"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08381",
+      "source_id": 8381,
+      "pack_slug": "cinematic-titles",
+      "category_group": "motion-templates",
+      "effect_name": "3-Line Scale Character 02",
+      "display_name": "3-Line Scale Character 02",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Cinematic Titles",
+        "level_2": "Scale Character",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/cinematic-titles/scale-character",
+        "serial": 14,
+        "locator_key": "https://misterhorse.com/category/cinematic-titles/scale-character||14"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08382",
+      "source_id": 8382,
+      "pack_slug": "cinematic-titles",
+      "category_group": "motion-templates",
+      "effect_name": "1-Line Scale Character 03",
+      "display_name": "1-Line Scale Character 03",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Cinematic Titles",
+        "level_2": "Scale Character",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/cinematic-titles/scale-character",
+        "serial": 15,
+        "locator_key": "https://misterhorse.com/category/cinematic-titles/scale-character||15"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08383",
+      "source_id": 8383,
+      "pack_slug": "cinematic-titles",
+      "category_group": "motion-templates",
+      "effect_name": "1-Line Scale Character 05",
+      "display_name": "1-Line Scale Character 05",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Cinematic Titles",
+        "level_2": "Scale Character",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/cinematic-titles/scale-character",
+        "serial": 16,
+        "locator_key": "https://misterhorse.com/category/cinematic-titles/scale-character||16"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08384",
+      "source_id": 8384,
+      "pack_slug": "cinematic-titles",
+      "category_group": "motion-templates",
+      "effect_name": "2-Line Scale Character 01",
+      "display_name": "2-Line Scale Character 01 (Scale Character #17)",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Cinematic Titles",
+        "level_2": "Scale Character",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/cinematic-titles/scale-character",
+        "serial": 17,
+        "locator_key": "https://misterhorse.com/category/cinematic-titles/scale-character||17"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08385",
+      "source_id": 8385,
+      "pack_slug": "cinematic-titles",
+      "category_group": "motion-templates",
+      "effect_name": "2-Line Light Mask 01",
+      "display_name": "2-Line Light Mask 01 (Light Mask #1)",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Cinematic Titles",
+        "level_2": "Light Mask",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/cinematic-titles/light-mask",
+        "serial": 1,
+        "locator_key": "https://misterhorse.com/category/cinematic-titles/light-mask||1"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08386",
+      "source_id": 8386,
+      "pack_slug": "cinematic-titles",
+      "category_group": "motion-templates",
+      "effect_name": "2-Line Light Mask 02",
+      "display_name": "2-Line Light Mask 02",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Cinematic Titles",
+        "level_2": "Light Mask",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/cinematic-titles/light-mask",
+        "serial": 2,
+        "locator_key": "https://misterhorse.com/category/cinematic-titles/light-mask||2"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08387",
+      "source_id": 8387,
+      "pack_slug": "cinematic-titles",
+      "category_group": "motion-templates",
+      "effect_name": "Lower Third Light Mask 02",
+      "display_name": "Lower Third Light Mask 02 (Light Mask #3)",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Cinematic Titles",
+        "level_2": "Light Mask",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/cinematic-titles/light-mask",
+        "serial": 3,
+        "locator_key": "https://misterhorse.com/category/cinematic-titles/light-mask||3"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08388",
+      "source_id": 8388,
+      "pack_slug": "cinematic-titles",
+      "category_group": "motion-templates",
+      "effect_name": "1-Line Light Mask 04",
+      "display_name": "1-Line Light Mask 04",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Cinematic Titles",
+        "level_2": "Light Mask",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/cinematic-titles/light-mask",
+        "serial": 4,
+        "locator_key": "https://misterhorse.com/category/cinematic-titles/light-mask||4"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08389",
+      "source_id": 8389,
+      "pack_slug": "cinematic-titles",
+      "category_group": "motion-templates",
+      "effect_name": "1-Line Light Mask 03",
+      "display_name": "1-Line Light Mask 03",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Cinematic Titles",
+        "level_2": "Light Mask",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/cinematic-titles/light-mask",
+        "serial": 5,
+        "locator_key": "https://misterhorse.com/category/cinematic-titles/light-mask||5"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08390",
+      "source_id": 8390,
+      "pack_slug": "cinematic-titles",
+      "category_group": "motion-templates",
+      "effect_name": "3-Line Light Mask 01",
+      "display_name": "3-Line Light Mask 01 (Light Mask #6)",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Cinematic Titles",
+        "level_2": "Light Mask",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/cinematic-titles/light-mask",
+        "serial": 6,
+        "locator_key": "https://misterhorse.com/category/cinematic-titles/light-mask||6"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08391",
+      "source_id": 8391,
+      "pack_slug": "cinematic-titles",
+      "category_group": "motion-templates",
+      "effect_name": "1-Line Light Mask 01",
+      "display_name": "1-Line Light Mask 01",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Cinematic Titles",
+        "level_2": "Light Mask",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/cinematic-titles/light-mask",
+        "serial": 7,
+        "locator_key": "https://misterhorse.com/category/cinematic-titles/light-mask||7"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08392",
+      "source_id": 8392,
+      "pack_slug": "cinematic-titles",
+      "category_group": "motion-templates",
+      "effect_name": "2-Line Light Mask 01",
+      "display_name": "2-Line Light Mask 01 (Light Mask #8)",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Cinematic Titles",
+        "level_2": "Light Mask",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/cinematic-titles/light-mask",
+        "serial": 8,
+        "locator_key": "https://misterhorse.com/category/cinematic-titles/light-mask||8"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08393",
+      "source_id": 8393,
+      "pack_slug": "cinematic-titles",
+      "category_group": "motion-templates",
+      "effect_name": "Lower Third Light Mask 01",
+      "display_name": "Lower Third Light Mask 01 (Light Mask #9)",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Cinematic Titles",
+        "level_2": "Light Mask",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/cinematic-titles/light-mask",
+        "serial": 9,
+        "locator_key": "https://misterhorse.com/category/cinematic-titles/light-mask||9"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08394",
+      "source_id": 8394,
+      "pack_slug": "cinematic-titles",
+      "category_group": "motion-templates",
+      "effect_name": "Lower Third Light Mask 03",
+      "display_name": "Lower Third Light Mask 03 (Light Mask #10)",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Cinematic Titles",
+        "level_2": "Light Mask",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/cinematic-titles/light-mask",
+        "serial": 10,
+        "locator_key": "https://misterhorse.com/category/cinematic-titles/light-mask||10"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08395",
+      "source_id": 8395,
+      "pack_slug": "cinematic-titles",
+      "category_group": "motion-templates",
+      "effect_name": "2-Line Light Mask 01",
+      "display_name": "2-Line Light Mask 01 (Light Mask #11)",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Cinematic Titles",
+        "level_2": "Light Mask",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/cinematic-titles/light-mask",
+        "serial": 11,
+        "locator_key": "https://misterhorse.com/category/cinematic-titles/light-mask||11"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08396",
+      "source_id": 8396,
+      "pack_slug": "cinematic-titles",
+      "category_group": "motion-templates",
+      "effect_name": "Lower Third Light Mask 01",
+      "display_name": "Lower Third Light Mask 01 (Light Mask #12)",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Cinematic Titles",
+        "level_2": "Light Mask",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/cinematic-titles/light-mask",
+        "serial": 12,
+        "locator_key": "https://misterhorse.com/category/cinematic-titles/light-mask||12"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08397",
+      "source_id": 8397,
+      "pack_slug": "cinematic-titles",
+      "category_group": "motion-templates",
+      "effect_name": "1-Line Light Mask 02",
+      "display_name": "1-Line Light Mask 02",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Cinematic Titles",
+        "level_2": "Light Mask",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/cinematic-titles/light-mask",
+        "serial": 13,
+        "locator_key": "https://misterhorse.com/category/cinematic-titles/light-mask||13"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08398",
+      "source_id": 8398,
+      "pack_slug": "cinematic-titles",
+      "category_group": "motion-templates",
+      "effect_name": "2-Line Light Mask 04",
+      "display_name": "2-Line Light Mask 04",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Cinematic Titles",
+        "level_2": "Light Mask",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/cinematic-titles/light-mask",
+        "serial": 14,
+        "locator_key": "https://misterhorse.com/category/cinematic-titles/light-mask||14"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08399",
+      "source_id": 8399,
+      "pack_slug": "cinematic-titles",
+      "category_group": "motion-templates",
+      "effect_name": "Lower Third Light Mask 03",
+      "display_name": "Lower Third Light Mask 03 (Light Mask #15)",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Cinematic Titles",
+        "level_2": "Light Mask",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/cinematic-titles/light-mask",
+        "serial": 15,
+        "locator_key": "https://misterhorse.com/category/cinematic-titles/light-mask||15"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08400",
+      "source_id": 8400,
+      "pack_slug": "cinematic-titles",
+      "category_group": "motion-templates",
+      "effect_name": "3-Line Light Mask 02",
+      "display_name": "3-Line Light Mask 02",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Cinematic Titles",
+        "level_2": "Light Mask",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/cinematic-titles/light-mask",
+        "serial": 16,
+        "locator_key": "https://misterhorse.com/category/cinematic-titles/light-mask||16"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08401",
+      "source_id": 8401,
+      "pack_slug": "cinematic-titles",
+      "category_group": "motion-templates",
+      "effect_name": "2-Line Light Mask 03",
+      "display_name": "2-Line Light Mask 03",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Cinematic Titles",
+        "level_2": "Light Mask",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/cinematic-titles/light-mask",
+        "serial": 17,
+        "locator_key": "https://misterhorse.com/category/cinematic-titles/light-mask||17"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08402",
+      "source_id": 8402,
+      "pack_slug": "cinematic-titles",
+      "category_group": "motion-templates",
+      "effect_name": "Lower Third Light Mask 02",
+      "display_name": "Lower Third Light Mask 02 (Light Mask #18)",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Cinematic Titles",
+        "level_2": "Light Mask",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/cinematic-titles/light-mask",
+        "serial": 18,
+        "locator_key": "https://misterhorse.com/category/cinematic-titles/light-mask||18"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08403",
+      "source_id": 8403,
+      "pack_slug": "cinematic-titles",
+      "category_group": "motion-templates",
+      "effect_name": "3-Line Light Mask 01",
+      "display_name": "3-Line Light Mask 01 (Light Mask #19)",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Cinematic Titles",
+        "level_2": "Light Mask",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/cinematic-titles/light-mask",
+        "serial": 19,
+        "locator_key": "https://misterhorse.com/category/cinematic-titles/light-mask||19"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08404",
+      "source_id": 8404,
+      "pack_slug": "cinematic-titles",
+      "category_group": "motion-templates",
+      "effect_name": "3-Line Light Mask 01",
+      "display_name": "3-Line Light Mask 01 (Light Mask #20)",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Cinematic Titles",
+        "level_2": "Light Mask",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/cinematic-titles/light-mask",
+        "serial": 20,
+        "locator_key": "https://misterhorse.com/category/cinematic-titles/light-mask||20"
+      },
+      "status": "unverified"
+    }
+  ]
+}

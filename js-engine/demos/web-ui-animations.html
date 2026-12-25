@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Web UI &amp; Micro-Interaction Animations — LoopEditor JS Engine</title>
+  <link rel="stylesheet" href="shared-demo.css">
+  <style>
+    .mini-stage {
+      height: 220px;
+      margin-top: 10px;
+    }
+  </style>
+</head>
+<body>
+  <header id="topbar" class="topbar"></header>
+  <main class="container">
+    <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;margin-bottom:18px;">
+      <div>
+        <h1 style="margin:0;font-size:22px;">Web UI &amp; Micro-Interaction Animations</h1>
+        <p class="muted small" style="margin:4px 0 0 0;">Social media badges, live timers/counters, shape pops, icons, hand-drawn arrows, and live illustration style switcher (Edgy / Outlined / Colorful).</p>
+      </div>
+      <div style="display:flex;gap:8px;align-items:center;">
+        <span class="small muted">Illustration Style:</span>
+        <button id="styleEdgyBtn">Edgy</button>
+        <button id="styleOutlinedBtn">Outlined</button>
+        <button id="styleColorfulBtn" class="primary">Colorful</button>
+      </div>
+    </div>
+
+    <div id="grid" class="cards-grid"></div>
+
+    <section class="card" style="margin-top:20px;">
+      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;">
+        <h2 style="margin:0;font-size:18px;">Style Comparison — Smartphone (Sheets 17 / 18 / 19)</h2>
+        <span id="styleBadge" class="badge accent">Colorful · mh_10866</span>
+      </div>
+      <div id="styleStage" class="stage" style="height:280px;margin-top:12px;"></div>
+    </section>
+  </main>
+
+  <script type="module">
+    import { engine_1_mount, configureDebug } from '../src/engine_1.js';
+    import { PILOT_CATALOG } from './pilot-data.js';
+    import { renderTopNav } from './shared-demo.js';
+
+    configureDebug({ enabled: false });
+    renderTopNav('web-ui-animations.html');
+
+    function byId(id) {
+      for (let i = 0; i < PILOT_CATALOG.items.length; i = i + 1) {
+        if (PILOT_CATALOG.items[i].catalog_id === id) {
+          return PILOT_CATALOG.items[i];
+        }
+      }
+      return PILOT_CATALOG.items[0];
+    }
+
+    const widgets = [
+      'mh_07280', 'mh_07333', 'mh_08421',
+      'mh_08435', 'mh_08469', 'mh_06233',
+      'mh_06380', 'mh_07451', 'mh_09831',
+    ];
+
+    const grid = document.getElementById('grid');
+    for (let i = 0; i < widgets.length; i = i + 1) {
+      const spec = byId(widgets[i]);
+      const card = document.createElement('section');
+      card.className = 'card';
+      const stageId = 'ui-stage-' + i;
+      card.innerHTML =
+        '<div style="display:flex;justify-content:space-between;align-items:center;gap:8px;">' +
+          '<div style="font-weight:700;font-size:14px;">' + spec.display_name + '</div>' +
+          '<span class="badge">' + spec.catalog_id + '</span>' +
+        '</div>' +
+        '<div class="stage mini-stage" id="' + stageId + '"></div>';
+      grid.appendChild(card);
+      engine_1_mount(document.getElementById(stageId), spec, { duration: spec.default_duration, loop: true });
+    }
+
+    let styleCtrl = null;
+    function showIllustration(catalogId, label) {
+      if (styleCtrl !== null) {
+        styleCtrl.destroy();
+      }
+      document.getElementById('styleBadge').textContent = label + ' · ' + catalogId;
+      styleCtrl = engine_1_mount(document.getElementById('styleStage'), byId(catalogId), { duration: 2.6, loop: true });
+    }
+
+    document.getElementById('styleEdgyBtn').addEventListener('click', function () {
+      showIllustration('mh_10173', 'Edgy');
+    });
+    document.getElementById('styleOutlinedBtn').addEventListener('click', function () {
+      showIllustration('mh_10514', 'Outlined');
+    });
+    document.getElementById('styleColorfulBtn').addEventListener('click', function () {
+      showIllustration('mh_10866', 'Colorful');
+    });
+
+    showIllustration('mh_10866', 'Colorful');
+  </script>
+</body>
+</html>

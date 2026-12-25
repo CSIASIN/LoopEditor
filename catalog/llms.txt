@@ -1,0 +1,12 @@
+# LoopEditor Canonical Effect Catalog
+
+> Shared 19-pack, 11,127-item canonical catalog (MIT schema and original procedural pilot specs) powering `js-engine`, `ae-plugin`, and LoopEditor.
+
+## Files
+
+- [Master Index](base/master-index.json): counts, ID ranges, and 3-group summary for all 19 packs
+- [Canonical Schema v2.0](schemas/effect.schema.json): full field definitions, allowed values, and 3D backface rules
+- [Pilot Catalog (108 items)](pilot/pilot-effects.json): horizontal slice covering all 19 packs with unique specs
+- [Coverage Report](COVERAGE.md): generated audit report from `npm run verify:catalog`
+- [Verification Ledger](verification-ledger.json): per-item visual verification statuses
+- [README](README.md): build pipeline, naming rules, and directory map

@@ -23,6 +23,8 @@
     "test": "node --test test/*.test.js",
     "assets": "node scripts/make-assets.js",
     "verify": "node scripts/verify_1.js",
+    "build:catalog": "python3 catalog/scripts/build_base_1.py && node catalog/scripts/build_pilot_2.js",
+    "verify:catalog": "node catalog/scripts/audit_catalog_1.js",
     "demo": "node bin/vforge.js render templates/02-text-bg-image.json --profile draft-480p-fast --out out/demo.mp4"
   },
   "optionalDependencies": {

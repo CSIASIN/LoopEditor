@@ -1,0 +1,15 @@
+{
+  "name": "loopeditor-js-engine",
+  "version": "0.1.0",
+  "description": "Standalone zero-dependency JS/SVG animation engine and interactive verification demos for LoopEditor effects.",
+  "license": "MIT",
+  "type": "module",
+  "main": "src/engine_1.js",
+  "engines": {
+    "node": ">=18.3"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "serve": "node scripts/serve_1.js"
+  }
+}

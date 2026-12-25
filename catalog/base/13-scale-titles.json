@@ -1,0 +1,4245 @@
+{
+  "schemaVersion": "2.0",
+  "packIndex": 13,
+  "packSlug": "scale-titles",
+  "sheetName": "scale-titles",
+  "categoryLabel": "Scale Titles",
+  "categoryGroup": "motion-templates",
+  "totalItems": 184,
+  "minSourceId": 8491,
+  "maxSourceId": 8674,
+  "items": [
+    {
+      "catalog_id": "mh_08491",
+      "source_id": 8491,
+      "pack_slug": "scale-titles",
+      "category_group": "motion-templates",
+      "effect_name": "1-Line Title 1 Linear",
+      "display_name": "1-Line Title 1 Linear (Push / 1-Line)",
+      "variant_tag": "linear",
+      "hierarchy": {
+        "level_1": "Scale Titles",
+        "level_2": "Push",
+        "level_3": "1-Line",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/scale-titles/push/1-line",
+        "serial": 1,
+        "locator_key": "https://misterhorse.com/category/scale-titles/push/1-line||1"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08492",
+      "source_id": 8492,
+      "pack_slug": "scale-titles",
+      "category_group": "motion-templates",
+      "effect_name": "1-Line Title 1 Ease",
+      "display_name": "1-Line Title 1 Ease (Push / 1-Line)",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Scale Titles",
+        "level_2": "Push",
+        "level_3": "1-Line",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/scale-titles/push/1-line",
+        "serial": 2,
+        "locator_key": "https://misterhorse.com/category/scale-titles/push/1-line||2"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08493",
+      "source_id": 8493,
+      "pack_slug": "scale-titles",
+      "category_group": "motion-templates",
+      "effect_name": "1-Line Title 1 Popup",
+      "display_name": "1-Line Title 1 Popup (Push / 1-Line)",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Scale Titles",
+        "level_2": "Push",
+        "level_3": "1-Line",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/scale-titles/push/1-line",
+        "serial": 3,
+        "locator_key": "https://misterhorse.com/category/scale-titles/push/1-line||3"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08494",
+      "source_id": 8494,
+      "pack_slug": "scale-titles",
+      "category_group": "motion-templates",
+      "effect_name": "1-Line Title 1 Overshoot",
+      "display_name": "1-Line Title 1 Overshoot (Push / 1-Line)",
+      "variant_tag": "overshoot",
+      "hierarchy": {
+        "level_1": "Scale Titles",
+        "level_2": "Push",
+        "level_3": "1-Line",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/scale-titles/push/1-line",
+        "serial": 4,
+        "locator_key": "https://misterhorse.com/category/scale-titles/push/1-line||4"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08495",
+      "source_id": 8495,
+      "pack_slug": "scale-titles",
+      "category_group": "motion-templates",
+      "effect_name": "2-Line Title 1 Linear",
+      "display_name": "2-Line Title 1 Linear (Push / 2-Line)",
+      "variant_tag": "linear",
+      "hierarchy": {
+        "level_1": "Scale Titles",
+        "level_2": "Push",
+        "level_3": "2-Line",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/scale-titles/push/2-line",
+        "serial": 1,
+        "locator_key": "https://misterhorse.com/category/scale-titles/push/2-line||1"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08496",
+      "source_id": 8496,
+      "pack_slug": "scale-titles",
+      "category_group": "motion-templates",
+      "effect_name": "2-Line Title 1 Ease",
+      "display_name": "2-Line Title 1 Ease (Push / 2-Line)",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Scale Titles",
+        "level_2": "Push",
+        "level_3": "2-Line",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/scale-titles/push/2-line",
+        "serial": 2,
+        "locator_key": "https://misterhorse.com/category/scale-titles/push/2-line||2"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08497",
+      "source_id": 8497,
+      "pack_slug": "scale-titles",
+      "category_group": "motion-templates",
+      "effect_name": "2-Line Title 1 Popup",
+      "display_name": "2-Line Title 1 Popup (Push / 2-Line)",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Scale Titles",
+        "level_2": "Push",
+        "level_3": "2-Line",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/scale-titles/push/2-line",
+        "serial": 3,
+        "locator_key": "https://misterhorse.com/category/scale-titles/push/2-line||3"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08498",
+      "source_id": 8498,
+      "pack_slug": "scale-titles",
+      "category_group": "motion-templates",
+      "effect_name": "2-Line Title 1 Overshoot",
+      "display_name": "2-Line Title 1 Overshoot (Push / 2-Line)",
+      "variant_tag": "overshoot",
+      "hierarchy": {
+        "level_1": "Scale Titles",
+        "level_2": "Push",
+        "level_3": "2-Line",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/scale-titles/push/2-line",
+        "serial": 4,
+        "locator_key": "https://misterhorse.com/category/scale-titles/push/2-line||4"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08499",
+      "source_id": 8499,
+      "pack_slug": "scale-titles",
+      "category_group": "motion-templates",
+      "effect_name": "2-Line Title 2 Linear",
+      "display_name": "2-Line Title 2 Linear (Push / 2-Line)",
+      "variant_tag": "linear",
+      "hierarchy": {
+        "level_1": "Scale Titles",
+        "level_2": "Push",
+        "level_3": "2-Line",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/scale-titles/push/2-line",
+        "serial": 5,
+        "locator_key": "https://misterhorse.com/category/scale-titles/push/2-line||5"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08500",
+      "source_id": 8500,
+      "pack_slug": "scale-titles",
+      "category_group": "motion-templates",
+      "effect_name": "2-Line Title 2 Ease",
+      "display_name": "2-Line Title 2 Ease (Push / 2-Line)",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Scale Titles",
+        "level_2": "Push",
+        "level_3": "2-Line",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/scale-titles/push/2-line",
+        "serial": 6,
+        "locator_key": "https://misterhorse.com/category/scale-titles/push/2-line||6"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08501",
+      "source_id": 8501,
+      "pack_slug": "scale-titles",
+      "category_group": "motion-templates",
+      "effect_name": "2-Line Title 2 Popup",
+      "display_name": "2-Line Title 2 Popup (Push / 2-Line)",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Scale Titles",
+        "level_2": "Push",
+        "level_3": "2-Line",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/scale-titles/push/2-line",
+        "serial": 7,
+        "locator_key": "https://misterhorse.com/category/scale-titles/push/2-line||7"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08502",
+      "source_id": 8502,
+      "pack_slug": "scale-titles",
+      "category_group": "motion-templates",
+      "effect_name": "2-Line Title 2 Overshoot",
+      "display_name": "2-Line Title 2 Overshoot (Push / 2-Line)",
+      "variant_tag": "overshoot",
+      "hierarchy": {
+        "level_1": "Scale Titles",
+        "level_2": "Push",
+        "level_3": "2-Line",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/scale-titles/push/2-line",
+        "serial": 8,
+        "locator_key": "https://misterhorse.com/category/scale-titles/push/2-line||8"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08503",
+      "source_id": 8503,
+      "pack_slug": "scale-titles",
+      "category_group": "motion-templates",
+      "effect_name": "2-Line Title 3 Linear",
+      "display_name": "2-Line Title 3 Linear (Push / 2-Line)",
+      "variant_tag": "linear",
+      "hierarchy": {
+        "level_1": "Scale Titles",
+        "level_2": "Push",
+        "level_3": "2-Line",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/scale-titles/push/2-line",
+        "serial": 9,
+        "locator_key": "https://misterhorse.com/category/scale-titles/push/2-line||9"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08504",
+      "source_id": 8504,
+      "pack_slug": "scale-titles",
+      "category_group": "motion-templates",
+      "effect_name": "2-Line Title 4 Popup",
+      "display_name": "2-Line Title 4 Popup (Push / 2-Line)",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Scale Titles",
+        "level_2": "Push",
+        "level_3": "2-Line",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/scale-titles/push/2-line",
+        "serial": 10,
+        "locator_key": "https://misterhorse.com/category/scale-titles/push/2-line||10"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08505",
+      "source_id": 8505,
+      "pack_slug": "scale-titles",
+      "category_group": "motion-templates",
+      "effect_name": "2-Line Title 4 Linear",
+      "display_name": "2-Line Title 4 Linear (Push / 2-Line)",
+      "variant_tag": "linear",
+      "hierarchy": {
+        "level_1": "Scale Titles",
+        "level_2": "Push",
+        "level_3": "2-Line",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/scale-titles/push/2-line",
+        "serial": 11,
+        "locator_key": "https://misterhorse.com/category/scale-titles/push/2-line||11"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08506",
+      "source_id": 8506,
+      "pack_slug": "scale-titles",
+      "category_group": "motion-templates",
+      "effect_name": "2-Line Title 4 Overshoot",
+      "display_name": "2-Line Title 4 Overshoot (Push / 2-Line)",
+      "variant_tag": "overshoot",
+      "hierarchy": {
+        "level_1": "Scale Titles",
+        "level_2": "Push",
+        "level_3": "2-Line",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/scale-titles/push/2-line",
+        "serial": 12,
+        "locator_key": "https://misterhorse.com/category/scale-titles/push/2-line||12"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08507",
+      "source_id": 8507,
+      "pack_slug": "scale-titles",
+      "category_group": "motion-templates",
+      "effect_name": "2-Line Title 3 Popup",
+      "display_name": "2-Line Title 3 Popup (Push / 2-Line)",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Scale Titles",
+        "level_2": "Push",
+        "level_3": "2-Line",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/scale-titles/push/2-line",
+        "serial": 13,
+        "locator_key": "https://misterhorse.com/category/scale-titles/push/2-line||13"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08508",
+      "source_id": 8508,
+      "pack_slug": "scale-titles",
+      "category_group": "motion-templates",
+      "effect_name": "2-Line Title 4 Ease",
+      "display_name": "2-Line Title 4 Ease (Push / 2-Line)",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Scale Titles",
+        "level_2": "Push",
+        "level_3": "2-Line",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/scale-titles/push/2-line",
+        "serial": 14,
+        "locator_key": "https://misterhorse.com/category/scale-titles/push/2-line||14"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08509",
+      "source_id": 8509,
+      "pack_slug": "scale-titles",
+      "category_group": "motion-templates",
+      "effect_name": "2-Line Title 3 Ease",
+      "display_name": "2-Line Title 3 Ease (Push / 2-Line)",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Scale Titles",
+        "level_2": "Push",
+        "level_3": "2-Line",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/scale-titles/push/2-line",
+        "serial": 15,
+        "locator_key": "https://misterhorse.com/category/scale-titles/push/2-line||15"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08510",
+      "source_id": 8510,
+      "pack_slug": "scale-titles",
+      "category_group": "motion-templates",
+      "effect_name": "2-Line Title 3 Overshoot",
+      "display_name": "2-Line Title 3 Overshoot (Push / 2-Line)",
+      "variant_tag": "overshoot",
+      "hierarchy": {
+        "level_1": "Scale Titles",
+        "level_2": "Push",
+        "level_3": "2-Line",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/scale-titles/push/2-line",
+        "serial": 16,
+        "locator_key": "https://misterhorse.com/category/scale-titles/push/2-line||16"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08511",
+      "source_id": 8511,
+      "pack_slug": "scale-titles",
+      "category_group": "motion-templates",
+      "effect_name": "3-Line Title 1 Linear",
+      "display_name": "3-Line Title 1 Linear (Push / 3-Line)",
+      "variant_tag": "linear",
+      "hierarchy": {
+        "level_1": "Scale Titles",
+        "level_2": "Push",
+        "level_3": "3-Line",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/scale-titles/push/3-line",
+        "serial": 1,
+        "locator_key": "https://misterhorse.com/category/scale-titles/push/3-line||1"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08512",
+      "source_id": 8512,
+      "pack_slug": "scale-titles",
+      "category_group": "motion-templates",
+      "effect_name": "3-Line Title 1 Ease",
+      "display_name": "3-Line Title 1 Ease (Push / 3-Line)",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Scale Titles",
+        "level_2": "Push",
+        "level_3": "3-Line",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/scale-titles/push/3-line",
+        "serial": 2,
+        "locator_key": "https://misterhorse.com/category/scale-titles/push/3-line||2"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08513",
+      "source_id": 8513,
+      "pack_slug": "scale-titles",
+      "category_group": "motion-templates",
+      "effect_name": "3-Line Title 1 Popup",
+      "display_name": "3-Line Title 1 Popup (Push / 3-Line)",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Scale Titles",
+        "level_2": "Push",
+        "level_3": "3-Line",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/scale-titles/push/3-line",
+        "serial": 3,
+        "locator_key": "https://misterhorse.com/category/scale-titles/push/3-line||3"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08514",
+      "source_id": 8514,
+      "pack_slug": "scale-titles",
+      "category_group": "motion-templates",
+      "effect_name": "3-Line Title 1 Overshoot",
+      "display_name": "3-Line Title 1 Overshoot (Push / 3-Line)",
+      "variant_tag": "overshoot",
+      "hierarchy": {
+        "level_1": "Scale Titles",
+        "level_2": "Push",
+        "level_3": "3-Line",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/scale-titles/push/3-line",
+        "serial": 4,
+        "locator_key": "https://misterhorse.com/category/scale-titles/push/3-line||4"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08515",
+      "source_id": 8515,
+      "pack_slug": "scale-titles",
+      "category_group": "motion-templates",
+      "effect_name": "3-Line Title 2 Linear",
+      "display_name": "3-Line Title 2 Linear (Push / 3-Line)",
+      "variant_tag": "linear",
+      "hierarchy": {
+        "level_1": "Scale Titles",
+        "level_2": "Push",
+        "level_3": "3-Line",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/scale-titles/push/3-line",
+        "serial": 5,
+        "locator_key": "https://misterhorse.com/category/scale-titles/push/3-line||5"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08516",
+      "source_id": 8516,
+      "pack_slug": "scale-titles",
+      "category_group": "motion-templates",
+      "effect_name": "3-Line Title 2 Ease",
+      "display_name": "3-Line Title 2 Ease (Push / 3-Line)",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Scale Titles",
+        "level_2": "Push",
+        "level_3": "3-Line",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/scale-titles/push/3-line",
+        "serial": 6,
+        "locator_key": "https://misterhorse.com/category/scale-titles/push/3-line||6"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08517",
+      "source_id": 8517,
+      "pack_slug": "scale-titles",
+      "category_group": "motion-templates",
+      "effect_name": "3-Line Title 2 Popup",
+      "display_name": "3-Line Title 2 Popup (Push / 3-Line)",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Scale Titles",
+        "level_2": "Push",
+        "level_3": "3-Line",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/scale-titles/push/3-line",
+        "serial": 7,
+        "locator_key": "https://misterhorse.com/category/scale-titles/push/3-line||7"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08518",
+      "source_id": 8518,
+      "pack_slug": "scale-titles",
+      "category_group": "motion-templates",
+      "effect_name": "3-Line Title 2 Overshoot",
+      "display_name": "3-Line Title 2 Overshoot (Push / 3-Line)",
+      "variant_tag": "overshoot",
+      "hierarchy": {
+        "level_1": "Scale Titles",
+        "level_2": "Push",
+        "level_3": "3-Line",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/scale-titles/push/3-line",
+        "serial": 8,
+        "locator_key": "https://misterhorse.com/category/scale-titles/push/3-line||8"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08519",
+      "source_id": 8519,
+      "pack_slug": "scale-titles",
+      "category_group": "motion-templates",
+      "effect_name": "3-Line Title 3 Linear",
+      "display_name": "3-Line Title 3 Linear (Push / 3-Line)",
+      "variant_tag": "linear",
+      "hierarchy": {
+        "level_1": "Scale Titles",
+        "level_2": "Push",
+        "level_3": "3-Line",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/scale-titles/push/3-line",
+        "serial": 9,
+        "locator_key": "https://misterhorse.com/category/scale-titles/push/3-line||9"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08520",
+      "source_id": 8520,
+      "pack_slug": "scale-titles",
+      "category_group": "motion-templates",
+      "effect_name": "3-Line Title 4 Popup",
+      "display_name": "3-Line Title 4 Popup (Push / 3-Line)",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Scale Titles",
+        "level_2": "Push",
+        "level_3": "3-Line",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/scale-titles/push/3-line",
+        "serial": 10,
+        "locator_key": "https://misterhorse.com/category/scale-titles/push/3-line||10"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08521",
+      "source_id": 8521,
+      "pack_slug": "scale-titles",
+      "category_group": "motion-templates",
+      "effect_name": "3-Line Title 3 Overshoot",
+      "display_name": "3-Line Title 3 Overshoot (Push / 3-Line)",
+      "variant_tag": "overshoot",
+      "hierarchy": {
+        "level_1": "Scale Titles",
+        "level_2": "Push",
+        "level_3": "3-Line",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/scale-titles/push/3-line",
+        "serial": 11,
+        "locator_key": "https://misterhorse.com/category/scale-titles/push/3-line||11"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08522",
+      "source_id": 8522,
+      "pack_slug": "scale-titles",
+      "category_group": "motion-templates",
+      "effect_name": "3-Line Title 4 Linear",
+      "display_name": "3-Line Title 4 Linear (Push / 3-Line)",
+      "variant_tag": "linear",
+      "hierarchy": {
+        "level_1": "Scale Titles",
+        "level_2": "Push",
+        "level_3": "3-Line",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/scale-titles/push/3-line",
+        "serial": 12,
+        "locator_key": "https://misterhorse.com/category/scale-titles/push/3-line||12"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08523",
+      "source_id": 8523,
+      "pack_slug": "scale-titles",
+      "category_group": "motion-templates",
+      "effect_name": "3-Line Title 4 Ease",
+      "display_name": "3-Line Title 4 Ease (Push / 3-Line)",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Scale Titles",
+        "level_2": "Push",
+        "level_3": "3-Line",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/scale-titles/push/3-line",
+        "serial": 13,
+        "locator_key": "https://misterhorse.com/category/scale-titles/push/3-line||13"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08524",
+      "source_id": 8524,
+      "pack_slug": "scale-titles",
+      "category_group": "motion-templates",
+      "effect_name": "3-Line Title 3 Ease",
+      "display_name": "3-Line Title 3 Ease (Push / 3-Line)",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Scale Titles",
+        "level_2": "Push",
+        "level_3": "3-Line",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/scale-titles/push/3-line",
+        "serial": 14,
+        "locator_key": "https://misterhorse.com/category/scale-titles/push/3-line||14"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08525",
+      "source_id": 8525,
+      "pack_slug": "scale-titles",
+      "category_group": "motion-templates",
+      "effect_name": "3-Line Title 4 Overshoot",
+      "display_name": "3-Line Title 4 Overshoot (Push / 3-Line)",
+      "variant_tag": "overshoot",
+      "hierarchy": {
+        "level_1": "Scale Titles",
+        "level_2": "Push",
+        "level_3": "3-Line",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/scale-titles/push/3-line",
+        "serial": 15,
+        "locator_key": "https://misterhorse.com/category/scale-titles/push/3-line||15"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08526",
+      "source_id": 8526,
+      "pack_slug": "scale-titles",
+      "category_group": "motion-templates",
+      "effect_name": "3-Line Title 3 Popup",
+      "display_name": "3-Line Title 3 Popup (Push / 3-Line)",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Scale Titles",
+        "level_2": "Push",
+        "level_3": "3-Line",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/scale-titles/push/3-line",
+        "serial": 16,
+        "locator_key": "https://misterhorse.com/category/scale-titles/push/3-line||16"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08527",
+      "source_id": 8527,
+      "pack_slug": "scale-titles",
+      "category_group": "motion-templates",
+      "effect_name": "Long Text Title 1 Linear",
+      "display_name": "Long Text Title 1 Linear (Push / Long Text)",
+      "variant_tag": "linear",
+      "hierarchy": {
+        "level_1": "Scale Titles",
+        "level_2": "Push",
+        "level_3": "Long Text",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/scale-titles/push/long-text",
+        "serial": 1,
+        "locator_key": "https://misterhorse.com/category/scale-titles/push/long-text||1"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08528",
+      "source_id": 8528,
+      "pack_slug": "scale-titles",
+      "category_group": "motion-templates",
+      "effect_name": "Long Text Title 1 Ease",
+      "display_name": "Long Text Title 1 Ease (Push / Long Text)",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Scale Titles",
+        "level_2": "Push",
+        "level_3": "Long Text",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/scale-titles/push/long-text",
+        "serial": 2,
+        "locator_key": "https://misterhorse.com/category/scale-titles/push/long-text||2"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08529",
+      "source_id": 8529,
+      "pack_slug": "scale-titles",
+      "category_group": "motion-templates",
+      "effect_name": "Long Text Title 1 Popup",
+      "display_name": "Long Text Title 1 Popup (Push / Long Text)",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Scale Titles",
+        "level_2": "Push",
+        "level_3": "Long Text",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/scale-titles/push/long-text",
+        "serial": 3,
+        "locator_key": "https://misterhorse.com/category/scale-titles/push/long-text||3"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08530",
+      "source_id": 8530,
+      "pack_slug": "scale-titles",
+      "category_group": "motion-templates",
+      "effect_name": "Long Text Title 1 Overshoot",
+      "display_name": "Long Text Title 1 Overshoot (Push / Long Text)",
+      "variant_tag": "overshoot",
+      "hierarchy": {
+        "level_1": "Scale Titles",
+        "level_2": "Push",
+        "level_3": "Long Text",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/scale-titles/push/long-text",
+        "serial": 4,
+        "locator_key": "https://misterhorse.com/category/scale-titles/push/long-text||4"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08531",
+      "source_id": 8531,
+      "pack_slug": "scale-titles",
+      "category_group": "motion-templates",
+      "effect_name": "Long Text Title 2 Linear",
+      "display_name": "Long Text Title 2 Linear (Push / Long Text)",
+      "variant_tag": "linear",
+      "hierarchy": {
+        "level_1": "Scale Titles",
+        "level_2": "Push",
+        "level_3": "Long Text",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/scale-titles/push/long-text",
+        "serial": 5,
+        "locator_key": "https://misterhorse.com/category/scale-titles/push/long-text||5"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08532",
+      "source_id": 8532,
+      "pack_slug": "scale-titles",
+      "category_group": "motion-templates",
+      "effect_name": "Long Text Title 2 Ease",
+      "display_name": "Long Text Title 2 Ease (Push / Long Text)",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Scale Titles",
+        "level_2": "Push",
+        "level_3": "Long Text",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/scale-titles/push/long-text",
+        "serial": 6,
+        "locator_key": "https://misterhorse.com/category/scale-titles/push/long-text||6"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08533",
+      "source_id": 8533,
+      "pack_slug": "scale-titles",
+      "category_group": "motion-templates",
+      "effect_name": "Long Text Title 2 Popup",
+      "display_name": "Long Text Title 2 Popup (Push / Long Text)",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Scale Titles",
+        "level_2": "Push",
+        "level_3": "Long Text",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/scale-titles/push/long-text",
+        "serial": 7,
+        "locator_key": "https://misterhorse.com/category/scale-titles/push/long-text||7"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08534",
+      "source_id": 8534,
+      "pack_slug": "scale-titles",
+      "category_group": "motion-templates",
+      "effect_name": "Long Text Title 2 Overshoot",
+      "display_name": "Long Text Title 2 Overshoot (Push / Long Text)",
+      "variant_tag": "overshoot",
+      "hierarchy": {
+        "level_1": "Scale Titles",
+        "level_2": "Push",
+        "level_3": "Long Text",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/scale-titles/push/long-text",
+        "serial": 8,
+        "locator_key": "https://misterhorse.com/category/scale-titles/push/long-text||8"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08535",
+      "source_id": 8535,
+      "pack_slug": "scale-titles",
+      "category_group": "motion-templates",
+      "effect_name": "Placeholder Icon 1-Line Title Overshoot",
+      "display_name": "Placeholder Icon 1-Line Title Overshoot (Push / Placeholder)",
+      "variant_tag": "overshoot",
+      "hierarchy": {
+        "level_1": "Scale Titles",
+        "level_2": "Push",
+        "level_3": "Placeholder",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/scale-titles/push/placeholder",
+        "serial": 1,
+        "locator_key": "https://misterhorse.com/category/scale-titles/push/placeholder||1"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08536",
+      "source_id": 8536,
+      "pack_slug": "scale-titles",
+      "category_group": "motion-templates",
+      "effect_name": "Placeholder Icon 2-Line Title Linear",
+      "display_name": "Placeholder Icon 2-Line Title Linear (Push / Placeholder)",
+      "variant_tag": "linear",
+      "hierarchy": {
+        "level_1": "Scale Titles",
+        "level_2": "Push",
+        "level_3": "Placeholder",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/scale-titles/push/placeholder",
+        "serial": 2,
+        "locator_key": "https://misterhorse.com/category/scale-titles/push/placeholder||2"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08537",
+      "source_id": 8537,
+      "pack_slug": "scale-titles",
+      "category_group": "motion-templates",
+      "effect_name": "Placeholder Icon Standalone Title Linear",
+      "display_name": "Placeholder Icon Standalone Title Linear (Push / Placeholder)",
+      "variant_tag": "linear",
+      "hierarchy": {
+        "level_1": "Scale Titles",
+        "level_2": "Push",
+        "level_3": "Placeholder",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/scale-titles/push/placeholder",
+        "serial": 3,
+        "locator_key": "https://misterhorse.com/category/scale-titles/push/placeholder||3"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08538",
+      "source_id": 8538,
+      "pack_slug": "scale-titles",
+      "category_group": "motion-templates",
+      "effect_name": "Placeholder Icon 2-Line Title Overshoot",
+      "display_name": "Placeholder Icon 2-Line Title Overshoot (Push / Placeholder)",
+      "variant_tag": "overshoot",
+      "hierarchy": {
+        "level_1": "Scale Titles",
+        "level_2": "Push",
+        "level_3": "Placeholder",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/scale-titles/push/placeholder",
+        "serial": 4,
+        "locator_key": "https://misterhorse.com/category/scale-titles/push/placeholder||4"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08539",
+      "source_id": 8539,
+      "pack_slug": "scale-titles",
+      "category_group": "motion-templates",
+      "effect_name": "Placeholder Icon 1-Line Title Linear",
+      "display_name": "Placeholder Icon 1-Line Title Linear (Push / Placeholder)",
+      "variant_tag": "linear",
+      "hierarchy": {
+        "level_1": "Scale Titles",
+        "level_2": "Push",
+        "level_3": "Placeholder",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/scale-titles/push/placeholder",
+        "serial": 5,
+        "locator_key": "https://misterhorse.com/category/scale-titles/push/placeholder||5"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08540",
+      "source_id": 8540,
+      "pack_slug": "scale-titles",
+      "category_group": "motion-templates",
+      "effect_name": "Placeholder Icon 2-Line Title Ease",
+      "display_name": "Placeholder Icon 2-Line Title Ease (Push / Placeholder)",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Scale Titles",
+        "level_2": "Push",
+        "level_3": "Placeholder",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/scale-titles/push/placeholder",
+        "serial": 6,
+        "locator_key": "https://misterhorse.com/category/scale-titles/push/placeholder||6"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08541",
+      "source_id": 8541,
+      "pack_slug": "scale-titles",
+      "category_group": "motion-templates",
+      "effect_name": "Placeholder Icon 1-Line Title Ease",
+      "display_name": "Placeholder Icon 1-Line Title Ease (Push / Placeholder)",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Scale Titles",
+        "level_2": "Push",
+        "level_3": "Placeholder",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/scale-titles/push/placeholder",
+        "serial": 7,
+        "locator_key": "https://misterhorse.com/category/scale-titles/push/placeholder||7"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08542",
+      "source_id": 8542,
+      "pack_slug": "scale-titles",
+      "category_group": "motion-templates",
+      "effect_name": "Placeholder Icon 1-Line Title Popup",
+      "display_name": "Placeholder Icon 1-Line Title Popup (Push / Placeholder)",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Scale Titles",
+        "level_2": "Push",
+        "level_3": "Placeholder",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/scale-titles/push/placeholder",
+        "serial": 8,
+        "locator_key": "https://misterhorse.com/category/scale-titles/push/placeholder||8"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08543",
+      "source_id": 8543,
+      "pack_slug": "scale-titles",
+      "category_group": "motion-templates",
+      "effect_name": "Placeholder Icon 2-Line Title Popup",
+      "display_name": "Placeholder Icon 2-Line Title Popup (Push / Placeholder)",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Scale Titles",
+        "level_2": "Push",
+        "level_3": "Placeholder",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/scale-titles/push/placeholder",
+        "serial": 9,
+        "locator_key": "https://misterhorse.com/category/scale-titles/push/placeholder||9"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08544",
+      "source_id": 8544,
+      "pack_slug": "scale-titles",
+      "category_group": "motion-templates",
+      "effect_name": "Placeholder Media 1-Line Title Popup",
+      "display_name": "Placeholder Media 1-Line Title Popup (Push / Placeholder)",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Scale Titles",
+        "level_2": "Push",
+        "level_3": "Placeholder",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/scale-titles/push/placeholder",
+        "serial": 10,
+        "locator_key": "https://misterhorse.com/category/scale-titles/push/placeholder||10"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08545",
+      "source_id": 8545,
+      "pack_slug": "scale-titles",
+      "category_group": "motion-templates",
+      "effect_name": "Placeholder Icon Standalone Title Ease",
+      "display_name": "Placeholder Icon Standalone Title Ease (Push / Placeholder)",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Scale Titles",
+        "level_2": "Push",
+        "level_3": "Placeholder",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/scale-titles/push/placeholder",
+        "serial": 11,
+        "locator_key": "https://misterhorse.com/category/scale-titles/push/placeholder||11"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08546",
+      "source_id": 8546,
+      "pack_slug": "scale-titles",
+      "category_group": "motion-templates",
+      "effect_name": "Placeholder Media 1-Line Title Linear",
+      "display_name": "Placeholder Media 1-Line Title Linear (Push / Placeholder)",
+      "variant_tag": "linear",
+      "hierarchy": {
+        "level_1": "Scale Titles",
+        "level_2": "Push",
+        "level_3": "Placeholder",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/scale-titles/push/placeholder",
+        "serial": 12,
+        "locator_key": "https://misterhorse.com/category/scale-titles/push/placeholder||12"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08547",
+      "source_id": 8547,
+      "pack_slug": "scale-titles",
+      "category_group": "motion-templates",
+      "effect_name": "Placeholder Icon Standalone Title Popup",
+      "display_name": "Placeholder Icon Standalone Title Popup (Push / Placeholder)",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Scale Titles",
+        "level_2": "Push",
+        "level_3": "Placeholder",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/scale-titles/push/placeholder",
+        "serial": 13,
+        "locator_key": "https://misterhorse.com/category/scale-titles/push/placeholder||13"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08548",
+      "source_id": 8548,
+      "pack_slug": "scale-titles",
+      "category_group": "motion-templates",
+      "effect_name": "Placeholder Media 1-Line Title Ease",
+      "display_name": "Placeholder Media 1-Line Title Ease (Push / Placeholder)",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Scale Titles",
+        "level_2": "Push",
+        "level_3": "Placeholder",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/scale-titles/push/placeholder",
+        "serial": 14,
+        "locator_key": "https://misterhorse.com/category/scale-titles/push/placeholder||14"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08549",
+      "source_id": 8549,
+      "pack_slug": "scale-titles",
+      "category_group": "motion-templates",
+      "effect_name": "Placeholder Media 2-Line Title Ease",
+      "display_name": "Placeholder Media 2-Line Title Ease (Push / Placeholder)",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Scale Titles",
+        "level_2": "Push",
+        "level_3": "Placeholder",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/scale-titles/push/placeholder",
+        "serial": 15,
+        "locator_key": "https://misterhorse.com/category/scale-titles/push/placeholder||15"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08550",
+      "source_id": 8550,
+      "pack_slug": "scale-titles",
+      "category_group": "motion-templates",
+      "effect_name": "Placeholder Media 1-Line Title Overshoot",
+      "display_name": "Placeholder Media 1-Line Title Overshoot (Push / Placeholder)",
+      "variant_tag": "overshoot",
+      "hierarchy": {
+        "level_1": "Scale Titles",
+        "level_2": "Push",
+        "level_3": "Placeholder",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/scale-titles/push/placeholder",
+        "serial": 16,
+        "locator_key": "https://misterhorse.com/category/scale-titles/push/placeholder||16"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08551",
+      "source_id": 8551,
+      "pack_slug": "scale-titles",
+      "category_group": "motion-templates",
+      "effect_name": "Placeholder Icon Standalone Title Overshoot",
+      "display_name": "Placeholder Icon Standalone Title Overshoot (Push / Placeholder)",
+      "variant_tag": "overshoot",
+      "hierarchy": {
+        "level_1": "Scale Titles",
+        "level_2": "Push",
+        "level_3": "Placeholder",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/scale-titles/push/placeholder",
+        "serial": 17,
+        "locator_key": "https://misterhorse.com/category/scale-titles/push/placeholder||17"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08552",
+      "source_id": 8552,
+      "pack_slug": "scale-titles",
+      "category_group": "motion-templates",
+      "effect_name": "Placeholder Media 2-Line Title Linear",
+      "display_name": "Placeholder Media 2-Line Title Linear (Push / Placeholder)",
+      "variant_tag": "linear",
+      "hierarchy": {
+        "level_1": "Scale Titles",
+        "level_2": "Push",
+        "level_3": "Placeholder",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/scale-titles/push/placeholder",
+        "serial": 18,
+        "locator_key": "https://misterhorse.com/category/scale-titles/push/placeholder||18"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08553",
+      "source_id": 8553,
+      "pack_slug": "scale-titles",
+      "category_group": "motion-templates",
+      "effect_name": "Placeholder Media Standalone Title Linear",
+      "display_name": "Placeholder Media Standalone Title Linear (Push / Placeholder)",
+      "variant_tag": "linear",
+      "hierarchy": {
+        "level_1": "Scale Titles",
+        "level_2": "Push",
+        "level_3": "Placeholder",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/scale-titles/push/placeholder",
+        "serial": 19,
+        "locator_key": "https://misterhorse.com/category/scale-titles/push/placeholder||19"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08554",
+      "source_id": 8554,
+      "pack_slug": "scale-titles",
+      "category_group": "motion-templates",
+      "effect_name": "Placeholder Media Standalone Title Overshoot",
+      "display_name": "Placeholder Media Standalone Title Overshoot (Push / Placeholder)",
+      "variant_tag": "overshoot",
+      "hierarchy": {
+        "level_1": "Scale Titles",
+        "level_2": "Push",
+        "level_3": "Placeholder",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/scale-titles/push/placeholder",
+        "serial": 20,
+        "locator_key": "https://misterhorse.com/category/scale-titles/push/placeholder||20"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08555",
+      "source_id": 8555,
+      "pack_slug": "scale-titles",
+      "category_group": "motion-templates",
+      "effect_name": "Placeholder Media 2-Line Title Overshoot",
+      "display_name": "Placeholder Media 2-Line Title Overshoot (Push / Placeholder)",
+      "variant_tag": "overshoot",
+      "hierarchy": {
+        "level_1": "Scale Titles",
+        "level_2": "Push",
+        "level_3": "Placeholder",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/scale-titles/push/placeholder",
+        "serial": 21,
+        "locator_key": "https://misterhorse.com/category/scale-titles/push/placeholder||21"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08556",
+      "source_id": 8556,
+      "pack_slug": "scale-titles",
+      "category_group": "motion-templates",
+      "effect_name": "Placeholder Media Standalone Title Ease",
+      "display_name": "Placeholder Media Standalone Title Ease (Push / Placeholder)",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Scale Titles",
+        "level_2": "Push",
+        "level_3": "Placeholder",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/scale-titles/push/placeholder",
+        "serial": 22,
+        "locator_key": "https://misterhorse.com/category/scale-titles/push/placeholder||22"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08557",
+      "source_id": 8557,
+      "pack_slug": "scale-titles",
+      "category_group": "motion-templates",
+      "effect_name": "Placeholder Media 2-Line Title Popup",
+      "display_name": "Placeholder Media 2-Line Title Popup (Push / Placeholder)",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Scale Titles",
+        "level_2": "Push",
+        "level_3": "Placeholder",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/scale-titles/push/placeholder",
+        "serial": 23,
+        "locator_key": "https://misterhorse.com/category/scale-titles/push/placeholder||23"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08558",
+      "source_id": 8558,
+      "pack_slug": "scale-titles",
+      "category_group": "motion-templates",
+      "effect_name": "Placeholder Media Standalone Title Popup",
+      "display_name": "Placeholder Media Standalone Title Popup (Push / Placeholder)",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Scale Titles",
+        "level_2": "Push",
+        "level_3": "Placeholder",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/scale-titles/push/placeholder",
+        "serial": 24,
+        "locator_key": "https://misterhorse.com/category/scale-titles/push/placeholder||24"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08559",
+      "source_id": 8559,
+      "pack_slug": "scale-titles",
+      "category_group": "motion-templates",
+      "effect_name": "Bubble 1-Line Linear",
+      "display_name": "Bubble 1-Line Linear (Push / Bubble)",
+      "variant_tag": "linear",
+      "hierarchy": {
+        "level_1": "Scale Titles",
+        "level_2": "Push",
+        "level_3": "Bubble",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/scale-titles/push/bubble",
+        "serial": 1,
+        "locator_key": "https://misterhorse.com/category/scale-titles/push/bubble||1"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08560",
+      "source_id": 8560,
+      "pack_slug": "scale-titles",
+      "category_group": "motion-templates",
+      "effect_name": "Bubble 1-Line Ease",
+      "display_name": "Bubble 1-Line Ease (Push / Bubble)",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Scale Titles",
+        "level_2": "Push",
+        "level_3": "Bubble",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/scale-titles/push/bubble",
+        "serial": 2,
+        "locator_key": "https://misterhorse.com/category/scale-titles/push/bubble||2"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08561",
+      "source_id": 8561,
+      "pack_slug": "scale-titles",
+      "category_group": "motion-templates",
+      "effect_name": "Bubble 1-Line Popup",
+      "display_name": "Bubble 1-Line Popup (Push / Bubble)",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Scale Titles",
+        "level_2": "Push",
+        "level_3": "Bubble",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/scale-titles/push/bubble",
+        "serial": 3,
+        "locator_key": "https://misterhorse.com/category/scale-titles/push/bubble||3"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08562",
+      "source_id": 8562,
+      "pack_slug": "scale-titles",
+      "category_group": "motion-templates",
+      "effect_name": "Bubble 1-Line Overshoot",
+      "display_name": "Bubble 1-Line Overshoot (Push / Bubble)",
+      "variant_tag": "overshoot",
+      "hierarchy": {
+        "level_1": "Scale Titles",
+        "level_2": "Push",
+        "level_3": "Bubble",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/scale-titles/push/bubble",
+        "serial": 4,
+        "locator_key": "https://misterhorse.com/category/scale-titles/push/bubble||4"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08563",
+      "source_id": 8563,
+      "pack_slug": "scale-titles",
+      "category_group": "motion-templates",
+      "effect_name": "Bubble Long Text 1 Linear",
+      "display_name": "Bubble Long Text 1 Linear (Push / Bubble)",
+      "variant_tag": "linear",
+      "hierarchy": {
+        "level_1": "Scale Titles",
+        "level_2": "Push",
+        "level_3": "Bubble",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/scale-titles/push/bubble",
+        "serial": 5,
+        "locator_key": "https://misterhorse.com/category/scale-titles/push/bubble||5"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08564",
+      "source_id": 8564,
+      "pack_slug": "scale-titles",
+      "category_group": "motion-templates",
+      "effect_name": "Bubble Long Text 1 Ease",
+      "display_name": "Bubble Long Text 1 Ease (Push / Bubble)",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Scale Titles",
+        "level_2": "Push",
+        "level_3": "Bubble",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/scale-titles/push/bubble",
+        "serial": 6,
+        "locator_key": "https://misterhorse.com/category/scale-titles/push/bubble||6"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08565",
+      "source_id": 8565,
+      "pack_slug": "scale-titles",
+      "category_group": "motion-templates",
+      "effect_name": "Bubble Long Text 1 Popup",
+      "display_name": "Bubble Long Text 1 Popup (Push / Bubble)",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Scale Titles",
+        "level_2": "Push",
+        "level_3": "Bubble",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/scale-titles/push/bubble",
+        "serial": 7,
+        "locator_key": "https://misterhorse.com/category/scale-titles/push/bubble||7"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08566",
+      "source_id": 8566,
+      "pack_slug": "scale-titles",
+      "category_group": "motion-templates",
+      "effect_name": "Bubble Long Text 1 Overshoot",
+      "display_name": "Bubble Long Text 1 Overshoot (Push / Bubble)",
+      "variant_tag": "overshoot",
+      "hierarchy": {
+        "level_1": "Scale Titles",
+        "level_2": "Push",
+        "level_3": "Bubble",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/scale-titles/push/bubble",
+        "serial": 8,
+        "locator_key": "https://misterhorse.com/category/scale-titles/push/bubble||8"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08567",
+      "source_id": 8567,
+      "pack_slug": "scale-titles",
+      "category_group": "motion-templates",
+      "effect_name": "Callout Title 1 Linear",
+      "display_name": "Callout Title 1 Linear (Push / Callouts)",
+      "variant_tag": "linear",
+      "hierarchy": {
+        "level_1": "Scale Titles",
+        "level_2": "Push",
+        "level_3": "Callouts",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/scale-titles/push/callouts",
+        "serial": 1,
+        "locator_key": "https://misterhorse.com/category/scale-titles/push/callouts||1"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08568",
+      "source_id": 8568,
+      "pack_slug": "scale-titles",
+      "category_group": "motion-templates",
+      "effect_name": "Callout Title 1 Ease",
+      "display_name": "Callout Title 1 Ease (Push / Callouts)",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Scale Titles",
+        "level_2": "Push",
+        "level_3": "Callouts",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/scale-titles/push/callouts",
+        "serial": 2,
+        "locator_key": "https://misterhorse.com/category/scale-titles/push/callouts||2"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08569",
+      "source_id": 8569,
+      "pack_slug": "scale-titles",
+      "category_group": "motion-templates",
+      "effect_name": "Callout Title 1 Popup",
+      "display_name": "Callout Title 1 Popup (Push / Callouts)",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Scale Titles",
+        "level_2": "Push",
+        "level_3": "Callouts",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/scale-titles/push/callouts",
+        "serial": 3,
+        "locator_key": "https://misterhorse.com/category/scale-titles/push/callouts||3"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08570",
+      "source_id": 8570,
+      "pack_slug": "scale-titles",
+      "category_group": "motion-templates",
+      "effect_name": "Callout Title 1 Overshoot",
+      "display_name": "Callout Title 1 Overshoot (Push / Callouts)",
+      "variant_tag": "overshoot",
+      "hierarchy": {
+        "level_1": "Scale Titles",
+        "level_2": "Push",
+        "level_3": "Callouts",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/scale-titles/push/callouts",
+        "serial": 4,
+        "locator_key": "https://misterhorse.com/category/scale-titles/push/callouts||4"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08571",
+      "source_id": 8571,
+      "pack_slug": "scale-titles",
+      "category_group": "motion-templates",
+      "effect_name": "Callout Title 2 Linear",
+      "display_name": "Callout Title 2 Linear (Push / Callouts)",
+      "variant_tag": "linear",
+      "hierarchy": {
+        "level_1": "Scale Titles",
+        "level_2": "Push",
+        "level_3": "Callouts",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/scale-titles/push/callouts",
+        "serial": 5,
+        "locator_key": "https://misterhorse.com/category/scale-titles/push/callouts||5"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08572",
+      "source_id": 8572,
+      "pack_slug": "scale-titles",
+      "category_group": "motion-templates",
+      "effect_name": "Callout Title 2 Ease",
+      "display_name": "Callout Title 2 Ease (Push / Callouts)",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Scale Titles",
+        "level_2": "Push",
+        "level_3": "Callouts",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/scale-titles/push/callouts",
+        "serial": 6,
+        "locator_key": "https://misterhorse.com/category/scale-titles/push/callouts||6"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08573",
+      "source_id": 8573,
+      "pack_slug": "scale-titles",
+      "category_group": "motion-templates",
+      "effect_name": "Callout Title 2 Popup",
+      "display_name": "Callout Title 2 Popup (Push / Callouts)",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Scale Titles",
+        "level_2": "Push",
+        "level_3": "Callouts",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/scale-titles/push/callouts",
+        "serial": 7,
+        "locator_key": "https://misterhorse.com/category/scale-titles/push/callouts||7"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08574",
+      "source_id": 8574,
+      "pack_slug": "scale-titles",
+      "category_group": "motion-templates",
+      "effect_name": "Callout Title 2 Overshoot",
+      "display_name": "Callout Title 2 Overshoot (Push / Callouts)",
+      "variant_tag": "overshoot",
+      "hierarchy": {
+        "level_1": "Scale Titles",
+        "level_2": "Push",
+        "level_3": "Callouts",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/scale-titles/push/callouts",
+        "serial": 8,
+        "locator_key": "https://misterhorse.com/category/scale-titles/push/callouts||8"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08575",
+      "source_id": 8575,
+      "pack_slug": "scale-titles",
+      "category_group": "motion-templates",
+      "effect_name": "Callout Title 3 Linear",
+      "display_name": "Callout Title 3 Linear (Push / Callouts)",
+      "variant_tag": "linear",
+      "hierarchy": {
+        "level_1": "Scale Titles",
+        "level_2": "Push",
+        "level_3": "Callouts",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/scale-titles/push/callouts",
+        "serial": 9,
+        "locator_key": "https://misterhorse.com/category/scale-titles/push/callouts||9"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08576",
+      "source_id": 8576,
+      "pack_slug": "scale-titles",
+      "category_group": "motion-templates",
+      "effect_name": "Callout Title 3 Overshoot",
+      "display_name": "Callout Title 3 Overshoot (Push / Callouts)",
+      "variant_tag": "overshoot",
+      "hierarchy": {
+        "level_1": "Scale Titles",
+        "level_2": "Push",
+        "level_3": "Callouts",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/scale-titles/push/callouts",
+        "serial": 10,
+        "locator_key": "https://misterhorse.com/category/scale-titles/push/callouts||10"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08577",
+      "source_id": 8577,
+      "pack_slug": "scale-titles",
+      "category_group": "motion-templates",
+      "effect_name": "Callout Title 3 Ease",
+      "display_name": "Callout Title 3 Ease (Push / Callouts)",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Scale Titles",
+        "level_2": "Push",
+        "level_3": "Callouts",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/scale-titles/push/callouts",
+        "serial": 11,
+        "locator_key": "https://misterhorse.com/category/scale-titles/push/callouts||11"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08578",
+      "source_id": 8578,
+      "pack_slug": "scale-titles",
+      "category_group": "motion-templates",
+      "effect_name": "Callout Title 4 Ease",
+      "display_name": "Callout Title 4 Ease (Push / Callouts)",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Scale Titles",
+        "level_2": "Push",
+        "level_3": "Callouts",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/scale-titles/push/callouts",
+        "serial": 12,
+        "locator_key": "https://misterhorse.com/category/scale-titles/push/callouts||12"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08579",
+      "source_id": 8579,
+      "pack_slug": "scale-titles",
+      "category_group": "motion-templates",
+      "effect_name": "Callout Title 3 Popup",
+      "display_name": "Callout Title 3 Popup (Push / Callouts)",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Scale Titles",
+        "level_2": "Push",
+        "level_3": "Callouts",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/scale-titles/push/callouts",
+        "serial": 13,
+        "locator_key": "https://misterhorse.com/category/scale-titles/push/callouts||13"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08580",
+      "source_id": 8580,
+      "pack_slug": "scale-titles",
+      "category_group": "motion-templates",
+      "effect_name": "Callout Title 4 Popup",
+      "display_name": "Callout Title 4 Popup (Push / Callouts)",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Scale Titles",
+        "level_2": "Push",
+        "level_3": "Callouts",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/scale-titles/push/callouts",
+        "serial": 14,
+        "locator_key": "https://misterhorse.com/category/scale-titles/push/callouts||14"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08581",
+      "source_id": 8581,
+      "pack_slug": "scale-titles",
+      "category_group": "motion-templates",
+      "effect_name": "Callout Title 4 Overshoot",
+      "display_name": "Callout Title 4 Overshoot (Push / Callouts)",
+      "variant_tag": "overshoot",
+      "hierarchy": {
+        "level_1": "Scale Titles",
+        "level_2": "Push",
+        "level_3": "Callouts",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/scale-titles/push/callouts",
+        "serial": 15,
+        "locator_key": "https://misterhorse.com/category/scale-titles/push/callouts||15"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08582",
+      "source_id": 8582,
+      "pack_slug": "scale-titles",
+      "category_group": "motion-templates",
+      "effect_name": "Callout Title 4 Linear",
+      "display_name": "Callout Title 4 Linear (Push / Callouts)",
+      "variant_tag": "linear",
+      "hierarchy": {
+        "level_1": "Scale Titles",
+        "level_2": "Push",
+        "level_3": "Callouts",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/scale-titles/push/callouts",
+        "serial": 16,
+        "locator_key": "https://misterhorse.com/category/scale-titles/push/callouts||16"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08583",
+      "source_id": 8583,
+      "pack_slug": "scale-titles",
+      "category_group": "motion-templates",
+      "effect_name": "1-Line Title 1 Linear",
+      "display_name": "1-Line Title 1 Linear (Drop / 1-Line)",
+      "variant_tag": "linear",
+      "hierarchy": {
+        "level_1": "Scale Titles",
+        "level_2": "Drop",
+        "level_3": "1-Line",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/scale-titles/drop/1-line",
+        "serial": 1,
+        "locator_key": "https://misterhorse.com/category/scale-titles/drop/1-line||1"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08584",
+      "source_id": 8584,
+      "pack_slug": "scale-titles",
+      "category_group": "motion-templates",
+      "effect_name": "1-Line Title 1 Ease",
+      "display_name": "1-Line Title 1 Ease (Drop / 1-Line)",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Scale Titles",
+        "level_2": "Drop",
+        "level_3": "1-Line",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/scale-titles/drop/1-line",
+        "serial": 2,
+        "locator_key": "https://misterhorse.com/category/scale-titles/drop/1-line||2"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08585",
+      "source_id": 8585,
+      "pack_slug": "scale-titles",
+      "category_group": "motion-templates",
+      "effect_name": "1-Line Title 1 Popup",
+      "display_name": "1-Line Title 1 Popup (Drop / 1-Line)",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Scale Titles",
+        "level_2": "Drop",
+        "level_3": "1-Line",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/scale-titles/drop/1-line",
+        "serial": 3,
+        "locator_key": "https://misterhorse.com/category/scale-titles/drop/1-line||3"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08586",
+      "source_id": 8586,
+      "pack_slug": "scale-titles",
+      "category_group": "motion-templates",
+      "effect_name": "1-Line Title 1 Overshoot",
+      "display_name": "1-Line Title 1 Overshoot (Drop / 1-Line)",
+      "variant_tag": "overshoot",
+      "hierarchy": {
+        "level_1": "Scale Titles",
+        "level_2": "Drop",
+        "level_3": "1-Line",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/scale-titles/drop/1-line",
+        "serial": 4,
+        "locator_key": "https://misterhorse.com/category/scale-titles/drop/1-line||4"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08587",
+      "source_id": 8587,
+      "pack_slug": "scale-titles",
+      "category_group": "motion-templates",
+      "effect_name": "2-Line Title 1 Linear",
+      "display_name": "2-Line Title 1 Linear (Drop / 2-Line)",
+      "variant_tag": "linear",
+      "hierarchy": {
+        "level_1": "Scale Titles",
+        "level_2": "Drop",
+        "level_3": "2-Line",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/scale-titles/drop/2-line",
+        "serial": 1,
+        "locator_key": "https://misterhorse.com/category/scale-titles/drop/2-line||1"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08588",
+      "source_id": 8588,
+      "pack_slug": "scale-titles",
+      "category_group": "motion-templates",
+      "effect_name": "2-Line Title 1 Ease",
+      "display_name": "2-Line Title 1 Ease (Drop / 2-Line)",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Scale Titles",
+        "level_2": "Drop",
+        "level_3": "2-Line",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/scale-titles/drop/2-line",
+        "serial": 2,
+        "locator_key": "https://misterhorse.com/category/scale-titles/drop/2-line||2"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08589",
+      "source_id": 8589,
+      "pack_slug": "scale-titles",
+      "category_group": "motion-templates",
+      "effect_name": "2-Line Title 1 Popup",
+      "display_name": "2-Line Title 1 Popup (Drop / 2-Line)",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Scale Titles",
+        "level_2": "Drop",
+        "level_3": "2-Line",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/scale-titles/drop/2-line",
+        "serial": 3,
+        "locator_key": "https://misterhorse.com/category/scale-titles/drop/2-line||3"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08590",
+      "source_id": 8590,
+      "pack_slug": "scale-titles",
+      "category_group": "motion-templates",
+      "effect_name": "2-Line Title 1 Overshoot",
+      "display_name": "2-Line Title 1 Overshoot (Drop / 2-Line)",
+      "variant_tag": "overshoot",
+      "hierarchy": {
+        "level_1": "Scale Titles",
+        "level_2": "Drop",
+        "level_3": "2-Line",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/scale-titles/drop/2-line",
+        "serial": 4,
+        "locator_key": "https://misterhorse.com/category/scale-titles/drop/2-line||4"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08591",
+      "source_id": 8591,
+      "pack_slug": "scale-titles",
+      "category_group": "motion-templates",
+      "effect_name": "2-Line Title 2 Linear",
+      "display_name": "2-Line Title 2 Linear (Drop / 2-Line)",
+      "variant_tag": "linear",
+      "hierarchy": {
+        "level_1": "Scale Titles",
+        "level_2": "Drop",
+        "level_3": "2-Line",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/scale-titles/drop/2-line",
+        "serial": 5,
+        "locator_key": "https://misterhorse.com/category/scale-titles/drop/2-line||5"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08592",
+      "source_id": 8592,
+      "pack_slug": "scale-titles",
+      "category_group": "motion-templates",
+      "effect_name": "2-Line Title 2 Ease",
+      "display_name": "2-Line Title 2 Ease (Drop / 2-Line)",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Scale Titles",
+        "level_2": "Drop",
+        "level_3": "2-Line",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/scale-titles/drop/2-line",
+        "serial": 6,
+        "locator_key": "https://misterhorse.com/category/scale-titles/drop/2-line||6"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08593",
+      "source_id": 8593,
+      "pack_slug": "scale-titles",
+      "category_group": "motion-templates",
+      "effect_name": "2-Line Title 2 Popup",
+      "display_name": "2-Line Title 2 Popup (Drop / 2-Line)",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Scale Titles",
+        "level_2": "Drop",
+        "level_3": "2-Line",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/scale-titles/drop/2-line",
+        "serial": 7,
+        "locator_key": "https://misterhorse.com/category/scale-titles/drop/2-line||7"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08594",
+      "source_id": 8594,
+      "pack_slug": "scale-titles",
+      "category_group": "motion-templates",
+      "effect_name": "2-Line Title 2 Overshoot",
+      "display_name": "2-Line Title 2 Overshoot (Drop / 2-Line)",
+      "variant_tag": "overshoot",
+      "hierarchy": {
+        "level_1": "Scale Titles",
+        "level_2": "Drop",
+        "level_3": "2-Line",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/scale-titles/drop/2-line",
+        "serial": 8,
+        "locator_key": "https://misterhorse.com/category/scale-titles/drop/2-line||8"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08595",
+      "source_id": 8595,
+      "pack_slug": "scale-titles",
+      "category_group": "motion-templates",
+      "effect_name": "2-Line Title 3 Linear",
+      "display_name": "2-Line Title 3 Linear (Drop / 2-Line)",
+      "variant_tag": "linear",
+      "hierarchy": {
+        "level_1": "Scale Titles",
+        "level_2": "Drop",
+        "level_3": "2-Line",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/scale-titles/drop/2-line",
+        "serial": 9,
+        "locator_key": "https://misterhorse.com/category/scale-titles/drop/2-line||9"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08596",
+      "source_id": 8596,
+      "pack_slug": "scale-titles",
+      "category_group": "motion-templates",
+      "effect_name": "2-Line Title 4 Overshoot",
+      "display_name": "2-Line Title 4 Overshoot (Drop / 2-Line)",
+      "variant_tag": "overshoot",
+      "hierarchy": {
+        "level_1": "Scale Titles",
+        "level_2": "Drop",
+        "level_3": "2-Line",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/scale-titles/drop/2-line",
+        "serial": 10,
+        "locator_key": "https://misterhorse.com/category/scale-titles/drop/2-line||10"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08597",
+      "source_id": 8597,
+      "pack_slug": "scale-titles",
+      "category_group": "motion-templates",
+      "effect_name": "2-Line Title 4 Ease",
+      "display_name": "2-Line Title 4 Ease (Drop / 2-Line)",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Scale Titles",
+        "level_2": "Drop",
+        "level_3": "2-Line",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/scale-titles/drop/2-line",
+        "serial": 11,
+        "locator_key": "https://misterhorse.com/category/scale-titles/drop/2-line||11"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08598",
+      "source_id": 8598,
+      "pack_slug": "scale-titles",
+      "category_group": "motion-templates",
+      "effect_name": "2-Line Title 3 Overshoot",
+      "display_name": "2-Line Title 3 Overshoot (Drop / 2-Line)",
+      "variant_tag": "overshoot",
+      "hierarchy": {
+        "level_1": "Scale Titles",
+        "level_2": "Drop",
+        "level_3": "2-Line",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/scale-titles/drop/2-line",
+        "serial": 12,
+        "locator_key": "https://misterhorse.com/category/scale-titles/drop/2-line||12"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08599",
+      "source_id": 8599,
+      "pack_slug": "scale-titles",
+      "category_group": "motion-templates",
+      "effect_name": "2-Line Title 4 Linear",
+      "display_name": "2-Line Title 4 Linear (Drop / 2-Line)",
+      "variant_tag": "linear",
+      "hierarchy": {
+        "level_1": "Scale Titles",
+        "level_2": "Drop",
+        "level_3": "2-Line",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/scale-titles/drop/2-line",
+        "serial": 13,
+        "locator_key": "https://misterhorse.com/category/scale-titles/drop/2-line||13"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08600",
+      "source_id": 8600,
+      "pack_slug": "scale-titles",
+      "category_group": "motion-templates",
+      "effect_name": "2-Line Title 3 Ease",
+      "display_name": "2-Line Title 3 Ease (Drop / 2-Line)",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Scale Titles",
+        "level_2": "Drop",
+        "level_3": "2-Line",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/scale-titles/drop/2-line",
+        "serial": 14,
+        "locator_key": "https://misterhorse.com/category/scale-titles/drop/2-line||14"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08601",
+      "source_id": 8601,
+      "pack_slug": "scale-titles",
+      "category_group": "motion-templates",
+      "effect_name": "2-Line Title 4 Popup",
+      "display_name": "2-Line Title 4 Popup (Drop / 2-Line)",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Scale Titles",
+        "level_2": "Drop",
+        "level_3": "2-Line",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/scale-titles/drop/2-line",
+        "serial": 15,
+        "locator_key": "https://misterhorse.com/category/scale-titles/drop/2-line||15"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08602",
+      "source_id": 8602,
+      "pack_slug": "scale-titles",
+      "category_group": "motion-templates",
+      "effect_name": "2-Line Title 3 Popup",
+      "display_name": "2-Line Title 3 Popup (Drop / 2-Line)",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Scale Titles",
+        "level_2": "Drop",
+        "level_3": "2-Line",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/scale-titles/drop/2-line",
+        "serial": 16,
+        "locator_key": "https://misterhorse.com/category/scale-titles/drop/2-line||16"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08603",
+      "source_id": 8603,
+      "pack_slug": "scale-titles",
+      "category_group": "motion-templates",
+      "effect_name": "3-Line Title 1 Linear",
+      "display_name": "3-Line Title 1 Linear (Drop / 3-Line)",
+      "variant_tag": "linear",
+      "hierarchy": {
+        "level_1": "Scale Titles",
+        "level_2": "Drop",
+        "level_3": "3-Line",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/scale-titles/drop/3-line",
+        "serial": 1,
+        "locator_key": "https://misterhorse.com/category/scale-titles/drop/3-line||1"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08604",
+      "source_id": 8604,
+      "pack_slug": "scale-titles",
+      "category_group": "motion-templates",
+      "effect_name": "3-Line Title 1 Ease",
+      "display_name": "3-Line Title 1 Ease (Drop / 3-Line)",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Scale Titles",
+        "level_2": "Drop",
+        "level_3": "3-Line",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/scale-titles/drop/3-line",
+        "serial": 2,
+        "locator_key": "https://misterhorse.com/category/scale-titles/drop/3-line||2"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08605",
+      "source_id": 8605,
+      "pack_slug": "scale-titles",
+      "category_group": "motion-templates",
+      "effect_name": "3-Line Title 1 Popup",
+      "display_name": "3-Line Title 1 Popup (Drop / 3-Line)",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Scale Titles",
+        "level_2": "Drop",
+        "level_3": "3-Line",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/scale-titles/drop/3-line",
+        "serial": 3,
+        "locator_key": "https://misterhorse.com/category/scale-titles/drop/3-line||3"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08606",
+      "source_id": 8606,
+      "pack_slug": "scale-titles",
+      "category_group": "motion-templates",
+      "effect_name": "3-Line Title 1 Overshoot",
+      "display_name": "3-Line Title 1 Overshoot (Drop / 3-Line)",
+      "variant_tag": "overshoot",
+      "hierarchy": {
+        "level_1": "Scale Titles",
+        "level_2": "Drop",
+        "level_3": "3-Line",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/scale-titles/drop/3-line",
+        "serial": 4,
+        "locator_key": "https://misterhorse.com/category/scale-titles/drop/3-line||4"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08607",
+      "source_id": 8607,
+      "pack_slug": "scale-titles",
+      "category_group": "motion-templates",
+      "effect_name": "3-Line Title 2 Linear",
+      "display_name": "3-Line Title 2 Linear (Drop / 3-Line)",
+      "variant_tag": "linear",
+      "hierarchy": {
+        "level_1": "Scale Titles",
+        "level_2": "Drop",
+        "level_3": "3-Line",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/scale-titles/drop/3-line",
+        "serial": 5,
+        "locator_key": "https://misterhorse.com/category/scale-titles/drop/3-line||5"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08608",
+      "source_id": 8608,
+      "pack_slug": "scale-titles",
+      "category_group": "motion-templates",
+      "effect_name": "3-Line Title 2 Ease",
+      "display_name": "3-Line Title 2 Ease (Drop / 3-Line)",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Scale Titles",
+        "level_2": "Drop",
+        "level_3": "3-Line",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/scale-titles/drop/3-line",
+        "serial": 6,
+        "locator_key": "https://misterhorse.com/category/scale-titles/drop/3-line||6"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08609",
+      "source_id": 8609,
+      "pack_slug": "scale-titles",
+      "category_group": "motion-templates",
+      "effect_name": "3-Line Title 2 Popup",
+      "display_name": "3-Line Title 2 Popup (Drop / 3-Line)",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Scale Titles",
+        "level_2": "Drop",
+        "level_3": "3-Line",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/scale-titles/drop/3-line",
+        "serial": 7,
+        "locator_key": "https://misterhorse.com/category/scale-titles/drop/3-line||7"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08610",
+      "source_id": 8610,
+      "pack_slug": "scale-titles",
+      "category_group": "motion-templates",
+      "effect_name": "3-Line Title 2 Overshoot",
+      "display_name": "3-Line Title 2 Overshoot (Drop / 3-Line)",
+      "variant_tag": "overshoot",
+      "hierarchy": {
+        "level_1": "Scale Titles",
+        "level_2": "Drop",
+        "level_3": "3-Line",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/scale-titles/drop/3-line",
+        "serial": 8,
+        "locator_key": "https://misterhorse.com/category/scale-titles/drop/3-line||8"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08611",
+      "source_id": 8611,
+      "pack_slug": "scale-titles",
+      "category_group": "motion-templates",
+      "effect_name": "3-Line Title 3 Linear",
+      "display_name": "3-Line Title 3 Linear (Drop / 3-Line)",
+      "variant_tag": "linear",
+      "hierarchy": {
+        "level_1": "Scale Titles",
+        "level_2": "Drop",
+        "level_3": "3-Line",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/scale-titles/drop/3-line",
+        "serial": 9,
+        "locator_key": "https://misterhorse.com/category/scale-titles/drop/3-line||9"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08612",
+      "source_id": 8612,
+      "pack_slug": "scale-titles",
+      "category_group": "motion-templates",
+      "effect_name": "3-Line Title 4 Linear",
+      "display_name": "3-Line Title 4 Linear (Drop / 3-Line)",
+      "variant_tag": "linear",
+      "hierarchy": {
+        "level_1": "Scale Titles",
+        "level_2": "Drop",
+        "level_3": "3-Line",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/scale-titles/drop/3-line",
+        "serial": 10,
+        "locator_key": "https://misterhorse.com/category/scale-titles/drop/3-line||10"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08613",
+      "source_id": 8613,
+      "pack_slug": "scale-titles",
+      "category_group": "motion-templates",
+      "effect_name": "3-Line Title 4 Overshoot",
+      "display_name": "3-Line Title 4 Overshoot (Drop / 3-Line)",
+      "variant_tag": "overshoot",
+      "hierarchy": {
+        "level_1": "Scale Titles",
+        "level_2": "Drop",
+        "level_3": "3-Line",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/scale-titles/drop/3-line",
+        "serial": 11,
+        "locator_key": "https://misterhorse.com/category/scale-titles/drop/3-line||11"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08614",
+      "source_id": 8614,
+      "pack_slug": "scale-titles",
+      "category_group": "motion-templates",
+      "effect_name": "3-Line Title 3 Overshoot",
+      "display_name": "3-Line Title 3 Overshoot (Drop / 3-Line)",
+      "variant_tag": "overshoot",
+      "hierarchy": {
+        "level_1": "Scale Titles",
+        "level_2": "Drop",
+        "level_3": "3-Line",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/scale-titles/drop/3-line",
+        "serial": 12,
+        "locator_key": "https://misterhorse.com/category/scale-titles/drop/3-line||12"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08615",
+      "source_id": 8615,
+      "pack_slug": "scale-titles",
+      "category_group": "motion-templates",
+      "effect_name": "3-Line Title 3 Ease",
+      "display_name": "3-Line Title 3 Ease (Drop / 3-Line)",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Scale Titles",
+        "level_2": "Drop",
+        "level_3": "3-Line",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/scale-titles/drop/3-line",
+        "serial": 13,
+        "locator_key": "https://misterhorse.com/category/scale-titles/drop/3-line||13"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08616",
+      "source_id": 8616,
+      "pack_slug": "scale-titles",
+      "category_group": "motion-templates",
+      "effect_name": "3-Line Title 4 Ease",
+      "display_name": "3-Line Title 4 Ease (Drop / 3-Line)",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Scale Titles",
+        "level_2": "Drop",
+        "level_3": "3-Line",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/scale-titles/drop/3-line",
+        "serial": 14,
+        "locator_key": "https://misterhorse.com/category/scale-titles/drop/3-line||14"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08617",
+      "source_id": 8617,
+      "pack_slug": "scale-titles",
+      "category_group": "motion-templates",
+      "effect_name": "3-Line Title 4 Popup",
+      "display_name": "3-Line Title 4 Popup (Drop / 3-Line)",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Scale Titles",
+        "level_2": "Drop",
+        "level_3": "3-Line",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/scale-titles/drop/3-line",
+        "serial": 15,
+        "locator_key": "https://misterhorse.com/category/scale-titles/drop/3-line||15"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08618",
+      "source_id": 8618,
+      "pack_slug": "scale-titles",
+      "category_group": "motion-templates",
+      "effect_name": "3-Line Title 3 Popup",
+      "display_name": "3-Line Title 3 Popup (Drop / 3-Line)",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Scale Titles",
+        "level_2": "Drop",
+        "level_3": "3-Line",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/scale-titles/drop/3-line",
+        "serial": 16,
+        "locator_key": "https://misterhorse.com/category/scale-titles/drop/3-line||16"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08619",
+      "source_id": 8619,
+      "pack_slug": "scale-titles",
+      "category_group": "motion-templates",
+      "effect_name": "Long Text Title 1 Linear",
+      "display_name": "Long Text Title 1 Linear (Drop / Long Text)",
+      "variant_tag": "linear",
+      "hierarchy": {
+        "level_1": "Scale Titles",
+        "level_2": "Drop",
+        "level_3": "Long Text",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/scale-titles/drop/long-text",
+        "serial": 1,
+        "locator_key": "https://misterhorse.com/category/scale-titles/drop/long-text||1"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08620",
+      "source_id": 8620,
+      "pack_slug": "scale-titles",
+      "category_group": "motion-templates",
+      "effect_name": "Long Text Title 1 Ease",
+      "display_name": "Long Text Title 1 Ease (Drop / Long Text)",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Scale Titles",
+        "level_2": "Drop",
+        "level_3": "Long Text",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/scale-titles/drop/long-text",
+        "serial": 2,
+        "locator_key": "https://misterhorse.com/category/scale-titles/drop/long-text||2"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08621",
+      "source_id": 8621,
+      "pack_slug": "scale-titles",
+      "category_group": "motion-templates",
+      "effect_name": "Long Text Title 1 Popup",
+      "display_name": "Long Text Title 1 Popup (Drop / Long Text)",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Scale Titles",
+        "level_2": "Drop",
+        "level_3": "Long Text",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/scale-titles/drop/long-text",
+        "serial": 3,
+        "locator_key": "https://misterhorse.com/category/scale-titles/drop/long-text||3"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08622",
+      "source_id": 8622,
+      "pack_slug": "scale-titles",
+      "category_group": "motion-templates",
+      "effect_name": "Long Text Title 1 Overshoot",
+      "display_name": "Long Text Title 1 Overshoot (Drop / Long Text)",
+      "variant_tag": "overshoot",
+      "hierarchy": {
+        "level_1": "Scale Titles",
+        "level_2": "Drop",
+        "level_3": "Long Text",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/scale-titles/drop/long-text",
+        "serial": 4,
+        "locator_key": "https://misterhorse.com/category/scale-titles/drop/long-text||4"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08623",
+      "source_id": 8623,
+      "pack_slug": "scale-titles",
+      "category_group": "motion-templates",
+      "effect_name": "Long Text Title 2 Linear",
+      "display_name": "Long Text Title 2 Linear (Drop / Long Text)",
+      "variant_tag": "linear",
+      "hierarchy": {
+        "level_1": "Scale Titles",
+        "level_2": "Drop",
+        "level_3": "Long Text",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/scale-titles/drop/long-text",
+        "serial": 5,
+        "locator_key": "https://misterhorse.com/category/scale-titles/drop/long-text||5"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08624",
+      "source_id": 8624,
+      "pack_slug": "scale-titles",
+      "category_group": "motion-templates",
+      "effect_name": "Long Text Title 2 Ease",
+      "display_name": "Long Text Title 2 Ease (Drop / Long Text)",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Scale Titles",
+        "level_2": "Drop",
+        "level_3": "Long Text",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/scale-titles/drop/long-text",
+        "serial": 6,
+        "locator_key": "https://misterhorse.com/category/scale-titles/drop/long-text||6"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08625",
+      "source_id": 8625,
+      "pack_slug": "scale-titles",
+      "category_group": "motion-templates",
+      "effect_name": "Long Text Title 2 Popup",
+      "display_name": "Long Text Title 2 Popup (Drop / Long Text)",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Scale Titles",
+        "level_2": "Drop",
+        "level_3": "Long Text",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/scale-titles/drop/long-text",
+        "serial": 7,
+        "locator_key": "https://misterhorse.com/category/scale-titles/drop/long-text||7"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08626",
+      "source_id": 8626,
+      "pack_slug": "scale-titles",
+      "category_group": "motion-templates",
+      "effect_name": "Long Text Title 2 Overshoot",
+      "display_name": "Long Text Title 2 Overshoot (Drop / Long Text)",
+      "variant_tag": "overshoot",
+      "hierarchy": {
+        "level_1": "Scale Titles",
+        "level_2": "Drop",
+        "level_3": "Long Text",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/scale-titles/drop/long-text",
+        "serial": 8,
+        "locator_key": "https://misterhorse.com/category/scale-titles/drop/long-text||8"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08627",
+      "source_id": 8627,
+      "pack_slug": "scale-titles",
+      "category_group": "motion-templates",
+      "effect_name": "Placeholder Icon 1-Line Title Popup",
+      "display_name": "Placeholder Icon 1-Line Title Popup (Drop / Placeholder)",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Scale Titles",
+        "level_2": "Drop",
+        "level_3": "Placeholder",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/scale-titles/drop/placeholder",
+        "serial": 1,
+        "locator_key": "https://misterhorse.com/category/scale-titles/drop/placeholder||1"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08628",
+      "source_id": 8628,
+      "pack_slug": "scale-titles",
+      "category_group": "motion-templates",
+      "effect_name": "Placeholder Icon 1-Line Title Ease",
+      "display_name": "Placeholder Icon 1-Line Title Ease (Drop / Placeholder)",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Scale Titles",
+        "level_2": "Drop",
+        "level_3": "Placeholder",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/scale-titles/drop/placeholder",
+        "serial": 2,
+        "locator_key": "https://misterhorse.com/category/scale-titles/drop/placeholder||2"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08629",
+      "source_id": 8629,
+      "pack_slug": "scale-titles",
+      "category_group": "motion-templates",
+      "effect_name": "Placeholder Icon 1-Line Title Overshoot",
+      "display_name": "Placeholder Icon 1-Line Title Overshoot (Drop / Placeholder)",
+      "variant_tag": "overshoot",
+      "hierarchy": {
+        "level_1": "Scale Titles",
+        "level_2": "Drop",
+        "level_3": "Placeholder",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/scale-titles/drop/placeholder",
+        "serial": 3,
+        "locator_key": "https://misterhorse.com/category/scale-titles/drop/placeholder||3"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08630",
+      "source_id": 8630,
+      "pack_slug": "scale-titles",
+      "category_group": "motion-templates",
+      "effect_name": "Placeholder Icon 2-Line Title Popup",
+      "display_name": "Placeholder Icon 2-Line Title Popup (Drop / Placeholder)",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Scale Titles",
+        "level_2": "Drop",
+        "level_3": "Placeholder",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/scale-titles/drop/placeholder",
+        "serial": 4,
+        "locator_key": "https://misterhorse.com/category/scale-titles/drop/placeholder||4"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08631",
+      "source_id": 8631,
+      "pack_slug": "scale-titles",
+      "category_group": "motion-templates",
+      "effect_name": "Placeholder Icon 2-Line Title Overshoot",
+      "display_name": "Placeholder Icon 2-Line Title Overshoot (Drop / Placeholder)",
+      "variant_tag": "overshoot",
+      "hierarchy": {
+        "level_1": "Scale Titles",
+        "level_2": "Drop",
+        "level_3": "Placeholder",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/scale-titles/drop/placeholder",
+        "serial": 5,
+        "locator_key": "https://misterhorse.com/category/scale-titles/drop/placeholder||5"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08632",
+      "source_id": 8632,
+      "pack_slug": "scale-titles",
+      "category_group": "motion-templates",
+      "effect_name": "Placeholder Icon Standalone Title Linear",
+      "display_name": "Placeholder Icon Standalone Title Linear (Drop / Placeholder)",
+      "variant_tag": "linear",
+      "hierarchy": {
+        "level_1": "Scale Titles",
+        "level_2": "Drop",
+        "level_3": "Placeholder",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/scale-titles/drop/placeholder",
+        "serial": 6,
+        "locator_key": "https://misterhorse.com/category/scale-titles/drop/placeholder||6"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08633",
+      "source_id": 8633,
+      "pack_slug": "scale-titles",
+      "category_group": "motion-templates",
+      "effect_name": "Placeholder Icon 2-Line Title Ease",
+      "display_name": "Placeholder Icon 2-Line Title Ease (Drop / Placeholder)",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Scale Titles",
+        "level_2": "Drop",
+        "level_3": "Placeholder",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/scale-titles/drop/placeholder",
+        "serial": 7,
+        "locator_key": "https://misterhorse.com/category/scale-titles/drop/placeholder||7"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08634",
+      "source_id": 8634,
+      "pack_slug": "scale-titles",
+      "category_group": "motion-templates",
+      "effect_name": "Placeholder Icon 1-Line Title Linear",
+      "display_name": "Placeholder Icon 1-Line Title Linear (Drop / Placeholder)",
+      "variant_tag": "linear",
+      "hierarchy": {
+        "level_1": "Scale Titles",
+        "level_2": "Drop",
+        "level_3": "Placeholder",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/scale-titles/drop/placeholder",
+        "serial": 8,
+        "locator_key": "https://misterhorse.com/category/scale-titles/drop/placeholder||8"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08635",
+      "source_id": 8635,
+      "pack_slug": "scale-titles",
+      "category_group": "motion-templates",
+      "effect_name": "Placeholder Icon 2-Line Title Linear",
+      "display_name": "Placeholder Icon 2-Line Title Linear (Drop / Placeholder)",
+      "variant_tag": "linear",
+      "hierarchy": {
+        "level_1": "Scale Titles",
+        "level_2": "Drop",
+        "level_3": "Placeholder",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/scale-titles/drop/placeholder",
+        "serial": 9,
+        "locator_key": "https://misterhorse.com/category/scale-titles/drop/placeholder||9"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08636",
+      "source_id": 8636,
+      "pack_slug": "scale-titles",
+      "category_group": "motion-templates",
+      "effect_name": "Placeholder Media 2-Line Title Linear",
+      "display_name": "Placeholder Media 2-Line Title Linear (Drop / Placeholder)",
+      "variant_tag": "linear",
+      "hierarchy": {
+        "level_1": "Scale Titles",
+        "level_2": "Drop",
+        "level_3": "Placeholder",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/scale-titles/drop/placeholder",
+        "serial": 10,
+        "locator_key": "https://misterhorse.com/category/scale-titles/drop/placeholder||10"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08637",
+      "source_id": 8637,
+      "pack_slug": "scale-titles",
+      "category_group": "motion-templates",
+      "effect_name": "Placeholder Media 1-Line Title Popup",
+      "display_name": "Placeholder Media 1-Line Title Popup (Drop / Placeholder)",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Scale Titles",
+        "level_2": "Drop",
+        "level_3": "Placeholder",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/scale-titles/drop/placeholder",
+        "serial": 11,
+        "locator_key": "https://misterhorse.com/category/scale-titles/drop/placeholder||11"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08638",
+      "source_id": 8638,
+      "pack_slug": "scale-titles",
+      "category_group": "motion-templates",
+      "effect_name": "Placeholder Media 2-Line Title Ease",
+      "display_name": "Placeholder Media 2-Line Title Ease (Drop / Placeholder)",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Scale Titles",
+        "level_2": "Drop",
+        "level_3": "Placeholder",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/scale-titles/drop/placeholder",
+        "serial": 12,
+        "locator_key": "https://misterhorse.com/category/scale-titles/drop/placeholder||12"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08639",
+      "source_id": 8639,
+      "pack_slug": "scale-titles",
+      "category_group": "motion-templates",
+      "effect_name": "Placeholder Media 1-Line Title Linear",
+      "display_name": "Placeholder Media 1-Line Title Linear (Drop / Placeholder)",
+      "variant_tag": "linear",
+      "hierarchy": {
+        "level_1": "Scale Titles",
+        "level_2": "Drop",
+        "level_3": "Placeholder",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/scale-titles/drop/placeholder",
+        "serial": 13,
+        "locator_key": "https://misterhorse.com/category/scale-titles/drop/placeholder||13"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08640",
+      "source_id": 8640,
+      "pack_slug": "scale-titles",
+      "category_group": "motion-templates",
+      "effect_name": "Placeholder Icon Standalone Title Overshoot",
+      "display_name": "Placeholder Icon Standalone Title Overshoot (Drop / Placeholder)",
+      "variant_tag": "overshoot",
+      "hierarchy": {
+        "level_1": "Scale Titles",
+        "level_2": "Drop",
+        "level_3": "Placeholder",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/scale-titles/drop/placeholder",
+        "serial": 14,
+        "locator_key": "https://misterhorse.com/category/scale-titles/drop/placeholder||14"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08641",
+      "source_id": 8641,
+      "pack_slug": "scale-titles",
+      "category_group": "motion-templates",
+      "effect_name": "Placeholder Icon Standalone Title Popup",
+      "display_name": "Placeholder Icon Standalone Title Popup (Drop / Placeholder)",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Scale Titles",
+        "level_2": "Drop",
+        "level_3": "Placeholder",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/scale-titles/drop/placeholder",
+        "serial": 15,
+        "locator_key": "https://misterhorse.com/category/scale-titles/drop/placeholder||15"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08642",
+      "source_id": 8642,
+      "pack_slug": "scale-titles",
+      "category_group": "motion-templates",
+      "effect_name": "Placeholder Media 1-Line Title Overshoot",
+      "display_name": "Placeholder Media 1-Line Title Overshoot (Drop / Placeholder)",
+      "variant_tag": "overshoot",
+      "hierarchy": {
+        "level_1": "Scale Titles",
+        "level_2": "Drop",
+        "level_3": "Placeholder",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/scale-titles/drop/placeholder",
+        "serial": 16,
+        "locator_key": "https://misterhorse.com/category/scale-titles/drop/placeholder||16"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08643",
+      "source_id": 8643,
+      "pack_slug": "scale-titles",
+      "category_group": "motion-templates",
+      "effect_name": "Placeholder Media 1-Line Title Ease",
+      "display_name": "Placeholder Media 1-Line Title Ease (Drop / Placeholder)",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Scale Titles",
+        "level_2": "Drop",
+        "level_3": "Placeholder",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/scale-titles/drop/placeholder",
+        "serial": 17,
+        "locator_key": "https://misterhorse.com/category/scale-titles/drop/placeholder||17"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08644",
+      "source_id": 8644,
+      "pack_slug": "scale-titles",
+      "category_group": "motion-templates",
+      "effect_name": "Placeholder Icon Standalone Title Ease",
+      "display_name": "Placeholder Icon Standalone Title Ease (Drop / Placeholder)",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Scale Titles",
+        "level_2": "Drop",
+        "level_3": "Placeholder",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/scale-titles/drop/placeholder",
+        "serial": 18,
+        "locator_key": "https://misterhorse.com/category/scale-titles/drop/placeholder||18"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08645",
+      "source_id": 8645,
+      "pack_slug": "scale-titles",
+      "category_group": "motion-templates",
+      "effect_name": "Placeholder Media 2-Line Title Overshoot",
+      "display_name": "Placeholder Media 2-Line Title Overshoot (Drop / Placeholder)",
+      "variant_tag": "overshoot",
+      "hierarchy": {
+        "level_1": "Scale Titles",
+        "level_2": "Drop",
+        "level_3": "Placeholder",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/scale-titles/drop/placeholder",
+        "serial": 19,
+        "locator_key": "https://misterhorse.com/category/scale-titles/drop/placeholder||19"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08646",
+      "source_id": 8646,
+      "pack_slug": "scale-titles",
+      "category_group": "motion-templates",
+      "effect_name": "Placeholder Media Standalone Title Popup",
+      "display_name": "Placeholder Media Standalone Title Popup (Drop / Placeholder)",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Scale Titles",
+        "level_2": "Drop",
+        "level_3": "Placeholder",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/scale-titles/drop/placeholder",
+        "serial": 20,
+        "locator_key": "https://misterhorse.com/category/scale-titles/drop/placeholder||20"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08647",
+      "source_id": 8647,
+      "pack_slug": "scale-titles",
+      "category_group": "motion-templates",
+      "effect_name": "Placeholder Media Standalone Title Linear",
+      "display_name": "Placeholder Media Standalone Title Linear (Drop / Placeholder)",
+      "variant_tag": "linear",
+      "hierarchy": {
+        "level_1": "Scale Titles",
+        "level_2": "Drop",
+        "level_3": "Placeholder",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/scale-titles/drop/placeholder",
+        "serial": 21,
+        "locator_key": "https://misterhorse.com/category/scale-titles/drop/placeholder||21"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08648",
+      "source_id": 8648,
+      "pack_slug": "scale-titles",
+      "category_group": "motion-templates",
+      "effect_name": "Placeholder Media 2-Line Title Popup",
+      "display_name": "Placeholder Media 2-Line Title Popup (Drop / Placeholder)",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Scale Titles",
+        "level_2": "Drop",
+        "level_3": "Placeholder",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/scale-titles/drop/placeholder",
+        "serial": 22,
+        "locator_key": "https://misterhorse.com/category/scale-titles/drop/placeholder||22"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08649",
+      "source_id": 8649,
+      "pack_slug": "scale-titles",
+      "category_group": "motion-templates",
+      "effect_name": "Placeholder Media Standalone Title Ease",
+      "display_name": "Placeholder Media Standalone Title Ease (Drop / Placeholder)",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Scale Titles",
+        "level_2": "Drop",
+        "level_3": "Placeholder",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/scale-titles/drop/placeholder",
+        "serial": 23,
+        "locator_key": "https://misterhorse.com/category/scale-titles/drop/placeholder||23"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08650",
+      "source_id": 8650,
+      "pack_slug": "scale-titles",
+      "category_group": "motion-templates",
+      "effect_name": "Placeholder Media Standalone Title Overshoot",
+      "display_name": "Placeholder Media Standalone Title Overshoot (Drop / Placeholder)",
+      "variant_tag": "overshoot",
+      "hierarchy": {
+        "level_1": "Scale Titles",
+        "level_2": "Drop",
+        "level_3": "Placeholder",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/scale-titles/drop/placeholder",
+        "serial": 24,
+        "locator_key": "https://misterhorse.com/category/scale-titles/drop/placeholder||24"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08651",
+      "source_id": 8651,
+      "pack_slug": "scale-titles",
+      "category_group": "motion-templates",
+      "effect_name": "Bubble 1-Line Linear",
+      "display_name": "Bubble 1-Line Linear (Drop / Bubble)",
+      "variant_tag": "linear",
+      "hierarchy": {
+        "level_1": "Scale Titles",
+        "level_2": "Drop",
+        "level_3": "Bubble",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/scale-titles/drop/bubble",
+        "serial": 1,
+        "locator_key": "https://misterhorse.com/category/scale-titles/drop/bubble||1"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08652",
+      "source_id": 8652,
+      "pack_slug": "scale-titles",
+      "category_group": "motion-templates",
+      "effect_name": "Bubble 1-Line Ease",
+      "display_name": "Bubble 1-Line Ease (Drop / Bubble)",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Scale Titles",
+        "level_2": "Drop",
+        "level_3": "Bubble",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/scale-titles/drop/bubble",
+        "serial": 2,
+        "locator_key": "https://misterhorse.com/category/scale-titles/drop/bubble||2"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08653",
+      "source_id": 8653,
+      "pack_slug": "scale-titles",
+      "category_group": "motion-templates",
+      "effect_name": "Bubble 1-Line Popup",
+      "display_name": "Bubble 1-Line Popup (Drop / Bubble)",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Scale Titles",
+        "level_2": "Drop",
+        "level_3": "Bubble",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/scale-titles/drop/bubble",
+        "serial": 3,
+        "locator_key": "https://misterhorse.com/category/scale-titles/drop/bubble||3"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08654",
+      "source_id": 8654,
+      "pack_slug": "scale-titles",
+      "category_group": "motion-templates",
+      "effect_name": "Bubble 1-Line Overshoot",
+      "display_name": "Bubble 1-Line Overshoot (Drop / Bubble)",
+      "variant_tag": "overshoot",
+      "hierarchy": {
+        "level_1": "Scale Titles",
+        "level_2": "Drop",
+        "level_3": "Bubble",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/scale-titles/drop/bubble",
+        "serial": 4,
+        "locator_key": "https://misterhorse.com/category/scale-titles/drop/bubble||4"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08655",
+      "source_id": 8655,
+      "pack_slug": "scale-titles",
+      "category_group": "motion-templates",
+      "effect_name": "Bubble Long Text 1 Linear",
+      "display_name": "Bubble Long Text 1 Linear (Drop / Bubble)",
+      "variant_tag": "linear",
+      "hierarchy": {
+        "level_1": "Scale Titles",
+        "level_2": "Drop",
+        "level_3": "Bubble",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/scale-titles/drop/bubble",
+        "serial": 5,
+        "locator_key": "https://misterhorse.com/category/scale-titles/drop/bubble||5"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08656",
+      "source_id": 8656,
+      "pack_slug": "scale-titles",
+      "category_group": "motion-templates",
+      "effect_name": "Bubble Long Text 1 Ease",
+      "display_name": "Bubble Long Text 1 Ease (Drop / Bubble)",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Scale Titles",
+        "level_2": "Drop",
+        "level_3": "Bubble",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/scale-titles/drop/bubble",
+        "serial": 6,
+        "locator_key": "https://misterhorse.com/category/scale-titles/drop/bubble||6"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08657",
+      "source_id": 8657,
+      "pack_slug": "scale-titles",
+      "category_group": "motion-templates",
+      "effect_name": "Bubble Long Text 1 Popup",
+      "display_name": "Bubble Long Text 1 Popup (Drop / Bubble)",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Scale Titles",
+        "level_2": "Drop",
+        "level_3": "Bubble",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/scale-titles/drop/bubble",
+        "serial": 7,
+        "locator_key": "https://misterhorse.com/category/scale-titles/drop/bubble||7"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08658",
+      "source_id": 8658,
+      "pack_slug": "scale-titles",
+      "category_group": "motion-templates",
+      "effect_name": "Bubble Long Text 1 Overshoot",
+      "display_name": "Bubble Long Text 1 Overshoot (Drop / Bubble)",
+      "variant_tag": "overshoot",
+      "hierarchy": {
+        "level_1": "Scale Titles",
+        "level_2": "Drop",
+        "level_3": "Bubble",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/scale-titles/drop/bubble",
+        "serial": 8,
+        "locator_key": "https://misterhorse.com/category/scale-titles/drop/bubble||8"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08659",
+      "source_id": 8659,
+      "pack_slug": "scale-titles",
+      "category_group": "motion-templates",
+      "effect_name": "Callout Title 1 Linear",
+      "display_name": "Callout Title 1 Linear (Drop / Callouts)",
+      "variant_tag": "linear",
+      "hierarchy": {
+        "level_1": "Scale Titles",
+        "level_2": "Drop",
+        "level_3": "Callouts",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/scale-titles/drop/callouts",
+        "serial": 1,
+        "locator_key": "https://misterhorse.com/category/scale-titles/drop/callouts||1"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08660",
+      "source_id": 8660,
+      "pack_slug": "scale-titles",
+      "category_group": "motion-templates",
+      "effect_name": "Callout Title 1 Ease",
+      "display_name": "Callout Title 1 Ease (Drop / Callouts)",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Scale Titles",
+        "level_2": "Drop",
+        "level_3": "Callouts",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/scale-titles/drop/callouts",
+        "serial": 2,
+        "locator_key": "https://misterhorse.com/category/scale-titles/drop/callouts||2"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08661",
+      "source_id": 8661,
+      "pack_slug": "scale-titles",
+      "category_group": "motion-templates",
+      "effect_name": "Callout Title 1 Popup",
+      "display_name": "Callout Title 1 Popup (Drop / Callouts)",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Scale Titles",
+        "level_2": "Drop",
+        "level_3": "Callouts",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/scale-titles/drop/callouts",
+        "serial": 3,
+        "locator_key": "https://misterhorse.com/category/scale-titles/drop/callouts||3"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08662",
+      "source_id": 8662,
+      "pack_slug": "scale-titles",
+      "category_group": "motion-templates",
+      "effect_name": "Callout Title 1 Overshoot",
+      "display_name": "Callout Title 1 Overshoot (Drop / Callouts)",
+      "variant_tag": "overshoot",
+      "hierarchy": {
+        "level_1": "Scale Titles",
+        "level_2": "Drop",
+        "level_3": "Callouts",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/scale-titles/drop/callouts",
+        "serial": 4,
+        "locator_key": "https://misterhorse.com/category/scale-titles/drop/callouts||4"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08663",
+      "source_id": 8663,
+      "pack_slug": "scale-titles",
+      "category_group": "motion-templates",
+      "effect_name": "Callout Title 2 Linear",
+      "display_name": "Callout Title 2 Linear (Drop / Callouts)",
+      "variant_tag": "linear",
+      "hierarchy": {
+        "level_1": "Scale Titles",
+        "level_2": "Drop",
+        "level_3": "Callouts",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/scale-titles/drop/callouts",
+        "serial": 5,
+        "locator_key": "https://misterhorse.com/category/scale-titles/drop/callouts||5"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08664",
+      "source_id": 8664,
+      "pack_slug": "scale-titles",
+      "category_group": "motion-templates",
+      "effect_name": "Callout Title 2 Ease",
+      "display_name": "Callout Title 2 Ease (Drop / Callouts)",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Scale Titles",
+        "level_2": "Drop",
+        "level_3": "Callouts",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/scale-titles/drop/callouts",
+        "serial": 6,
+        "locator_key": "https://misterhorse.com/category/scale-titles/drop/callouts||6"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08665",
+      "source_id": 8665,
+      "pack_slug": "scale-titles",
+      "category_group": "motion-templates",
+      "effect_name": "Callout Title 2 Popup",
+      "display_name": "Callout Title 2 Popup (Drop / Callouts)",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Scale Titles",
+        "level_2": "Drop",
+        "level_3": "Callouts",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/scale-titles/drop/callouts",
+        "serial": 7,
+        "locator_key": "https://misterhorse.com/category/scale-titles/drop/callouts||7"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08666",
+      "source_id": 8666,
+      "pack_slug": "scale-titles",
+      "category_group": "motion-templates",
+      "effect_name": "Callout Title 2 Overshoot",
+      "display_name": "Callout Title 2 Overshoot (Drop / Callouts)",
+      "variant_tag": "overshoot",
+      "hierarchy": {
+        "level_1": "Scale Titles",
+        "level_2": "Drop",
+        "level_3": "Callouts",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/scale-titles/drop/callouts",
+        "serial": 8,
+        "locator_key": "https://misterhorse.com/category/scale-titles/drop/callouts||8"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08667",
+      "source_id": 8667,
+      "pack_slug": "scale-titles",
+      "category_group": "motion-templates",
+      "effect_name": "Callout Title 3 Linear",
+      "display_name": "Callout Title 3 Linear (Drop / Callouts)",
+      "variant_tag": "linear",
+      "hierarchy": {
+        "level_1": "Scale Titles",
+        "level_2": "Drop",
+        "level_3": "Callouts",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/scale-titles/drop/callouts",
+        "serial": 9,
+        "locator_key": "https://misterhorse.com/category/scale-titles/drop/callouts||9"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08668",
+      "source_id": 8668,
+      "pack_slug": "scale-titles",
+      "category_group": "motion-templates",
+      "effect_name": "Callout Title 4 Popup",
+      "display_name": "Callout Title 4 Popup (Drop / Callouts)",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Scale Titles",
+        "level_2": "Drop",
+        "level_3": "Callouts",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/scale-titles/drop/callouts",
+        "serial": 10,
+        "locator_key": "https://misterhorse.com/category/scale-titles/drop/callouts||10"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08669",
+      "source_id": 8669,
+      "pack_slug": "scale-titles",
+      "category_group": "motion-templates",
+      "effect_name": "Callout Title 3 Popup",
+      "display_name": "Callout Title 3 Popup (Drop / Callouts)",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Scale Titles",
+        "level_2": "Drop",
+        "level_3": "Callouts",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/scale-titles/drop/callouts",
+        "serial": 11,
+        "locator_key": "https://misterhorse.com/category/scale-titles/drop/callouts||11"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08670",
+      "source_id": 8670,
+      "pack_slug": "scale-titles",
+      "category_group": "motion-templates",
+      "effect_name": "Callout Title 3 Ease",
+      "display_name": "Callout Title 3 Ease (Drop / Callouts)",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Scale Titles",
+        "level_2": "Drop",
+        "level_3": "Callouts",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/scale-titles/drop/callouts",
+        "serial": 12,
+        "locator_key": "https://misterhorse.com/category/scale-titles/drop/callouts||12"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08671",
+      "source_id": 8671,
+      "pack_slug": "scale-titles",
+      "category_group": "motion-templates",
+      "effect_name": "Callout Title 3 Overshoot",
+      "display_name": "Callout Title 3 Overshoot (Drop / Callouts)",
+      "variant_tag": "overshoot",
+      "hierarchy": {
+        "level_1": "Scale Titles",
+        "level_2": "Drop",
+        "level_3": "Callouts",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/scale-titles/drop/callouts",
+        "serial": 13,
+        "locator_key": "https://misterhorse.com/category/scale-titles/drop/callouts||13"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08672",
+      "source_id": 8672,
+      "pack_slug": "scale-titles",
+      "category_group": "motion-templates",
+      "effect_name": "Callout Title 4 Linear",
+      "display_name": "Callout Title 4 Linear (Drop / Callouts)",
+      "variant_tag": "linear",
+      "hierarchy": {
+        "level_1": "Scale Titles",
+        "level_2": "Drop",
+        "level_3": "Callouts",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/scale-titles/drop/callouts",
+        "serial": 14,
+        "locator_key": "https://misterhorse.com/category/scale-titles/drop/callouts||14"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08673",
+      "source_id": 8673,
+      "pack_slug": "scale-titles",
+      "category_group": "motion-templates",
+      "effect_name": "Callout Title 4 Ease",
+      "display_name": "Callout Title 4 Ease (Drop / Callouts)",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Scale Titles",
+        "level_2": "Drop",
+        "level_3": "Callouts",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/scale-titles/drop/callouts",
+        "serial": 15,
+        "locator_key": "https://misterhorse.com/category/scale-titles/drop/callouts||15"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_08674",
+      "source_id": 8674,
+      "pack_slug": "scale-titles",
+      "category_group": "motion-templates",
+      "effect_name": "Callout Title 4 Overshoot",
+      "display_name": "Callout Title 4 Overshoot (Drop / Callouts)",
+      "variant_tag": "overshoot",
+      "hierarchy": {
+        "level_1": "Scale Titles",
+        "level_2": "Drop",
+        "level_3": "Callouts",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/scale-titles/drop/callouts",
+        "serial": 16,
+        "locator_key": "https://misterhorse.com/category/scale-titles/drop/callouts||16"
+      },
+      "status": "unverified"
+    }
+  ]
+}

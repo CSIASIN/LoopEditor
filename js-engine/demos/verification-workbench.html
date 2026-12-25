@@ -1,0 +1,395 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Out-of-System Verification Workbench — LoopEditor</title>
+  <link rel="stylesheet" href="shared-demo.css">
+</head>
+<body>
+  <header id="topbar" class="topbar"></header>
+  <main class="container">
+    <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;margin-bottom:16px;">
+      <div>
+        <h1 style="margin:0;font-size:22px;">Out-of-System Verification Workbench</h1>
+        <p class="muted small" style="margin:4px 0 0 0;">Compare each pilot spec side-by-side against its exact Mister Horse reference page &amp; tile serial. Decisions persist in localStorage and export to <code>catalog/verification-ledger.json</code>.</p>
+      </div>
+      <div style="display:flex;gap:8px;flex-wrap:wrap;">
+        <button id="exportLedgerBtn" class="primary">Export verification-ledger.json</button>
+        <button id="resetLocalBtn">Reset Local Overrides</button>
+      </div>
+    </div>
+
+    <div id="summaryStats" class="stat-row"></div>
+
+    <div class="grid-2">
+      <section class="card">
+        <input id="searchInput" type="search" placeholder="Search catalog_id, name, serial...">
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:8px;">
+          <select id="statusFilter">
+            <option value="all">All Statuses</option>
+            <option value="in-review">In Review</option>
+            <option value="verified">Verified</option>
+            <option value="needs-fix">Needs Fix</option>
+          </select>
+          <select id="packSelect">
+            <option value="all">All 19 Packs</option>
+          </select>
+        </div>
+        <div id="queueList" class="list"></div>
+      </section>
+
+      <section class="card">
+        <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;">
+          <div>
+            <div id="breadcrumb" class="small muted mono"></div>
+            <h2 id="itemTitle" style="margin:4px 0 0 0;">Select an item</h2>
+          </div>
+          <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap;">
+            <span id="serialBadge" class="serial-pill">Tile #1</span>
+            <button id="openRefBtn" class="primary">Open Mister Horse Reference ↗</button>
+          </div>
+        </div>
+
+        <div id="verifyStage" class="stage" style="margin-top:14px;"></div>
+
+        <div class="controls" style="justify-content:space-between;">
+          <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap;">
+            <button id="prevBtn">← Prev</button>
+            <button id="nextBtn">Next →</button>
+            <span id="backfaceBadge" class="badge good">3D backface-visibility: hidden</span>
+            <span id="licenseBadge" class="badge"></span>
+          </div>
+          <label class="small muted">Scrub:
+            <input id="scrubInput" type="range" min="0" max="1" step="0.01" value="0.5" style="width:160px;vertical-align:middle;">
+          </label>
+        </div>
+
+        <div style="margin-top:18px;border-top:1px solid var(--border);padding-top:16px;display:grid;grid-template-columns:1fr 1fr;gap:14px;">
+          <div>
+            <label class="small muted">Variant Tag (e.g. vhs, betacam, animated, v2)</label>
+            <input id="variantInput" type="text" placeholder="variant_tag">
+            <label class="small muted" style="display:block;margin-top:10px;">Reviewer Notes</label>
+            <textarea id="notesInput" placeholder="Describe any timing, easing, alignment, or visual mismatch..."></textarea>
+          </div>
+          <div>
+            <div class="small muted" style="margin-bottom:8px;">Cross-Target Check &amp; Decision</div>
+            <div style="display:flex;gap:14px;flex-wrap:wrap;margin-bottom:12px;">
+              <label class="small"><input id="chkJs" type="checkbox"> JS Engine OK</label>
+              <label class="small"><input id="chkAe" type="checkbox"> AE .jsx OK</label>
+              <label class="small"><input id="chkLoop" type="checkbox"> LoopEditor OK</label>
+            </div>
+            <div style="display:flex;gap:8px;flex-wrap:wrap;">
+              <button id="markVerifiedBtn" class="good">✓ Mark Verified</button>
+              <button id="markFixBtn" class="bad">✗ Needs Fix</button>
+              <button id="markReviewBtn">↺ In Review</button>
+            </div>
+            <div id="savedHint" class="small muted" style="margin-top:10px;"></div>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <script type="module">
+    import { engine_1_mount, configureDebug } from '../src/engine_1.js';
+    import { PILOT_CATALOG, MASTER_INDEX } from './pilot-data.js';
+    import { renderTopNav } from './shared-demo.js';
+
+    configureDebug({ enabled: false });
+    renderTopNav('verification-workbench.html');
+
+    const STORAGE_KEY = 'loopeditor_verify_ledger_v2';
+    let overrides = {};
+    try {
+      const saved = localStorage.getItem(STORAGE_KEY);
+      if (saved !== null) {
+        overrides = JSON.parse(saved);
+      }
+    } catch (ignoreErr) {
+      overrides = {};
+    }
+
+    function getState(item) {
+      const ov = overrides[item.catalog_id];
+      if (ov !== undefined) {
+        return ov;
+      }
+      return {
+        status: item.status || 'in-review',
+        variant_tag: item.variant_tag || '',
+        notes: '',
+        verified_targets: { js: false, ae: false, loopeditor: false },
+        updated_at: null,
+      };
+    }
+
+    function saveState(catalogId, state) {
+      state.updated_at = new Date().toISOString();
+      overrides[catalogId] = state;
+      localStorage.setItem(STORAGE_KEY, JSON.stringify(overrides));
+    }
+
+    const packSelect = document.getElementById('packSelect');
+    for (let i = 0; i < MASTER_INDEX.packs.length; i = i + 1) {
+      const p = MASTER_INDEX.packs[i];
+      const opt = document.createElement('option');
+      opt.value = p.packSlug;
+      opt.textContent = String(p.packIndex).padStart(2, '0') + ' · ' + p.packSlug;
+      packSelect.appendChild(opt);
+    }
+
+    let filtered = PILOT_CATALOG.items.slice();
+    let activeIndex = 0;
+    let mounted = null;
+
+    const searchInput = document.getElementById('searchInput');
+    const statusFilter = document.getElementById('statusFilter');
+    const queueList = document.getElementById('queueList');
+    const summaryStats = document.getElementById('summaryStats');
+    const breadcrumb = document.getElementById('breadcrumb');
+    const itemTitle = document.getElementById('itemTitle');
+    const serialBadge = document.getElementById('serialBadge');
+    const verifyStage = document.getElementById('verifyStage');
+    const backfaceBadge = document.getElementById('backfaceBadge');
+    const licenseBadge = document.getElementById('licenseBadge');
+    const variantInput = document.getElementById('variantInput');
+    const notesInput = document.getElementById('notesInput');
+    const chkJs = document.getElementById('chkJs');
+    const chkAe = document.getElementById('chkAe');
+    const chkLoop = document.getElementById('chkLoop');
+    const savedHint = document.getElementById('savedHint');
+    const scrubInput = document.getElementById('scrubInput');
+
+    function updateSummary() {
+      let verified = 0;
+      let needsFix = 0;
+      let inReview = 0;
+      for (let i = 0; i < PILOT_CATALOG.items.length; i = i + 1) {
+        const st = getState(PILOT_CATALOG.items[i]).status;
+        if (st === 'verified') {
+          verified = verified + 1;
+        } else if (st === 'needs-fix') {
+          needsFix = needsFix + 1;
+        } else {
+          inReview = inReview + 1;
+        }
+      }
+      summaryStats.innerHTML =
+        '<div class="stat"><div class="num" style="color:var(--good);">' + verified + '</div><div class="lbl">Verified</div></div>' +
+        '<div class="stat"><div class="num" style="color:var(--warn);">' + inReview + '</div><div class="lbl">In Review</div></div>' +
+        '<div class="stat"><div class="num" style="color:var(--bad);">' + needsFix + '</div><div class="lbl">Needs Fix</div></div>' +
+        '<div class="stat"><div class="num">' + PILOT_CATALOG.items.length + '</div><div class="lbl">Pilot Queue (All 19 Packs)</div></div>';
+    }
+
+    function applyFilters() {
+      const q = searchInput.value.trim().toLowerCase();
+      const sf = statusFilter.value;
+      const pk = packSelect.value;
+      filtered = [];
+      for (let i = 0; i < PILOT_CATALOG.items.length; i = i + 1) {
+        const item = PILOT_CATALOG.items[i];
+        const st = getState(item);
+        if (sf !== 'all' && st.status !== sf) {
+          continue;
+        }
+        if (pk !== 'all' && item.pack_slug !== pk) {
+          continue;
+        }
+        const hay = (item.catalog_id + ' ' + item.display_name + ' ' + item.pack_slug + ' #' + item.reference.serial).toLowerCase();
+        if (q !== '' && hay.indexOf(q) === -1) {
+          continue;
+        }
+        filtered.push(item);
+      }
+      if (activeIndex >= filtered.length) {
+        activeIndex = 0;
+      }
+      renderQueue();
+      renderActive();
+    }
+
+    function renderQueue() {
+      queueList.innerHTML = '';
+      for (let i = 0; i < filtered.length; i = i + 1) {
+        const item = filtered[i];
+        const st = getState(item);
+        let pillCls = 'warn';
+        if (st.status === 'verified') {
+          pillCls = 'good';
+        } else if (st.status === 'needs-fix') {
+          pillCls = 'bad';
+        }
+        const btn = document.createElement('button');
+        btn.className = 'list-item';
+        if (i === activeIndex) {
+          btn.classList.add('selected');
+        }
+        btn.innerHTML =
+          '<div class="title">' + item.display_name + '</div>' +
+          '<div class="meta">' + item.catalog_id + ' · #' + item.reference.serial + ' · <span class="badge ' + pillCls + '">' + st.status + '</span></div>';
+        btn.addEventListener('click', function () {
+          activeIndex = i;
+          renderQueue();
+          renderActive();
+        });
+        queueList.appendChild(btn);
+      }
+    }
+
+    function renderActive() {
+      if (mounted !== null) {
+        mounted.destroy();
+        mounted = null;
+      }
+      if (filtered.length === 0) {
+        itemTitle.textContent = 'No matching items';
+        breadcrumb.textContent = '';
+        verifyStage.innerHTML = '';
+        return;
+      }
+      const item = filtered[activeIndex];
+      const st = getState(item);
+      const h = item.hierarchy;
+      const crumbs = [h.level_1, h.level_2, h.level_3, h.level_4, h.level_5].filter(function (v) {
+        return v !== '';
+      });
+      breadcrumb.textContent = item.catalog_id + ' · ' + crumbs.join(' › ');
+      itemTitle.textContent = item.display_name;
+      serialBadge.textContent = 'Tile #' + item.reference.serial;
+      if (item.is_3d === true) {
+        backfaceBadge.style.display = 'inline-flex';
+        backfaceBadge.textContent = '3D backface-visibility: ' + item.backface_visibility;
+      } else {
+        backfaceBadge.style.display = 'none';
+      }
+      if (item.asset_meta) {
+        licenseBadge.textContent = item.asset_meta.license + ' · ' + item.asset_meta.source;
+      } else {
+        licenseBadge.textContent = item.category_group;
+      }
+      variantInput.value = st.variant_tag || '';
+      notesInput.value = st.notes || '';
+      chkJs.checked = st.verified_targets.js === true;
+      chkAe.checked = st.verified_targets.ae === true;
+      chkLoop.checked = st.verified_targets.loopeditor === true;
+      savedHint.textContent = st.updated_at ? 'Last saved: ' + st.updated_at : 'Not yet reviewed in this browser.';
+      mounted = engine_1_mount(verifyStage, item, { duration: item.default_duration, loop: true, autoPlay: true });
+    }
+
+    function commitDecision(newStatus) {
+      if (filtered.length === 0) {
+        return;
+      }
+      const item = filtered[activeIndex];
+      const updated = {
+        status: newStatus,
+        variant_tag: variantInput.value.trim(),
+        notes: notesInput.value.trim(),
+        verified_targets: {
+          js: chkJs.checked,
+          ae: chkAe.checked,
+          loopeditor: chkLoop.checked,
+        },
+        updated_at: null,
+      };
+      saveState(item.catalog_id, updated);
+      updateSummary();
+      applyFilters();
+    }
+
+    document.getElementById('openRefBtn').addEventListener('click', function () {
+      if (filtered.length === 0) {
+        return;
+      }
+      const item = filtered[activeIndex];
+      // Synced companion window so user compares side-by-side without piling up tabs.
+      window.open(item.reference.url, 'mh_reference_win', 'noopener,width=1024,height=768');
+    });
+    document.getElementById('prevBtn').addEventListener('click', function () {
+      if (activeIndex > 0) {
+        activeIndex = activeIndex - 1;
+        renderQueue();
+        renderActive();
+      }
+    });
+    document.getElementById('nextBtn').addEventListener('click', function () {
+      if (activeIndex < filtered.length - 1) {
+        activeIndex = activeIndex + 1;
+        renderQueue();
+        renderActive();
+      }
+    });
+    document.getElementById('markVerifiedBtn').addEventListener('click', function () { commitDecision('verified'); });
+    document.getElementById('markFixBtn').addEventListener('click', function () { commitDecision('needs-fix'); });
+    document.getElementById('markReviewBtn').addEventListener('click', function () { commitDecision('in-review'); });
+    scrubInput.addEventListener('input', function () {
+      if (mounted !== null) {
+        mounted.pause();
+        mounted.setProgress(Number(scrubInput.value));
+      }
+    });
+    document.getElementById('exportLedgerBtn').addEventListener('click', function () {
+      const entries = {};
+      let verified = 0;
+      let needsFix = 0;
+      let inReview = 0;
+      for (let i = 0; i < PILOT_CATALOG.items.length; i = i + 1) {
+        const item = PILOT_CATALOG.items[i];
+        const st = getState(item);
+        if (st.status === 'verified') {
+          verified = verified + 1;
+        } else if (st.status === 'needs-fix') {
+          needsFix = needsFix + 1;
+        } else {
+          inReview = inReview + 1;
+        }
+        entries[item.catalog_id] = {
+          catalog_id: item.catalog_id,
+          pack_slug: item.pack_slug,
+          display_name: item.display_name,
+          variant_tag: st.variant_tag,
+          reference_url: item.reference.url,
+          serial: item.reference.serial,
+          status: st.status,
+          verified_targets: st.verified_targets,
+          notes: st.notes,
+          updated_at: st.updated_at,
+        };
+      }
+      const payload = {
+        schemaVersion: '2.0',
+        totalCatalogItems: MASTER_INDEX.totalItems,
+        totalPilotItems: PILOT_CATALOG.items.length,
+        summary: {
+          verified: verified,
+          'in-review': inReview,
+          'needs-fix': needsFix,
+          unverified: MASTER_INDEX.totalItems - PILOT_CATALOG.items.length,
+        },
+        entries: entries,
+      };
+      const blob = new Blob([JSON.stringify(payload, null, 2)], { type: 'application/json' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = 'verification-ledger.json';
+      a.click();
+      URL.revokeObjectURL(url);
+    });
+    document.getElementById('resetLocalBtn').addEventListener('click', function () {
+      localStorage.removeItem(STORAGE_KEY);
+      overrides = {};
+      updateSummary();
+      applyFilters();
+    });
+
+    searchInput.addEventListener('input', applyFilters);
+    statusFilter.addEventListener('change', applyFilters);
+    packSelect.addEventListener('change', applyFilters);
+
+    updateSummary();
+    applyFilters();
+  </script>
+</body>
+</html>

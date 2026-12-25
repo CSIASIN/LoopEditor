@@ -1,0 +1,6062 @@
+{
+  "schemaVersion": "2.0",
+  "packIndex": 8,
+  "packSlug": "overlays",
+  "sheetName": "overlays",
+  "categoryLabel": "Overlays",
+  "categoryGroup": "visual-assets",
+  "totalItems": 263,
+  "minSourceId": 7005,
+  "maxSourceId": 7267,
+  "items": [
+    {
+      "catalog_id": "mh_07005",
+      "source_id": 7005,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "Glitch 08",
+      "display_name": "Glitch 08",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "VHS & Betacam",
+        "level_3": "Organic",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/vhs-and-betacam/organic",
+        "serial": 1,
+        "locator_key": "https://misterhorse.com/category/overlays/vhs-and-betacam/organic||1"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07006",
+      "source_id": 7006,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "Glitch 10",
+      "display_name": "Glitch 10",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "VHS & Betacam",
+        "level_3": "Organic",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/vhs-and-betacam/organic",
+        "serial": 2,
+        "locator_key": "https://misterhorse.com/category/overlays/vhs-and-betacam/organic||2"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07007",
+      "source_id": 7007,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "Glitch 02",
+      "display_name": "Glitch 02",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "VHS & Betacam",
+        "level_3": "Organic",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/vhs-and-betacam/organic",
+        "serial": 3,
+        "locator_key": "https://misterhorse.com/category/overlays/vhs-and-betacam/organic||3"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07008",
+      "source_id": 7008,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "Glitch 16",
+      "display_name": "Glitch 16",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "VHS & Betacam",
+        "level_3": "Organic",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/vhs-and-betacam/organic",
+        "serial": 4,
+        "locator_key": "https://misterhorse.com/category/overlays/vhs-and-betacam/organic||4"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07009",
+      "source_id": 7009,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "Glitch 12",
+      "display_name": "Glitch 12",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "VHS & Betacam",
+        "level_3": "Organic",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/vhs-and-betacam/organic",
+        "serial": 5,
+        "locator_key": "https://misterhorse.com/category/overlays/vhs-and-betacam/organic||5"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07010",
+      "source_id": 7010,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "Glitch 17",
+      "display_name": "Glitch 17",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "VHS & Betacam",
+        "level_3": "Organic",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/vhs-and-betacam/organic",
+        "serial": 6,
+        "locator_key": "https://misterhorse.com/category/overlays/vhs-and-betacam/organic||6"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07011",
+      "source_id": 7011,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "Glitch 25",
+      "display_name": "Glitch 25",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "VHS & Betacam",
+        "level_3": "Organic",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/vhs-and-betacam/organic",
+        "serial": 7,
+        "locator_key": "https://misterhorse.com/category/overlays/vhs-and-betacam/organic||7"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07012",
+      "source_id": 7012,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "Glitch 23",
+      "display_name": "Glitch 23",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "VHS & Betacam",
+        "level_3": "Organic",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/vhs-and-betacam/organic",
+        "serial": 8,
+        "locator_key": "https://misterhorse.com/category/overlays/vhs-and-betacam/organic||8"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07013",
+      "source_id": 7013,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "Glitch 07",
+      "display_name": "Glitch 07",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "VHS & Betacam",
+        "level_3": "Organic",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/vhs-and-betacam/organic",
+        "serial": 9,
+        "locator_key": "https://misterhorse.com/category/overlays/vhs-and-betacam/organic||9"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07014",
+      "source_id": 7014,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "Glitch 24",
+      "display_name": "Glitch 24",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "VHS & Betacam",
+        "level_3": "Organic",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/vhs-and-betacam/organic",
+        "serial": 10,
+        "locator_key": "https://misterhorse.com/category/overlays/vhs-and-betacam/organic||10"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07015",
+      "source_id": 7015,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "Glitch 19",
+      "display_name": "Glitch 19",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "VHS & Betacam",
+        "level_3": "Organic",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/vhs-and-betacam/organic",
+        "serial": 11,
+        "locator_key": "https://misterhorse.com/category/overlays/vhs-and-betacam/organic||11"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07016",
+      "source_id": 7016,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "Glitch 22",
+      "display_name": "Glitch 22",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "VHS & Betacam",
+        "level_3": "Organic",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/vhs-and-betacam/organic",
+        "serial": 12,
+        "locator_key": "https://misterhorse.com/category/overlays/vhs-and-betacam/organic||12"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07017",
+      "source_id": 7017,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "Glitch 20",
+      "display_name": "Glitch 20",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "VHS & Betacam",
+        "level_3": "Organic",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/vhs-and-betacam/organic",
+        "serial": 13,
+        "locator_key": "https://misterhorse.com/category/overlays/vhs-and-betacam/organic||13"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07018",
+      "source_id": 7018,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "Glitch 11",
+      "display_name": "Glitch 11",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "VHS & Betacam",
+        "level_3": "Organic",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/vhs-and-betacam/organic",
+        "serial": 14,
+        "locator_key": "https://misterhorse.com/category/overlays/vhs-and-betacam/organic||14"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07019",
+      "source_id": 7019,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "Glitch 15",
+      "display_name": "Glitch 15",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "VHS & Betacam",
+        "level_3": "Organic",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/vhs-and-betacam/organic",
+        "serial": 15,
+        "locator_key": "https://misterhorse.com/category/overlays/vhs-and-betacam/organic||15"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07020",
+      "source_id": 7020,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "Glitch 03",
+      "display_name": "Glitch 03",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "VHS & Betacam",
+        "level_3": "Organic",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/vhs-and-betacam/organic",
+        "serial": 16,
+        "locator_key": "https://misterhorse.com/category/overlays/vhs-and-betacam/organic||16"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07021",
+      "source_id": 7021,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "Glitch 09",
+      "display_name": "Glitch 09",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "VHS & Betacam",
+        "level_3": "Organic",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/vhs-and-betacam/organic",
+        "serial": 17,
+        "locator_key": "https://misterhorse.com/category/overlays/vhs-and-betacam/organic||17"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07022",
+      "source_id": 7022,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "Glitch 13",
+      "display_name": "Glitch 13",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "VHS & Betacam",
+        "level_3": "Organic",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/vhs-and-betacam/organic",
+        "serial": 18,
+        "locator_key": "https://misterhorse.com/category/overlays/vhs-and-betacam/organic||18"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07023",
+      "source_id": 7023,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "Glitch 04",
+      "display_name": "Glitch 04",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "VHS & Betacam",
+        "level_3": "Organic",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/vhs-and-betacam/organic",
+        "serial": 19,
+        "locator_key": "https://misterhorse.com/category/overlays/vhs-and-betacam/organic||19"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07024",
+      "source_id": 7024,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "Glitch 05",
+      "display_name": "Glitch 05",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "VHS & Betacam",
+        "level_3": "Organic",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/vhs-and-betacam/organic",
+        "serial": 20,
+        "locator_key": "https://misterhorse.com/category/overlays/vhs-and-betacam/organic||20"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07025",
+      "source_id": 7025,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "Glitch 14",
+      "display_name": "Glitch 14",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "VHS & Betacam",
+        "level_3": "Organic",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/vhs-and-betacam/organic",
+        "serial": 21,
+        "locator_key": "https://misterhorse.com/category/overlays/vhs-and-betacam/organic||21"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07026",
+      "source_id": 7026,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "Glitch 21",
+      "display_name": "Glitch 21",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "VHS & Betacam",
+        "level_3": "Organic",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/vhs-and-betacam/organic",
+        "serial": 22,
+        "locator_key": "https://misterhorse.com/category/overlays/vhs-and-betacam/organic||22"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07027",
+      "source_id": 7027,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "Glitch 01",
+      "display_name": "Glitch 01",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "VHS & Betacam",
+        "level_3": "Organic",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/vhs-and-betacam/organic",
+        "serial": 23,
+        "locator_key": "https://misterhorse.com/category/overlays/vhs-and-betacam/organic||23"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07028",
+      "source_id": 7028,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "Glitch 26",
+      "display_name": "Glitch 26",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "VHS & Betacam",
+        "level_3": "Organic",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/vhs-and-betacam/organic",
+        "serial": 24,
+        "locator_key": "https://misterhorse.com/category/overlays/vhs-and-betacam/organic||24"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07029",
+      "source_id": 7029,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "Glitch 06",
+      "display_name": "Glitch 06",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "VHS & Betacam",
+        "level_3": "Organic",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/vhs-and-betacam/organic",
+        "serial": 25,
+        "locator_key": "https://misterhorse.com/category/overlays/vhs-and-betacam/organic||25"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07030",
+      "source_id": 7030,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "Glitch 18",
+      "display_name": "Glitch 18",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "VHS & Betacam",
+        "level_3": "Organic",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/vhs-and-betacam/organic",
+        "serial": 26,
+        "locator_key": "https://misterhorse.com/category/overlays/vhs-and-betacam/organic||26"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07031",
+      "source_id": 7031,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "VHS",
+      "display_name": "VHS (VHS & Betacam / Generated #1)",
+      "variant_tag": "vhs",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "VHS & Betacam",
+        "level_3": "Generated",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/vhs-and-betacam/generated",
+        "serial": 1,
+        "locator_key": "https://misterhorse.com/category/overlays/vhs-and-betacam/generated||1"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07032",
+      "source_id": 7032,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "VHS",
+      "display_name": "VHS (VHS & Betacam / Generated #2)",
+      "variant_tag": "vhs",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "VHS & Betacam",
+        "level_3": "Generated",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/vhs-and-betacam/generated",
+        "serial": 2,
+        "locator_key": "https://misterhorse.com/category/overlays/vhs-and-betacam/generated||2"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07033",
+      "source_id": 7033,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "VHS Noise",
+      "display_name": "VHS Noise",
+      "variant_tag": "vhs",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "VHS & Betacam",
+        "level_3": "Generated",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/vhs-and-betacam/generated",
+        "serial": 3,
+        "locator_key": "https://misterhorse.com/category/overlays/vhs-and-betacam/generated||3"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07034",
+      "source_id": 7034,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "Film Burn 23",
+      "display_name": "Film Burn 23",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "Film Burns",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/film-burns",
+        "serial": 1,
+        "locator_key": "https://misterhorse.com/category/overlays/film-burns||1"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07035",
+      "source_id": 7035,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "Film Burn 02",
+      "display_name": "Film Burn 02",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "Film Burns",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/film-burns",
+        "serial": 2,
+        "locator_key": "https://misterhorse.com/category/overlays/film-burns||2"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07036",
+      "source_id": 7036,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "Film Burn 08",
+      "display_name": "Film Burn 08",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "Film Burns",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/film-burns",
+        "serial": 3,
+        "locator_key": "https://misterhorse.com/category/overlays/film-burns||3"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07037",
+      "source_id": 7037,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "Film Burn 09",
+      "display_name": "Film Burn 09",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "Film Burns",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/film-burns",
+        "serial": 4,
+        "locator_key": "https://misterhorse.com/category/overlays/film-burns||4"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07038",
+      "source_id": 7038,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "Film Burn 25",
+      "display_name": "Film Burn 25",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "Film Burns",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/film-burns",
+        "serial": 5,
+        "locator_key": "https://misterhorse.com/category/overlays/film-burns||5"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07039",
+      "source_id": 7039,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "Film Burn 18",
+      "display_name": "Film Burn 18",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "Film Burns",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/film-burns",
+        "serial": 6,
+        "locator_key": "https://misterhorse.com/category/overlays/film-burns||6"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07040",
+      "source_id": 7040,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "Film Burn 05",
+      "display_name": "Film Burn 05",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "Film Burns",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/film-burns",
+        "serial": 7,
+        "locator_key": "https://misterhorse.com/category/overlays/film-burns||7"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07041",
+      "source_id": 7041,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "Film Burn 21",
+      "display_name": "Film Burn 21",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "Film Burns",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/film-burns",
+        "serial": 8,
+        "locator_key": "https://misterhorse.com/category/overlays/film-burns||8"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07042",
+      "source_id": 7042,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "Film Burn 28",
+      "display_name": "Film Burn 28",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "Film Burns",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/film-burns",
+        "serial": 9,
+        "locator_key": "https://misterhorse.com/category/overlays/film-burns||9"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07043",
+      "source_id": 7043,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "Film Burn 07",
+      "display_name": "Film Burn 07",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "Film Burns",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/film-burns",
+        "serial": 10,
+        "locator_key": "https://misterhorse.com/category/overlays/film-burns||10"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07044",
+      "source_id": 7044,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "Film Burn 16",
+      "display_name": "Film Burn 16",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "Film Burns",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/film-burns",
+        "serial": 11,
+        "locator_key": "https://misterhorse.com/category/overlays/film-burns||11"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07045",
+      "source_id": 7045,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "Film Burn 01",
+      "display_name": "Film Burn 01",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "Film Burns",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/film-burns",
+        "serial": 12,
+        "locator_key": "https://misterhorse.com/category/overlays/film-burns||12"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07046",
+      "source_id": 7046,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "Film Burn 06",
+      "display_name": "Film Burn 06",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "Film Burns",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/film-burns",
+        "serial": 13,
+        "locator_key": "https://misterhorse.com/category/overlays/film-burns||13"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07047",
+      "source_id": 7047,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "Film Burn 30",
+      "display_name": "Film Burn 30",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "Film Burns",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/film-burns",
+        "serial": 14,
+        "locator_key": "https://misterhorse.com/category/overlays/film-burns||14"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07048",
+      "source_id": 7048,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "Film Burn 03",
+      "display_name": "Film Burn 03",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "Film Burns",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/film-burns",
+        "serial": 15,
+        "locator_key": "https://misterhorse.com/category/overlays/film-burns||15"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07049",
+      "source_id": 7049,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "Film Burn 17",
+      "display_name": "Film Burn 17",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "Film Burns",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/film-burns",
+        "serial": 16,
+        "locator_key": "https://misterhorse.com/category/overlays/film-burns||16"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07050",
+      "source_id": 7050,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "Film Burn 14",
+      "display_name": "Film Burn 14",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "Film Burns",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/film-burns",
+        "serial": 17,
+        "locator_key": "https://misterhorse.com/category/overlays/film-burns||17"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07051",
+      "source_id": 7051,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "Film Burn 04",
+      "display_name": "Film Burn 04",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "Film Burns",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/film-burns",
+        "serial": 18,
+        "locator_key": "https://misterhorse.com/category/overlays/film-burns||18"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07052",
+      "source_id": 7052,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "Film Burn 15",
+      "display_name": "Film Burn 15",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "Film Burns",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/film-burns",
+        "serial": 19,
+        "locator_key": "https://misterhorse.com/category/overlays/film-burns||19"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07053",
+      "source_id": 7053,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "Film Burn 29",
+      "display_name": "Film Burn 29",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "Film Burns",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/film-burns",
+        "serial": 20,
+        "locator_key": "https://misterhorse.com/category/overlays/film-burns||20"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07054",
+      "source_id": 7054,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "Film Burn 12",
+      "display_name": "Film Burn 12",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "Film Burns",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/film-burns",
+        "serial": 21,
+        "locator_key": "https://misterhorse.com/category/overlays/film-burns||21"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07055",
+      "source_id": 7055,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "Film Burn 22",
+      "display_name": "Film Burn 22",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "Film Burns",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/film-burns",
+        "serial": 22,
+        "locator_key": "https://misterhorse.com/category/overlays/film-burns||22"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07056",
+      "source_id": 7056,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "Film Burn 24",
+      "display_name": "Film Burn 24",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "Film Burns",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/film-burns",
+        "serial": 23,
+        "locator_key": "https://misterhorse.com/category/overlays/film-burns||23"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07057",
+      "source_id": 7057,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "Film Burn 27",
+      "display_name": "Film Burn 27",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "Film Burns",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/film-burns",
+        "serial": 24,
+        "locator_key": "https://misterhorse.com/category/overlays/film-burns||24"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07058",
+      "source_id": 7058,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "Film Burn 11",
+      "display_name": "Film Burn 11",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "Film Burns",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/film-burns",
+        "serial": 25,
+        "locator_key": "https://misterhorse.com/category/overlays/film-burns||25"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07059",
+      "source_id": 7059,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "Film Burn 13",
+      "display_name": "Film Burn 13",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "Film Burns",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/film-burns",
+        "serial": 26,
+        "locator_key": "https://misterhorse.com/category/overlays/film-burns||26"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07060",
+      "source_id": 7060,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "Film Burn 26",
+      "display_name": "Film Burn 26",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "Film Burns",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/film-burns",
+        "serial": 27,
+        "locator_key": "https://misterhorse.com/category/overlays/film-burns||27"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07061",
+      "source_id": 7061,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "Film Burn 10",
+      "display_name": "Film Burn 10",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "Film Burns",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/film-burns",
+        "serial": 28,
+        "locator_key": "https://misterhorse.com/category/overlays/film-burns||28"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07062",
+      "source_id": 7062,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "Film Burn 19",
+      "display_name": "Film Burn 19",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "Film Burns",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/film-burns",
+        "serial": 29,
+        "locator_key": "https://misterhorse.com/category/overlays/film-burns||29"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07063",
+      "source_id": 7063,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "Film Burn 20",
+      "display_name": "Film Burn 20",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "Film Burns",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/film-burns",
+        "serial": 30,
+        "locator_key": "https://misterhorse.com/category/overlays/film-burns||30"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07064",
+      "source_id": 7064,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "8mm Film 17",
+      "display_name": "8mm Film 17",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "Film",
+        "level_3": "8mm",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/film/8mm",
+        "serial": 1,
+        "locator_key": "https://misterhorse.com/category/overlays/film/8mm||1"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07065",
+      "source_id": 7065,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "8mm Film 16",
+      "display_name": "8mm Film 16",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "Film",
+        "level_3": "8mm",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/film/8mm",
+        "serial": 2,
+        "locator_key": "https://misterhorse.com/category/overlays/film/8mm||2"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07066",
+      "source_id": 7066,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "8mm Film 3",
+      "display_name": "8mm Film 3",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "Film",
+        "level_3": "8mm",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/film/8mm",
+        "serial": 3,
+        "locator_key": "https://misterhorse.com/category/overlays/film/8mm||3"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07067",
+      "source_id": 7067,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "8mm Film 20",
+      "display_name": "8mm Film 20",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "Film",
+        "level_3": "8mm",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/film/8mm",
+        "serial": 4,
+        "locator_key": "https://misterhorse.com/category/overlays/film/8mm||4"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07068",
+      "source_id": 7068,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "8mm Film 8",
+      "display_name": "8mm Film 8",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "Film",
+        "level_3": "8mm",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/film/8mm",
+        "serial": 5,
+        "locator_key": "https://misterhorse.com/category/overlays/film/8mm||5"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07069",
+      "source_id": 7069,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "8mm Film 5",
+      "display_name": "8mm Film 5",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "Film",
+        "level_3": "8mm",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/film/8mm",
+        "serial": 6,
+        "locator_key": "https://misterhorse.com/category/overlays/film/8mm||6"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07070",
+      "source_id": 7070,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "8mm Film 19",
+      "display_name": "8mm Film 19",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "Film",
+        "level_3": "8mm",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/film/8mm",
+        "serial": 7,
+        "locator_key": "https://misterhorse.com/category/overlays/film/8mm||7"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07071",
+      "source_id": 7071,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "8mm Film 12",
+      "display_name": "8mm Film 12",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "Film",
+        "level_3": "8mm",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/film/8mm",
+        "serial": 8,
+        "locator_key": "https://misterhorse.com/category/overlays/film/8mm||8"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07072",
+      "source_id": 7072,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "8mm Film 7",
+      "display_name": "8mm Film 7",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "Film",
+        "level_3": "8mm",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/film/8mm",
+        "serial": 9,
+        "locator_key": "https://misterhorse.com/category/overlays/film/8mm||9"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07073",
+      "source_id": 7073,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "8mm Film 6",
+      "display_name": "8mm Film 6",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "Film",
+        "level_3": "8mm",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/film/8mm",
+        "serial": 10,
+        "locator_key": "https://misterhorse.com/category/overlays/film/8mm||10"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07074",
+      "source_id": 7074,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "8mm Film 13",
+      "display_name": "8mm Film 13",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "Film",
+        "level_3": "8mm",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/film/8mm",
+        "serial": 11,
+        "locator_key": "https://misterhorse.com/category/overlays/film/8mm||11"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07075",
+      "source_id": 7075,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "8mm Film 18",
+      "display_name": "8mm Film 18",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "Film",
+        "level_3": "8mm",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/film/8mm",
+        "serial": 12,
+        "locator_key": "https://misterhorse.com/category/overlays/film/8mm||12"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07076",
+      "source_id": 7076,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "8mm Film 2",
+      "display_name": "8mm Film 2",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "Film",
+        "level_3": "8mm",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/film/8mm",
+        "serial": 13,
+        "locator_key": "https://misterhorse.com/category/overlays/film/8mm||13"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07077",
+      "source_id": 7077,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "8mm Film 14",
+      "display_name": "8mm Film 14",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "Film",
+        "level_3": "8mm",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/film/8mm",
+        "serial": 14,
+        "locator_key": "https://misterhorse.com/category/overlays/film/8mm||14"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07078",
+      "source_id": 7078,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "8mm Film 10",
+      "display_name": "8mm Film 10",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "Film",
+        "level_3": "8mm",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/film/8mm",
+        "serial": 15,
+        "locator_key": "https://misterhorse.com/category/overlays/film/8mm||15"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07079",
+      "source_id": 7079,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "8mm Film 1",
+      "display_name": "8mm Film 1",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "Film",
+        "level_3": "8mm",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/film/8mm",
+        "serial": 16,
+        "locator_key": "https://misterhorse.com/category/overlays/film/8mm||16"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07080",
+      "source_id": 7080,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "8mm Film 15",
+      "display_name": "8mm Film 15",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "Film",
+        "level_3": "8mm",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/film/8mm",
+        "serial": 17,
+        "locator_key": "https://misterhorse.com/category/overlays/film/8mm||17"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07081",
+      "source_id": 7081,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "8mm Film 4",
+      "display_name": "8mm Film 4",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "Film",
+        "level_3": "8mm",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/film/8mm",
+        "serial": 18,
+        "locator_key": "https://misterhorse.com/category/overlays/film/8mm||18"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07082",
+      "source_id": 7082,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "8mm Film 11",
+      "display_name": "8mm Film 11",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "Film",
+        "level_3": "8mm",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/film/8mm",
+        "serial": 19,
+        "locator_key": "https://misterhorse.com/category/overlays/film/8mm||19"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07083",
+      "source_id": 7083,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "8mm Film 9",
+      "display_name": "8mm Film 9",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "Film",
+        "level_3": "8mm",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/film/8mm",
+        "serial": 20,
+        "locator_key": "https://misterhorse.com/category/overlays/film/8mm||20"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07084",
+      "source_id": 7084,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "Particles 02",
+      "display_name": "Particles 02",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "Particles",
+        "level_3": "Organic",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/particles/organic",
+        "serial": 1,
+        "locator_key": "https://misterhorse.com/category/overlays/particles/organic||1"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07085",
+      "source_id": 7085,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "Particles 12",
+      "display_name": "Particles 12",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "Particles",
+        "level_3": "Organic",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/particles/organic",
+        "serial": 2,
+        "locator_key": "https://misterhorse.com/category/overlays/particles/organic||2"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07086",
+      "source_id": 7086,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "Particles 01",
+      "display_name": "Particles 01",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "Particles",
+        "level_3": "Organic",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/particles/organic",
+        "serial": 3,
+        "locator_key": "https://misterhorse.com/category/overlays/particles/organic||3"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07087",
+      "source_id": 7087,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "Particles 06",
+      "display_name": "Particles 06",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "Particles",
+        "level_3": "Organic",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/particles/organic",
+        "serial": 4,
+        "locator_key": "https://misterhorse.com/category/overlays/particles/organic||4"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07088",
+      "source_id": 7088,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "Particles 08",
+      "display_name": "Particles 08",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "Particles",
+        "level_3": "Organic",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/particles/organic",
+        "serial": 5,
+        "locator_key": "https://misterhorse.com/category/overlays/particles/organic||5"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07089",
+      "source_id": 7089,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "Particles 04",
+      "display_name": "Particles 04",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "Particles",
+        "level_3": "Organic",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/particles/organic",
+        "serial": 6,
+        "locator_key": "https://misterhorse.com/category/overlays/particles/organic||6"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07090",
+      "source_id": 7090,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "Particles 07",
+      "display_name": "Particles 07",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "Particles",
+        "level_3": "Organic",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/particles/organic",
+        "serial": 7,
+        "locator_key": "https://misterhorse.com/category/overlays/particles/organic||7"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07091",
+      "source_id": 7091,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "Particles 09",
+      "display_name": "Particles 09",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "Particles",
+        "level_3": "Organic",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/particles/organic",
+        "serial": 8,
+        "locator_key": "https://misterhorse.com/category/overlays/particles/organic||8"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07092",
+      "source_id": 7092,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "Particles 13",
+      "display_name": "Particles 13",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "Particles",
+        "level_3": "Organic",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/particles/organic",
+        "serial": 9,
+        "locator_key": "https://misterhorse.com/category/overlays/particles/organic||9"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07093",
+      "source_id": 7093,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "Particles 10",
+      "display_name": "Particles 10",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "Particles",
+        "level_3": "Organic",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/particles/organic",
+        "serial": 10,
+        "locator_key": "https://misterhorse.com/category/overlays/particles/organic||10"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07094",
+      "source_id": 7094,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "Particles 11",
+      "display_name": "Particles 11",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "Particles",
+        "level_3": "Organic",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/particles/organic",
+        "serial": 11,
+        "locator_key": "https://misterhorse.com/category/overlays/particles/organic||11"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07095",
+      "source_id": 7095,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "Particles 03",
+      "display_name": "Particles 03",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "Particles",
+        "level_3": "Organic",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/particles/organic",
+        "serial": 12,
+        "locator_key": "https://misterhorse.com/category/overlays/particles/organic||12"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07096",
+      "source_id": 7096,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "Particles 05",
+      "display_name": "Particles 05",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "Particles",
+        "level_3": "Organic",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/particles/organic",
+        "serial": 13,
+        "locator_key": "https://misterhorse.com/category/overlays/particles/organic||13"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07097",
+      "source_id": 7097,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "Embers",
+      "display_name": "Embers",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "Particles",
+        "level_3": "Generated",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/particles/generated",
+        "serial": 1,
+        "locator_key": "https://misterhorse.com/category/overlays/particles/generated||1"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07098",
+      "source_id": 7098,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "Snow",
+      "display_name": "Snow",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "Particles",
+        "level_3": "Generated",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/particles/generated",
+        "serial": 2,
+        "locator_key": "https://misterhorse.com/category/overlays/particles/generated||2"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07099",
+      "source_id": 7099,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "Sparks",
+      "display_name": "Sparks",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "Particles",
+        "level_3": "Generated",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/particles/generated",
+        "serial": 3,
+        "locator_key": "https://misterhorse.com/category/overlays/particles/generated||3"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07100",
+      "source_id": 7100,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "Glitter",
+      "display_name": "Glitter",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "Particles",
+        "level_3": "Generated",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/particles/generated",
+        "serial": 4,
+        "locator_key": "https://misterhorse.com/category/overlays/particles/generated||4"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07101",
+      "source_id": 7101,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "Dust",
+      "display_name": "Dust",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "Particles",
+        "level_3": "Generated",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/particles/generated",
+        "serial": 5,
+        "locator_key": "https://misterhorse.com/category/overlays/particles/generated||5"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07102",
+      "source_id": 7102,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "Rain",
+      "display_name": "Rain",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "Particles",
+        "level_3": "Generated",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/particles/generated",
+        "serial": 6,
+        "locator_key": "https://misterhorse.com/category/overlays/particles/generated||6"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07103",
+      "source_id": 7103,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "Light Leak 006",
+      "display_name": "Light Leak 006",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "Light Leaks",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/light-leaks",
+        "serial": 1,
+        "locator_key": "https://misterhorse.com/category/overlays/light-leaks||1"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07104",
+      "source_id": 7104,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "Light Leak 024",
+      "display_name": "Light Leak 024",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "Light Leaks",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/light-leaks",
+        "serial": 2,
+        "locator_key": "https://misterhorse.com/category/overlays/light-leaks||2"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07105",
+      "source_id": 7105,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "Light Leak 058",
+      "display_name": "Light Leak 058",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "Light Leaks",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/light-leaks",
+        "serial": 3,
+        "locator_key": "https://misterhorse.com/category/overlays/light-leaks||3"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07106",
+      "source_id": 7106,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "Light Leak 001",
+      "display_name": "Light Leak 001",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "Light Leaks",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/light-leaks",
+        "serial": 4,
+        "locator_key": "https://misterhorse.com/category/overlays/light-leaks||4"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07107",
+      "source_id": 7107,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "Light Leak 052",
+      "display_name": "Light Leak 052",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "Light Leaks",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/light-leaks",
+        "serial": 5,
+        "locator_key": "https://misterhorse.com/category/overlays/light-leaks||5"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07108",
+      "source_id": 7108,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "Light Leak 033",
+      "display_name": "Light Leak 033",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "Light Leaks",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/light-leaks",
+        "serial": 6,
+        "locator_key": "https://misterhorse.com/category/overlays/light-leaks||6"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07109",
+      "source_id": 7109,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "Light Leak 026",
+      "display_name": "Light Leak 026",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "Light Leaks",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/light-leaks",
+        "serial": 7,
+        "locator_key": "https://misterhorse.com/category/overlays/light-leaks||7"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07110",
+      "source_id": 7110,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "Light Leak 020",
+      "display_name": "Light Leak 020",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "Light Leaks",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/light-leaks",
+        "serial": 8,
+        "locator_key": "https://misterhorse.com/category/overlays/light-leaks||8"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07111",
+      "source_id": 7111,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "Light Leak 062",
+      "display_name": "Light Leak 062",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "Light Leaks",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/light-leaks",
+        "serial": 9,
+        "locator_key": "https://misterhorse.com/category/overlays/light-leaks||9"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07112",
+      "source_id": 7112,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "Light Leak 038",
+      "display_name": "Light Leak 038",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "Light Leaks",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/light-leaks",
+        "serial": 10,
+        "locator_key": "https://misterhorse.com/category/overlays/light-leaks||10"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07113",
+      "source_id": 7113,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "Light Leak 063",
+      "display_name": "Light Leak 063",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "Light Leaks",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/light-leaks",
+        "serial": 11,
+        "locator_key": "https://misterhorse.com/category/overlays/light-leaks||11"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07114",
+      "source_id": 7114,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "Light Leak 045",
+      "display_name": "Light Leak 045",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "Light Leaks",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/light-leaks",
+        "serial": 12,
+        "locator_key": "https://misterhorse.com/category/overlays/light-leaks||12"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07115",
+      "source_id": 7115,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "Light Leak 054",
+      "display_name": "Light Leak 054",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "Light Leaks",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/light-leaks",
+        "serial": 13,
+        "locator_key": "https://misterhorse.com/category/overlays/light-leaks||13"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07116",
+      "source_id": 7116,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "Light Leak 015",
+      "display_name": "Light Leak 015",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "Light Leaks",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/light-leaks",
+        "serial": 14,
+        "locator_key": "https://misterhorse.com/category/overlays/light-leaks||14"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07117",
+      "source_id": 7117,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "Light Leak 029",
+      "display_name": "Light Leak 029",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "Light Leaks",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/light-leaks",
+        "serial": 15,
+        "locator_key": "https://misterhorse.com/category/overlays/light-leaks||15"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07118",
+      "source_id": 7118,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "Light Leak 031",
+      "display_name": "Light Leak 031",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "Light Leaks",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/light-leaks",
+        "serial": 16,
+        "locator_key": "https://misterhorse.com/category/overlays/light-leaks||16"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07119",
+      "source_id": 7119,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "Light Leak 044",
+      "display_name": "Light Leak 044",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "Light Leaks",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/light-leaks",
+        "serial": 17,
+        "locator_key": "https://misterhorse.com/category/overlays/light-leaks||17"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07120",
+      "source_id": 7120,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "Light Leak 047",
+      "display_name": "Light Leak 047",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "Light Leaks",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/light-leaks",
+        "serial": 18,
+        "locator_key": "https://misterhorse.com/category/overlays/light-leaks||18"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07121",
+      "source_id": 7121,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "Light Leak 053",
+      "display_name": "Light Leak 053",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "Light Leaks",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/light-leaks",
+        "serial": 19,
+        "locator_key": "https://misterhorse.com/category/overlays/light-leaks||19"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07122",
+      "source_id": 7122,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "Light Leak 043",
+      "display_name": "Light Leak 043",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "Light Leaks",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/light-leaks",
+        "serial": 20,
+        "locator_key": "https://misterhorse.com/category/overlays/light-leaks||20"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07123",
+      "source_id": 7123,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "Light Leak 039",
+      "display_name": "Light Leak 039",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "Light Leaks",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/light-leaks",
+        "serial": 21,
+        "locator_key": "https://misterhorse.com/category/overlays/light-leaks||21"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07124",
+      "source_id": 7124,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "Light Leak 025",
+      "display_name": "Light Leak 025",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "Light Leaks",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/light-leaks",
+        "serial": 22,
+        "locator_key": "https://misterhorse.com/category/overlays/light-leaks||22"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07125",
+      "source_id": 7125,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "Light Leak 049",
+      "display_name": "Light Leak 049",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "Light Leaks",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/light-leaks",
+        "serial": 23,
+        "locator_key": "https://misterhorse.com/category/overlays/light-leaks||23"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07126",
+      "source_id": 7126,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "Light Leak 017",
+      "display_name": "Light Leak 017",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "Light Leaks",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/light-leaks",
+        "serial": 24,
+        "locator_key": "https://misterhorse.com/category/overlays/light-leaks||24"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07127",
+      "source_id": 7127,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "Light Leak 051",
+      "display_name": "Light Leak 051",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "Light Leaks",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/light-leaks",
+        "serial": 25,
+        "locator_key": "https://misterhorse.com/category/overlays/light-leaks||25"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07128",
+      "source_id": 7128,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "Light Leak 023",
+      "display_name": "Light Leak 023",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "Light Leaks",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/light-leaks",
+        "serial": 26,
+        "locator_key": "https://misterhorse.com/category/overlays/light-leaks||26"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07129",
+      "source_id": 7129,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "Light Leak 056",
+      "display_name": "Light Leak 056",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "Light Leaks",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/light-leaks",
+        "serial": 27,
+        "locator_key": "https://misterhorse.com/category/overlays/light-leaks||27"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07130",
+      "source_id": 7130,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "Light Leak 059",
+      "display_name": "Light Leak 059",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "Light Leaks",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/light-leaks",
+        "serial": 28,
+        "locator_key": "https://misterhorse.com/category/overlays/light-leaks||28"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07131",
+      "source_id": 7131,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "Light Leak 014",
+      "display_name": "Light Leak 014",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "Light Leaks",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/light-leaks",
+        "serial": 29,
+        "locator_key": "https://misterhorse.com/category/overlays/light-leaks||29"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07132",
+      "source_id": 7132,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "Light Leak 007",
+      "display_name": "Light Leak 007",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "Light Leaks",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/light-leaks",
+        "serial": 30,
+        "locator_key": "https://misterhorse.com/category/overlays/light-leaks||30"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07133",
+      "source_id": 7133,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "Light Leak 048",
+      "display_name": "Light Leak 048",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "Light Leaks",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/light-leaks",
+        "serial": 31,
+        "locator_key": "https://misterhorse.com/category/overlays/light-leaks||31"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07134",
+      "source_id": 7134,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "Light Leak 055",
+      "display_name": "Light Leak 055",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "Light Leaks",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/light-leaks",
+        "serial": 32,
+        "locator_key": "https://misterhorse.com/category/overlays/light-leaks||32"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07135",
+      "source_id": 7135,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "Light Leak 009",
+      "display_name": "Light Leak 009",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "Light Leaks",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/light-leaks",
+        "serial": 33,
+        "locator_key": "https://misterhorse.com/category/overlays/light-leaks||33"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07136",
+      "source_id": 7136,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "Light Leak 040",
+      "display_name": "Light Leak 040",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "Light Leaks",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/light-leaks",
+        "serial": 34,
+        "locator_key": "https://misterhorse.com/category/overlays/light-leaks||34"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07137",
+      "source_id": 7137,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "Light Leak 035",
+      "display_name": "Light Leak 035",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "Light Leaks",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/light-leaks",
+        "serial": 35,
+        "locator_key": "https://misterhorse.com/category/overlays/light-leaks||35"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07138",
+      "source_id": 7138,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "Light Leak 008",
+      "display_name": "Light Leak 008",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "Light Leaks",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/light-leaks",
+        "serial": 36,
+        "locator_key": "https://misterhorse.com/category/overlays/light-leaks||36"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07139",
+      "source_id": 7139,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "Light Leak 064",
+      "display_name": "Light Leak 064",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "Light Leaks",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/light-leaks",
+        "serial": 37,
+        "locator_key": "https://misterhorse.com/category/overlays/light-leaks||37"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07140",
+      "source_id": 7140,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "Light Leak 036",
+      "display_name": "Light Leak 036",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "Light Leaks",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/light-leaks",
+        "serial": 38,
+        "locator_key": "https://misterhorse.com/category/overlays/light-leaks||38"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07141",
+      "source_id": 7141,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "Light Leak 030",
+      "display_name": "Light Leak 030",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "Light Leaks",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/light-leaks",
+        "serial": 39,
+        "locator_key": "https://misterhorse.com/category/overlays/light-leaks||39"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07142",
+      "source_id": 7142,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "Light Leak 011",
+      "display_name": "Light Leak 011",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "Light Leaks",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/light-leaks",
+        "serial": 40,
+        "locator_key": "https://misterhorse.com/category/overlays/light-leaks||40"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07143",
+      "source_id": 7143,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "Light Leak 005",
+      "display_name": "Light Leak 005",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "Light Leaks",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/light-leaks",
+        "serial": 41,
+        "locator_key": "https://misterhorse.com/category/overlays/light-leaks||41"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07144",
+      "source_id": 7144,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "Light Leak 034",
+      "display_name": "Light Leak 034",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "Light Leaks",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/light-leaks",
+        "serial": 42,
+        "locator_key": "https://misterhorse.com/category/overlays/light-leaks||42"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07145",
+      "source_id": 7145,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "Light Leak 032",
+      "display_name": "Light Leak 032",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "Light Leaks",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/light-leaks",
+        "serial": 43,
+        "locator_key": "https://misterhorse.com/category/overlays/light-leaks||43"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07146",
+      "source_id": 7146,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "Light Leak 060",
+      "display_name": "Light Leak 060",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "Light Leaks",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/light-leaks",
+        "serial": 44,
+        "locator_key": "https://misterhorse.com/category/overlays/light-leaks||44"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07147",
+      "source_id": 7147,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "Light Leak 037",
+      "display_name": "Light Leak 037",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "Light Leaks",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/light-leaks",
+        "serial": 45,
+        "locator_key": "https://misterhorse.com/category/overlays/light-leaks||45"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07148",
+      "source_id": 7148,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "Light Leak 018",
+      "display_name": "Light Leak 018",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "Light Leaks",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/light-leaks",
+        "serial": 46,
+        "locator_key": "https://misterhorse.com/category/overlays/light-leaks||46"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07149",
+      "source_id": 7149,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "Light Leak 041",
+      "display_name": "Light Leak 041",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "Light Leaks",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/light-leaks",
+        "serial": 47,
+        "locator_key": "https://misterhorse.com/category/overlays/light-leaks||47"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07150",
+      "source_id": 7150,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "Light Leak 046",
+      "display_name": "Light Leak 046",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "Light Leaks",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/light-leaks",
+        "serial": 48,
+        "locator_key": "https://misterhorse.com/category/overlays/light-leaks||48"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07151",
+      "source_id": 7151,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "Light Leak 057",
+      "display_name": "Light Leak 057",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "Light Leaks",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/light-leaks",
+        "serial": 49,
+        "locator_key": "https://misterhorse.com/category/overlays/light-leaks||49"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07152",
+      "source_id": 7152,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "Light Leak 016",
+      "display_name": "Light Leak 016",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "Light Leaks",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/light-leaks",
+        "serial": 50,
+        "locator_key": "https://misterhorse.com/category/overlays/light-leaks||50"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07153",
+      "source_id": 7153,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "Light Leak 010",
+      "display_name": "Light Leak 010",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "Light Leaks",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/light-leaks",
+        "serial": 51,
+        "locator_key": "https://misterhorse.com/category/overlays/light-leaks||51"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07154",
+      "source_id": 7154,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "Light Leak 002",
+      "display_name": "Light Leak 002",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "Light Leaks",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/light-leaks",
+        "serial": 52,
+        "locator_key": "https://misterhorse.com/category/overlays/light-leaks||52"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07155",
+      "source_id": 7155,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "Light Leak 022",
+      "display_name": "Light Leak 022",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "Light Leaks",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/light-leaks",
+        "serial": 53,
+        "locator_key": "https://misterhorse.com/category/overlays/light-leaks||53"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07156",
+      "source_id": 7156,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "Light Leak 013",
+      "display_name": "Light Leak 013",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "Light Leaks",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/light-leaks",
+        "serial": 54,
+        "locator_key": "https://misterhorse.com/category/overlays/light-leaks||54"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07157",
+      "source_id": 7157,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "Light Leak 061",
+      "display_name": "Light Leak 061",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "Light Leaks",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/light-leaks",
+        "serial": 55,
+        "locator_key": "https://misterhorse.com/category/overlays/light-leaks||55"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07158",
+      "source_id": 7158,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "Light Leak 019",
+      "display_name": "Light Leak 019",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "Light Leaks",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/light-leaks",
+        "serial": 56,
+        "locator_key": "https://misterhorse.com/category/overlays/light-leaks||56"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07159",
+      "source_id": 7159,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "Light Leak 050",
+      "display_name": "Light Leak 050",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "Light Leaks",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/light-leaks",
+        "serial": 57,
+        "locator_key": "https://misterhorse.com/category/overlays/light-leaks||57"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07160",
+      "source_id": 7160,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "Light Leak 027",
+      "display_name": "Light Leak 027",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "Light Leaks",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/light-leaks",
+        "serial": 58,
+        "locator_key": "https://misterhorse.com/category/overlays/light-leaks||58"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07161",
+      "source_id": 7161,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "Light Leak 004",
+      "display_name": "Light Leak 004",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "Light Leaks",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/light-leaks",
+        "serial": 59,
+        "locator_key": "https://misterhorse.com/category/overlays/light-leaks||59"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07162",
+      "source_id": 7162,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "Light Leak 021",
+      "display_name": "Light Leak 021",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "Light Leaks",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/light-leaks",
+        "serial": 60,
+        "locator_key": "https://misterhorse.com/category/overlays/light-leaks||60"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07163",
+      "source_id": 7163,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "Light Leak 003",
+      "display_name": "Light Leak 003",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "Light Leaks",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/light-leaks",
+        "serial": 61,
+        "locator_key": "https://misterhorse.com/category/overlays/light-leaks||61"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07164",
+      "source_id": 7164,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "Light Leak 012",
+      "display_name": "Light Leak 012",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "Light Leaks",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/light-leaks",
+        "serial": 62,
+        "locator_key": "https://misterhorse.com/category/overlays/light-leaks||62"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07165",
+      "source_id": 7165,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "Light Leak 028",
+      "display_name": "Light Leak 028",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "Light Leaks",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/light-leaks",
+        "serial": 63,
+        "locator_key": "https://misterhorse.com/category/overlays/light-leaks||63"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07166",
+      "source_id": 7166,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "Light Leak 042",
+      "display_name": "Light Leak 042",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "Light Leaks",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/light-leaks",
+        "serial": 64,
+        "locator_key": "https://misterhorse.com/category/overlays/light-leaks||64"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07167",
+      "source_id": 7167,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "Scratches 02",
+      "display_name": "Scratches 02",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "Scratches",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/scratches",
+        "serial": 1,
+        "locator_key": "https://misterhorse.com/category/overlays/scratches||1"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07168",
+      "source_id": 7168,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "Scratches 08",
+      "display_name": "Scratches 08",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "Scratches",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/scratches",
+        "serial": 2,
+        "locator_key": "https://misterhorse.com/category/overlays/scratches||2"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07169",
+      "source_id": 7169,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "Scratches 12",
+      "display_name": "Scratches 12",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "Scratches",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/scratches",
+        "serial": 3,
+        "locator_key": "https://misterhorse.com/category/overlays/scratches||3"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07170",
+      "source_id": 7170,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "Scratches 14",
+      "display_name": "Scratches 14",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "Scratches",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/scratches",
+        "serial": 4,
+        "locator_key": "https://misterhorse.com/category/overlays/scratches||4"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07171",
+      "source_id": 7171,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "Scratches 05",
+      "display_name": "Scratches 05",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "Scratches",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/scratches",
+        "serial": 5,
+        "locator_key": "https://misterhorse.com/category/overlays/scratches||5"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07172",
+      "source_id": 7172,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "Scratches 06",
+      "display_name": "Scratches 06",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "Scratches",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/scratches",
+        "serial": 6,
+        "locator_key": "https://misterhorse.com/category/overlays/scratches||6"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07173",
+      "source_id": 7173,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "Scratches 17",
+      "display_name": "Scratches 17",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "Scratches",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/scratches",
+        "serial": 7,
+        "locator_key": "https://misterhorse.com/category/overlays/scratches||7"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07174",
+      "source_id": 7174,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "Scratches 10",
+      "display_name": "Scratches 10",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "Scratches",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/scratches",
+        "serial": 8,
+        "locator_key": "https://misterhorse.com/category/overlays/scratches||8"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07175",
+      "source_id": 7175,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "Scratches 03",
+      "display_name": "Scratches 03",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "Scratches",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/scratches",
+        "serial": 9,
+        "locator_key": "https://misterhorse.com/category/overlays/scratches||9"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07176",
+      "source_id": 7176,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "Scratches 11",
+      "display_name": "Scratches 11",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "Scratches",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/scratches",
+        "serial": 10,
+        "locator_key": "https://misterhorse.com/category/overlays/scratches||10"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07177",
+      "source_id": 7177,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "Scratches 15",
+      "display_name": "Scratches 15",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "Scratches",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/scratches",
+        "serial": 11,
+        "locator_key": "https://misterhorse.com/category/overlays/scratches||11"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07178",
+      "source_id": 7178,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "Scratches 04",
+      "display_name": "Scratches 04",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "Scratches",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/scratches",
+        "serial": 12,
+        "locator_key": "https://misterhorse.com/category/overlays/scratches||12"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07179",
+      "source_id": 7179,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "Scratches 07",
+      "display_name": "Scratches 07",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "Scratches",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/scratches",
+        "serial": 13,
+        "locator_key": "https://misterhorse.com/category/overlays/scratches||13"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07180",
+      "source_id": 7180,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "Scratches 13",
+      "display_name": "Scratches 13",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "Scratches",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/scratches",
+        "serial": 14,
+        "locator_key": "https://misterhorse.com/category/overlays/scratches||14"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07181",
+      "source_id": 7181,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "Scratches 16",
+      "display_name": "Scratches 16",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "Scratches",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/scratches",
+        "serial": 15,
+        "locator_key": "https://misterhorse.com/category/overlays/scratches||15"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07182",
+      "source_id": 7182,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "Scratches 09",
+      "display_name": "Scratches 09",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "Scratches",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/scratches",
+        "serial": 16,
+        "locator_key": "https://misterhorse.com/category/overlays/scratches||16"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07183",
+      "source_id": 7183,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "Scratches 01",
+      "display_name": "Scratches 01",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "Scratches",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/scratches",
+        "serial": 17,
+        "locator_key": "https://misterhorse.com/category/overlays/scratches||17"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07184",
+      "source_id": 7184,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "Duotone - Light Green",
+      "display_name": "Duotone - Light Green",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "Color",
+        "level_3": "Duotone",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/color/duotone",
+        "serial": 1,
+        "locator_key": "https://misterhorse.com/category/overlays/color/duotone||1"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07185",
+      "source_id": 7185,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "Duotone - Yellow",
+      "display_name": "Duotone - Yellow",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "Color",
+        "level_3": "Duotone",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/color/duotone",
+        "serial": 2,
+        "locator_key": "https://misterhorse.com/category/overlays/color/duotone||2"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07186",
+      "source_id": 7186,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "Duotone - Dark Pink",
+      "display_name": "Duotone - Dark Pink",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "Color",
+        "level_3": "Duotone",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/color/duotone",
+        "serial": 3,
+        "locator_key": "https://misterhorse.com/category/overlays/color/duotone||3"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07187",
+      "source_id": 7187,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "Duotone - Pink",
+      "display_name": "Duotone - Pink",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "Color",
+        "level_3": "Duotone",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/color/duotone",
+        "serial": 4,
+        "locator_key": "https://misterhorse.com/category/overlays/color/duotone||4"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07188",
+      "source_id": 7188,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "Duotone - Orange",
+      "display_name": "Duotone - Orange",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "Color",
+        "level_3": "Duotone",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/color/duotone",
+        "serial": 5,
+        "locator_key": "https://misterhorse.com/category/overlays/color/duotone||5"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07189",
+      "source_id": 7189,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "Duotone - Blue",
+      "display_name": "Duotone - Blue",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "Color",
+        "level_3": "Duotone",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/color/duotone",
+        "serial": 6,
+        "locator_key": "https://misterhorse.com/category/overlays/color/duotone||6"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07190",
+      "source_id": 7190,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "Duotone - Green",
+      "display_name": "Duotone - Green",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "Color",
+        "level_3": "Duotone",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/color/duotone",
+        "serial": 7,
+        "locator_key": "https://misterhorse.com/category/overlays/color/duotone||7"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07191",
+      "source_id": 7191,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "Duotone - Light Red",
+      "display_name": "Duotone - Light Red",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "Color",
+        "level_3": "Duotone",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/color/duotone",
+        "serial": 8,
+        "locator_key": "https://misterhorse.com/category/overlays/color/duotone||8"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07192",
+      "source_id": 7192,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "Duotone - Medium Yellow",
+      "display_name": "Duotone - Medium Yellow",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "Color",
+        "level_3": "Duotone",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/color/duotone",
+        "serial": 9,
+        "locator_key": "https://misterhorse.com/category/overlays/color/duotone||9"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07193",
+      "source_id": 7193,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "Duotone - Pastel Pink",
+      "display_name": "Duotone - Pastel Pink",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "Color",
+        "level_3": "Duotone",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/color/duotone",
+        "serial": 10,
+        "locator_key": "https://misterhorse.com/category/overlays/color/duotone||10"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07194",
+      "source_id": 7194,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "Duotone - Red",
+      "display_name": "Duotone - Red",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "Color",
+        "level_3": "Duotone",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/color/duotone",
+        "serial": 11,
+        "locator_key": "https://misterhorse.com/category/overlays/color/duotone||11"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07195",
+      "source_id": 7195,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "Duotone - Medium Red",
+      "display_name": "Duotone - Medium Red",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "Color",
+        "level_3": "Duotone",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/color/duotone",
+        "serial": 12,
+        "locator_key": "https://misterhorse.com/category/overlays/color/duotone||12"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07196",
+      "source_id": 7196,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "Duotone - Pale Pink",
+      "display_name": "Duotone - Pale Pink",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "Color",
+        "level_3": "Duotone",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/color/duotone",
+        "serial": 13,
+        "locator_key": "https://misterhorse.com/category/overlays/color/duotone||13"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07197",
+      "source_id": 7197,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "Duotone - Light Blue",
+      "display_name": "Duotone - Light Blue",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "Color",
+        "level_3": "Duotone",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/color/duotone",
+        "serial": 14,
+        "locator_key": "https://misterhorse.com/category/overlays/color/duotone||14"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07198",
+      "source_id": 7198,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "Tritone - Red Blue",
+      "display_name": "Tritone - Red Blue",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "Color",
+        "level_3": "Tritone",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/color/tritone",
+        "serial": 1,
+        "locator_key": "https://misterhorse.com/category/overlays/color/tritone||1"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07199",
+      "source_id": 7199,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "Tritone - Purple Red",
+      "display_name": "Tritone - Purple Red",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "Color",
+        "level_3": "Tritone",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/color/tritone",
+        "serial": 2,
+        "locator_key": "https://misterhorse.com/category/overlays/color/tritone||2"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07200",
+      "source_id": 7200,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "Tritone - Red Orange",
+      "display_name": "Tritone - Red Orange",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "Color",
+        "level_3": "Tritone",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/color/tritone",
+        "serial": 3,
+        "locator_key": "https://misterhorse.com/category/overlays/color/tritone||3"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07201",
+      "source_id": 7201,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "Tritone - Purple Yellow",
+      "display_name": "Tritone - Purple Yellow",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "Color",
+        "level_3": "Tritone",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/color/tritone",
+        "serial": 4,
+        "locator_key": "https://misterhorse.com/category/overlays/color/tritone||4"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07202",
+      "source_id": 7202,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "Tritone - Blue Green",
+      "display_name": "Tritone - Blue Green",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "Color",
+        "level_3": "Tritone",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/color/tritone",
+        "serial": 5,
+        "locator_key": "https://misterhorse.com/category/overlays/color/tritone||5"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07203",
+      "source_id": 7203,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "Tritone - Pink Green",
+      "display_name": "Tritone - Pink Green",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "Color",
+        "level_3": "Tritone",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/color/tritone",
+        "serial": 6,
+        "locator_key": "https://misterhorse.com/category/overlays/color/tritone||6"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07204",
+      "source_id": 7204,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "Tritone - Pink Orange",
+      "display_name": "Tritone - Pink Orange",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "Color",
+        "level_3": "Tritone",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/color/tritone",
+        "serial": 7,
+        "locator_key": "https://misterhorse.com/category/overlays/color/tritone||7"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07205",
+      "source_id": 7205,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "Tritone - Orange",
+      "display_name": "Tritone - Orange",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "Color",
+        "level_3": "Tritone",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/color/tritone",
+        "serial": 8,
+        "locator_key": "https://misterhorse.com/category/overlays/color/tritone||8"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07206",
+      "source_id": 7206,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "Tritone - Green Yellow",
+      "display_name": "Tritone - Green Yellow",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "Color",
+        "level_3": "Tritone",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/color/tritone",
+        "serial": 9,
+        "locator_key": "https://misterhorse.com/category/overlays/color/tritone||9"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07207",
+      "source_id": 7207,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "Tritone - Purple Green",
+      "display_name": "Tritone - Purple Green",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "Color",
+        "level_3": "Tritone",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/color/tritone",
+        "serial": 10,
+        "locator_key": "https://misterhorse.com/category/overlays/color/tritone||10"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07208",
+      "source_id": 7208,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "35mm Frame Vertical",
+      "display_name": "35mm Frame Vertical",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "Frames",
+        "level_3": "Organic",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/frames/organic",
+        "serial": 1,
+        "locator_key": "https://misterhorse.com/category/overlays/frames/organic||1"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07209",
+      "source_id": 7209,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "8mm Notch",
+      "display_name": "8mm Notch",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "Frames",
+        "level_3": "Organic",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/frames/organic",
+        "serial": 2,
+        "locator_key": "https://misterhorse.com/category/overlays/frames/organic||2"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07210",
+      "source_id": 7210,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "8mm Frame",
+      "display_name": "8mm Frame",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "Frames",
+        "level_3": "Organic",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/frames/organic",
+        "serial": 3,
+        "locator_key": "https://misterhorse.com/category/overlays/frames/organic||3"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07211",
+      "source_id": 7211,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "35mm Frame Horizontal",
+      "display_name": "35mm Frame Horizontal",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "Frames",
+        "level_3": "Organic",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/frames/organic",
+        "serial": 4,
+        "locator_key": "https://misterhorse.com/category/overlays/frames/organic||4"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07212",
+      "source_id": 7212,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "Simple Viewfinder 2",
+      "display_name": "Simple Viewfinder 2",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "Frames",
+        "level_3": "Generated",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/frames/generated",
+        "serial": 1,
+        "locator_key": "https://misterhorse.com/category/overlays/frames/generated||1"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07213",
+      "source_id": 7213,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "Old TV Frame",
+      "display_name": "Old TV Frame",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "Frames",
+        "level_3": "Generated",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/frames/generated",
+        "serial": 2,
+        "locator_key": "https://misterhorse.com/category/overlays/frames/generated||2"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07214",
+      "source_id": 7214,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "Letterbox 1",
+      "display_name": "Letterbox 1 (Frames / Generated #3)",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "Frames",
+        "level_3": "Generated",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/frames/generated",
+        "serial": 3,
+        "locator_key": "https://misterhorse.com/category/overlays/frames/generated||3"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07215",
+      "source_id": 7215,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "Phone Viewfinder",
+      "display_name": "Phone Viewfinder",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "Frames",
+        "level_3": "Generated",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/frames/generated",
+        "serial": 4,
+        "locator_key": "https://misterhorse.com/category/overlays/frames/generated||4"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07216",
+      "source_id": 7216,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "Simple Viewfinder 1",
+      "display_name": "Simple Viewfinder 1",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "Frames",
+        "level_3": "Generated",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/frames/generated",
+        "serial": 5,
+        "locator_key": "https://misterhorse.com/category/overlays/frames/generated||5"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07217",
+      "source_id": 7217,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "Letterbox 1",
+      "display_name": "Letterbox 1 (Frames / Generated #6)",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "Frames",
+        "level_3": "Generated",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/frames/generated",
+        "serial": 6,
+        "locator_key": "https://misterhorse.com/category/overlays/frames/generated||6"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07218",
+      "source_id": 7218,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "VHS Frame",
+      "display_name": "VHS Frame",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "Frames",
+        "level_3": "Generated",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/frames/generated",
+        "serial": 7,
+        "locator_key": "https://misterhorse.com/category/overlays/frames/generated||7"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07219",
+      "source_id": 7219,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "Camera Viewfinder",
+      "display_name": "Camera Viewfinder",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "Frames",
+        "level_3": "Generated",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/frames/generated",
+        "serial": 8,
+        "locator_key": "https://misterhorse.com/category/overlays/frames/generated||8"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07220",
+      "source_id": 7220,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "Simple Viewfinder 3",
+      "display_name": "Simple Viewfinder 3",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "Frames",
+        "level_3": "Generated",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/frames/generated",
+        "serial": 9,
+        "locator_key": "https://misterhorse.com/category/overlays/frames/generated||9"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07221",
+      "source_id": 7221,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "Letterbox 2",
+      "display_name": "Letterbox 2 (Frames / Generated #10)",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "Frames",
+        "level_3": "Generated",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/frames/generated",
+        "serial": 10,
+        "locator_key": "https://misterhorse.com/category/overlays/frames/generated||10"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07222",
+      "source_id": 7222,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "Letterbox 2",
+      "display_name": "Letterbox 2 (Frames / Generated #11)",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "Frames",
+        "level_3": "Generated",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/frames/generated",
+        "serial": 11,
+        "locator_key": "https://misterhorse.com/category/overlays/frames/generated||11"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07223",
+      "source_id": 7223,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "Flicker",
+      "display_name": "Flicker",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "Effects",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/effects",
+        "serial": 1,
+        "locator_key": "https://misterhorse.com/category/overlays/effects||1"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07224",
+      "source_id": 7224,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "Pixelate",
+      "display_name": "Pixelate",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "Effects",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/effects",
+        "serial": 2,
+        "locator_key": "https://misterhorse.com/category/overlays/effects||2"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07225",
+      "source_id": 7225,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "Chromatic Aberration",
+      "display_name": "Chromatic Aberration",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "Effects",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/effects",
+        "serial": 3,
+        "locator_key": "https://misterhorse.com/category/overlays/effects||3"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07226",
+      "source_id": 7226,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "Smooth Glitch",
+      "display_name": "Smooth Glitch",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "Effects",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/effects",
+        "serial": 4,
+        "locator_key": "https://misterhorse.com/category/overlays/effects||4"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07227",
+      "source_id": 7227,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "Vintage Film",
+      "display_name": "Vintage Film",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "Effects",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/effects",
+        "serial": 5,
+        "locator_key": "https://misterhorse.com/category/overlays/effects||5"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07228",
+      "source_id": 7228,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "Zoom Blur",
+      "display_name": "Zoom Blur",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "Effects",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/effects",
+        "serial": 6,
+        "locator_key": "https://misterhorse.com/category/overlays/effects||6"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07229",
+      "source_id": 7229,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "Basic Glitch",
+      "display_name": "Basic Glitch",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "Effects",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/effects",
+        "serial": 7,
+        "locator_key": "https://misterhorse.com/category/overlays/effects||7"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07230",
+      "source_id": 7230,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "Still Blur",
+      "display_name": "Still Blur",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "Effects",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/effects",
+        "serial": 8,
+        "locator_key": "https://misterhorse.com/category/overlays/effects||8"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07231",
+      "source_id": 7231,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "Film Look",
+      "display_name": "Film Look (Effects #9)",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "Effects",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/effects",
+        "serial": 9,
+        "locator_key": "https://misterhorse.com/category/overlays/effects||9"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07232",
+      "source_id": 7232,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "Scanlines",
+      "display_name": "Scanlines (Effects)",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "Effects",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/effects",
+        "serial": 10,
+        "locator_key": "https://misterhorse.com/category/overlays/effects||10"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07233",
+      "source_id": 7233,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "Radial Blur",
+      "display_name": "Radial Blur",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "Effects",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/effects",
+        "serial": 11,
+        "locator_key": "https://misterhorse.com/category/overlays/effects||11"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07234",
+      "source_id": 7234,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "LCD",
+      "display_name": "LCD",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "Effects",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/effects",
+        "serial": 12,
+        "locator_key": "https://misterhorse.com/category/overlays/effects||12"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07235",
+      "source_id": 7235,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "Frantic Glitch",
+      "display_name": "Frantic Glitch",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "Effects",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/effects",
+        "serial": 13,
+        "locator_key": "https://misterhorse.com/category/overlays/effects||13"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07236",
+      "source_id": 7236,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "Compression 01",
+      "display_name": "Compression 01",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "Effects",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/effects",
+        "serial": 14,
+        "locator_key": "https://misterhorse.com/category/overlays/effects||14"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07237",
+      "source_id": 7237,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "CRT",
+      "display_name": "CRT",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "Effects",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/effects",
+        "serial": 15,
+        "locator_key": "https://misterhorse.com/category/overlays/effects||15"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07238",
+      "source_id": 7238,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "Comic Aberration",
+      "display_name": "Comic Aberration",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "Effects",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/effects",
+        "serial": 16,
+        "locator_key": "https://misterhorse.com/category/overlays/effects||16"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07239",
+      "source_id": 7239,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "Compression 02",
+      "display_name": "Compression 02",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "Effects",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/effects",
+        "serial": 17,
+        "locator_key": "https://misterhorse.com/category/overlays/effects||17"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07240",
+      "source_id": 7240,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "Film Look",
+      "display_name": "Film Look (Effects #18)",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "Effects",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/effects",
+        "serial": 18,
+        "locator_key": "https://misterhorse.com/category/overlays/effects||18"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07241",
+      "source_id": 7241,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "Stutter Distortion",
+      "display_name": "Stutter Distortion",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "Effects",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/effects",
+        "serial": 19,
+        "locator_key": "https://misterhorse.com/category/overlays/effects||19"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07242",
+      "source_id": 7242,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "Halftone",
+      "display_name": "Halftone",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "Effects",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/effects",
+        "serial": 20,
+        "locator_key": "https://misterhorse.com/category/overlays/effects||20"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07243",
+      "source_id": 7243,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "Analog",
+      "display_name": "Analog",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "Effects",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/effects",
+        "serial": 21,
+        "locator_key": "https://misterhorse.com/category/overlays/effects||21"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07244",
+      "source_id": 7244,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "Blocky Glitch",
+      "display_name": "Blocky Glitch",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "Effects",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/effects",
+        "serial": 22,
+        "locator_key": "https://misterhorse.com/category/overlays/effects||22"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07245",
+      "source_id": 7245,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "Dust & Dirt",
+      "display_name": "Dust & Dirt",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "Grain",
+        "level_3": "Generated",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/grain/generated",
+        "serial": 1,
+        "locator_key": "https://misterhorse.com/category/overlays/grain/generated||1"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07246",
+      "source_id": 7246,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "Scanlines",
+      "display_name": "Scanlines (Grain / Generated)",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "Grain",
+        "level_3": "Generated",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/grain/generated",
+        "serial": 2,
+        "locator_key": "https://misterhorse.com/category/overlays/grain/generated||2"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07247",
+      "source_id": 7247,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "Noise",
+      "display_name": "Noise",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "Grain",
+        "level_3": "Generated",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/grain/generated",
+        "serial": 3,
+        "locator_key": "https://misterhorse.com/category/overlays/grain/generated||3"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07248",
+      "source_id": 7248,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "Grain 03",
+      "display_name": "Grain 03",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "Grain",
+        "level_3": "Organic",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/grain/organic",
+        "serial": 1,
+        "locator_key": "https://misterhorse.com/category/overlays/grain/organic||1"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07249",
+      "source_id": 7249,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "Grain 08",
+      "display_name": "Grain 08",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "Grain",
+        "level_3": "Organic",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/grain/organic",
+        "serial": 2,
+        "locator_key": "https://misterhorse.com/category/overlays/grain/organic||2"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07250",
+      "source_id": 7250,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "Grain 05",
+      "display_name": "Grain 05",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "Grain",
+        "level_3": "Organic",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/grain/organic",
+        "serial": 3,
+        "locator_key": "https://misterhorse.com/category/overlays/grain/organic||3"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07251",
+      "source_id": 7251,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "Grain 02",
+      "display_name": "Grain 02",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "Grain",
+        "level_3": "Organic",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/grain/organic",
+        "serial": 4,
+        "locator_key": "https://misterhorse.com/category/overlays/grain/organic||4"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07252",
+      "source_id": 7252,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "Grain 09",
+      "display_name": "Grain 09",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "Grain",
+        "level_3": "Organic",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/grain/organic",
+        "serial": 5,
+        "locator_key": "https://misterhorse.com/category/overlays/grain/organic||5"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07253",
+      "source_id": 7253,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "Grain 10",
+      "display_name": "Grain 10",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "Grain",
+        "level_3": "Organic",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/grain/organic",
+        "serial": 6,
+        "locator_key": "https://misterhorse.com/category/overlays/grain/organic||6"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07254",
+      "source_id": 7254,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "Grain 04",
+      "display_name": "Grain 04",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "Grain",
+        "level_3": "Organic",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/grain/organic",
+        "serial": 7,
+        "locator_key": "https://misterhorse.com/category/overlays/grain/organic||7"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07255",
+      "source_id": 7255,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "Grain 07",
+      "display_name": "Grain 07",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "Grain",
+        "level_3": "Organic",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/grain/organic",
+        "serial": 8,
+        "locator_key": "https://misterhorse.com/category/overlays/grain/organic||8"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07256",
+      "source_id": 7256,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "Grain 01",
+      "display_name": "Grain 01",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "Grain",
+        "level_3": "Organic",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/grain/organic",
+        "serial": 9,
+        "locator_key": "https://misterhorse.com/category/overlays/grain/organic||9"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07257",
+      "source_id": 7257,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "Grain 06",
+      "display_name": "Grain 06",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "Grain",
+        "level_3": "Organic",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/grain/organic",
+        "serial": 10,
+        "locator_key": "https://misterhorse.com/category/overlays/grain/organic||10"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07258",
+      "source_id": 7258,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "Hard Vignette 2",
+      "display_name": "Hard Vignette 2",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "Vignettes",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/vignettes",
+        "serial": 1,
+        "locator_key": "https://misterhorse.com/category/overlays/vignettes||1"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07259",
+      "source_id": 7259,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "Hard Vignette 1",
+      "display_name": "Hard Vignette 1",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "Vignettes",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/vignettes",
+        "serial": 2,
+        "locator_key": "https://misterhorse.com/category/overlays/vignettes||2"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07260",
+      "source_id": 7260,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "Soft Vignette 3",
+      "display_name": "Soft Vignette 3",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "Vignettes",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/vignettes",
+        "serial": 3,
+        "locator_key": "https://misterhorse.com/category/overlays/vignettes||3"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07261",
+      "source_id": 7261,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "Soft Vignette 2",
+      "display_name": "Soft Vignette 2",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "Vignettes",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/vignettes",
+        "serial": 4,
+        "locator_key": "https://misterhorse.com/category/overlays/vignettes||4"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07262",
+      "source_id": 7262,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "Soft Vignette 1",
+      "display_name": "Soft Vignette 1",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "Vignettes",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/vignettes",
+        "serial": 5,
+        "locator_key": "https://misterhorse.com/category/overlays/vignettes||5"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07263",
+      "source_id": 7263,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "Single Light Distressed",
+      "display_name": "Single Light Distressed",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "Lights",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/lights",
+        "serial": 1,
+        "locator_key": "https://misterhorse.com/category/overlays/lights||1"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07264",
+      "source_id": 7264,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "Side Lights",
+      "display_name": "Side Lights",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "Lights",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/lights",
+        "serial": 2,
+        "locator_key": "https://misterhorse.com/category/overlays/lights||2"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07265",
+      "source_id": 7265,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "Spotlight",
+      "display_name": "Spotlight",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "Lights",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/lights",
+        "serial": 3,
+        "locator_key": "https://misterhorse.com/category/overlays/lights||3"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07266",
+      "source_id": 7266,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "Single Light",
+      "display_name": "Single Light",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "Lights",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/lights",
+        "serial": 4,
+        "locator_key": "https://misterhorse.com/category/overlays/lights||4"
+      },
+      "status": "unverified"
+    },
+    {
+      "catalog_id": "mh_07267",
+      "source_id": 7267,
+      "pack_slug": "overlays",
+      "category_group": "visual-assets",
+      "effect_name": "Top Light",
+      "display_name": "Top Light",
+      "variant_tag": "",
+      "hierarchy": {
+        "level_1": "Overlays",
+        "level_2": "Lights",
+        "level_3": "",
+        "level_4": "",
+        "level_5": ""
+      },
+      "easing_hint": "",
+      "reference": {
+        "url": "https://misterhorse.com/category/overlays/lights",
+        "serial": 5,
+        "locator_key": "https://misterhorse.com/category/overlays/lights||5"
+      },
+      "status": "unverified"
+    }
+  ]
+}
